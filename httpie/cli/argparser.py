@@ -29,6 +29,18 @@ from ..plugins.registry import plugin_manager
 from ..utils import ExplicitNullAuth, get_content_type
 
 
+def _get_error_action():
+    """Return the argparse action associated with the active argument error."""
+    _, exception, _ = sys.exc_info()
+    if (
+        isinstance(exception, argparse.ArgumentError)
+        and len(exception.args) >= 1
+        and isinstance(exception.args[0], argparse.Action)
+    ):
+        return exception.args[0]
+    return None
+
+
 class HTTPieHelpFormatter(RawDescriptionHelpFormatter):
     """A nicer help formatter.
 
@@ -56,17 +68,10 @@ class HTTPieHelpFormatter(RawDescriptionHelpFormatter):
             if not action.option_strings
         ]
 
-        _, exception, _ = sys.exc_info()
-        if (
-            isinstance(exception, argparse.ArgumentError)
-            and len(exception.args) >= 1
-            and isinstance(exception.args[0], argparse.Action)
-        ):
-            # add_usage path is also taken when you pass an invalid option,
-            # e.g --style=invalid. If something like that happens, we want
-            # to include to action that caused to the invalid usage into
-            # the list of actions we are displaying.
-            displayed_actions.insert(0, exception.args[0])
+        action = _get_error_action()
+        if action is not None:
+            # Include the action responsible for invalid usage, e.g. --style=invalid.
+            displayed_actions.insert(0, action)
 
         super().add_usage(
             usage,
@@ -577,18 +582,10 @@ class HTTPieArgumentParser(BaseHTTPieArgumentParser):
         from httpie.output.ui import rich_help
 
         whitelist = set()
-        _, exception, _ = sys.exc_info()
-        if (
-            isinstance(exception, argparse.ArgumentError)
-            and len(exception.args) >= 1
-            and isinstance(exception.args[0], argparse.Action)
-            and exception.args[0].option_strings
-        ):
-            # add_usage path is also taken when you pass an invalid option,
-            # e.g --style=invalid. If something like that happens, we want
-            # to include to action that caused to the invalid usage into
-            # the list of actions we are displaying.
-            whitelist.add(exception.args[0].option_strings[0])
+        action = _get_error_action()
+        if action is not None and action.option_strings:
+            # Rich usage selects optional arguments by their first option string.
+            whitelist.add(action.option_strings[0])
 
         usage_text = Text('usage', style='bold')
         usage_text.append(':\n    ')
