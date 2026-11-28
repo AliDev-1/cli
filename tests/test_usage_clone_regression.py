@@ -34,7 +34,7 @@ def test_usage_action_from_active_exception(monkeypatch, renderer, case):
     captured = Mock()
     if renderer == "formatter":
         monkeypatch.setattr(argparse.RawDescriptionHelpFormatter, "add_usage", captured)
-        formatter = HTTPieHelpFormatter("http")
+        formatter = HTTPieHelpFormatter(prog="http")
         run = lambda: formatter.add_usage(None, [option, positional], [], None)
     else:
         captured.return_value = "HTTP USAGE"
