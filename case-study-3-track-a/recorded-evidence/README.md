@@ -31,8 +31,6 @@ Both versions: 18 focused passes; 1,007 scoped suite passes, 4 skips, 4 expected
 
 `initial-harness-failure.log` preserves a mistake in the newly added formatter test setup. It was fixed before production changes. `baseline-verified.log` records the corrected pre-refactor baseline. Existing product assertions were not weakened.
 
-AI assistance was used to orchestrate CPD, review source, prepare tests and edit the report. CPD supplied Track A discovery, but this was not a blind independent human experiment. No human approval or merge is claimed.
-
 The old upstream CI matrix and coverage workflow have separate environment failures; the study comparison must not be presented as proof that every inherited check passed.
 
 
