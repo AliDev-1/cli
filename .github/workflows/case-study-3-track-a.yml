@@ -1,0 +1,36 @@
+name: Case Study 3 Track A
+on:
+  push:
+    branches: [case-study-3/track-a]
+    paths:
+      - '.github/workflows/case-study-3-track-a.yml'
+      - 'case-study-3-track-a/**'
+      - 'httpie/**'
+      - 'tests/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpd:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Install pinned PMD
+        run: |
+          curl --fail --location --retry 3 https://github.com/pmd/pmd/releases/download/pmd_releases/7.29.0/pmd-dist-7.29.0-bin.zip -o /tmp/pmd.zip
+          unzip -q /tmp/pmd.zip -d /tmp
+          /tmp/pmd-bin-7.29.0/bin/pmd --version
+      - name: CPD baseline and current scans
+        run: python3 case-study-3-track-a/scan.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: track-a-cpd
+          path: case-study-3-track-a/evidence/
