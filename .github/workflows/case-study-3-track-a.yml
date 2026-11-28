@@ -7,6 +7,12 @@ on:
       - 'case-study-3-track-a/**'
       - 'httpie/**'
       - 'tests/**'
+  pull_request:
+    paths:
+      - '.github/workflows/case-study-3-track-a.yml'
+      - 'case-study-3-track-a/**'
+      - 'httpie/**'
+      - 'tests/**'
   workflow_dispatch:
 permissions:
   contents: read

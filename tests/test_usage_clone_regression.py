@@ -35,14 +35,18 @@ def test_usage_action_from_active_exception(monkeypatch, renderer, case):
     if renderer == "formatter":
         monkeypatch.setattr(argparse.RawDescriptionHelpFormatter, "add_usage", captured)
         formatter = HTTPieHelpFormatter(prog="http")
-        run = lambda: formatter.add_usage(None, [option, positional], [], None)
+
+        def run():
+            formatter.add_usage(None, [option, positional], [], None)
     else:
         captured.return_value = "HTTP USAGE"
         monkeypatch.setattr(rich_help, "to_usage", captured)
         parser = HTTPieArgumentParser(prog="http")
         parser.spec = {}
         parser.env = SimpleNamespace(rich_error_console=Mock())
-        run = lambda: parser.print_usage(None)
+
+        def run():
+            parser.print_usage(None)
 
     if error is None:
         run()
