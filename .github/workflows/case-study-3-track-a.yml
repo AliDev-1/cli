@@ -61,3 +61,27 @@ jobs:
         with:
           name: track-a-tests
           path: case-study-3-track-a/evidence-tests/
+
+  full-suite:
+    runs-on: ubuntu-24.04
+    env:
+      CS3_INCLUDE_EXTERNAL: '1'
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.9'
+      - name: Install test environment
+        run: |
+          python -m pip install -r case-study-3-track-a/requirements.txt
+          python -m pip install -c case-study-3-track-a/requirements.txt '.[test]'
+      - name: Compare baseline and candidate
+        run: python case-study-3-track-a/verify.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: track-a-full-tests
+          path: case-study-3-track-a/evidence-tests/

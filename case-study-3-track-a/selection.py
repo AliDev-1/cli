@@ -7,6 +7,8 @@ import pytest
 records = []
 excluded = []
 def pytest_collection_modifyitems(config, items):
+    if os.environ.get('CS3_INCLUDE_EXTERNAL') == '1':
+        return
     keep = []
     remote = {"remote_httpbin", "httpbin_with_chunked_support",
               "_remote_httpbin_available", "_httpbin_with_chunked_support_available"}
