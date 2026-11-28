@@ -1,0 +1,543 @@
+﻿2026-11-28T09:28:29.9124783Z Current runner version: '2.338.2'
+2026-11-28T09:28:29.9153287Z ##[group]Runner Image Provisioner
+2026-11-28T09:28:29.9154426Z Hosted Compute Agent
+2026-11-28T09:28:29.9155017Z Version: 20261111.635
+2026-11-28T09:28:29.9155810Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-11-28T09:28:29.9156589Z Build Date: 2026-11-11T01:49:01Z
+2026-11-28T09:28:29.9157333Z Worker ID: {8410de86-cfa8-4899-b33b-3d6b9238adb8}
+2026-11-28T09:28:29.9158057Z Region: westus
+2026-11-28T09:28:29.9158628Z Cloud: Azure
+2026-11-28T09:28:29.9159252Z ##[endgroup]
+2026-11-28T09:28:29.9160857Z ##[group]Operating System
+2026-11-28T09:28:29.9161566Z Ubuntu
+2026-11-28T09:28:29.9162107Z 24.04.5
+2026-11-28T09:28:29.9162652Z LTS
+2026-11-28T09:28:29.9163207Z ##[endgroup]
+2026-11-28T09:28:29.9163974Z ##[group]Runner Image
+2026-11-28T09:28:29.9164682Z Image: ubuntu-24.04
+2026-11-28T09:28:29.9165268Z Version: 20261122.23.1
+2026-11-28T09:28:29.9166600Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261122.23/images/ubuntu/Ubuntu2404-Readme.md
+2026-11-28T09:28:29.9168163Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261122.23
+2026-11-28T09:28:29.9169171Z ##[endgroup]
+2026-11-28T09:28:29.9170264Z ##[group]GITHUB_TOKEN Permissions
+2026-11-28T09:28:29.9173089Z Contents: read
+2026-11-28T09:28:29.9173979Z Metadata: read
+2026-11-28T09:28:29.9174556Z ##[endgroup]
+2026-11-28T09:28:29.9176799Z Secret source: Actions
+2026-11-28T09:28:29.9177894Z Cache mode: write
+2026-11-28T09:28:29.9178706Z Prepare workflow directory
+2026-11-28T09:28:29.9579262Z Prepare all required actions
+2026-11-28T09:28:29.9645817Z Getting action download info
+2026-11-28T09:28:30.3363409Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-28T09:28:30.5488667Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-11-28T09:28:30.7448654Z Complete job name: diagnose
+2026-11-28T09:28:30.8318001Z ##[group]Run actions/checkout@v4
+2026-11-28T09:28:30.8318907Z with:
+2026-11-28T09:28:30.8319389Z   ref: ad44071f361942e42ebabf95df36652afaaf4e94
+2026-11-28T09:28:30.8320003Z   repository: AliDev-1/cli
+2026-11-28T09:28:30.8324334Z   token: ***
+2026-11-28T09:28:30.8324786Z   ssh-strict: true
+2026-11-28T09:28:30.8325223Z   ssh-user: git
+2026-11-28T09:28:30.8325667Z   persist-credentials: true
+2026-11-28T09:28:30.8326153Z   clean: true
+2026-11-28T09:28:30.8326603Z   sparse-checkout-cone-mode: true
+2026-11-28T09:28:30.8327383Z   fetch-depth: 1
+2026-11-28T09:28:30.8327811Z   fetch-tags: false
+2026-11-28T09:28:30.8328255Z   show-progress: true
+2026-11-28T09:28:30.8328691Z   lfs: false
+2026-11-28T09:28:30.8329101Z   submodules: false
+2026-11-28T09:28:30.8329546Z   set-safe-directory: true
+2026-11-28T09:28:30.8330046Z   allow-unsafe-pr-checkout: false
+2026-11-28T09:28:30.8330911Z ##[endgroup]
+2026-11-28T09:28:31.4461009Z Syncing repository: AliDev-1/cli
+2026-11-28T09:28:31.4464466Z ##[group]Getting Git version info
+2026-11-28T09:28:31.4465504Z Working directory is '/home/runner/work/cli/cli'
+2026-11-28T09:28:31.4466562Z [command]/usr/bin/git version
+2026-11-28T09:28:31.4549843Z git version 2.56.1
+2026-11-28T09:28:31.4574835Z ##[endgroup]
+2026-11-28T09:28:31.4592347Z Temporarily overriding HOME='/home/runner/work/_temp/23cdea79-5126-48c6-9249-01e15f66eaa0' before making global git config changes
+2026-11-28T09:28:31.4595045Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-28T09:28:31.4598772Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cli/cli
+2026-11-28T09:28:31.4832870Z Deleting the contents of '/home/runner/work/cli/cli'
+2026-11-28T09:28:31.4855478Z ##[group]Initializing the repository
+2026-11-28T09:28:31.4858280Z [command]/usr/bin/git init /home/runner/work/cli/cli
+2026-11-28T09:28:31.5020170Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-28T09:28:31.5022127Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-28T09:28:31.5025616Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-28T09:28:31.5027179Z hint: call:
+2026-11-28T09:28:31.5028126Z hint:
+2026-11-28T09:28:31.5029169Z hint: 	git config --global init.defaultBranch <name>
+2026-11-28T09:28:31.5030357Z hint:
+2026-11-28T09:28:31.5031597Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-28T09:28:31.5033367Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-28T09:28:31.5035047Z hint:
+2026-11-28T09:28:31.5035951Z hint: 	git branch -m <name>
+2026-11-28T09:28:31.5037091Z hint:
+2026-11-28T09:28:31.5038368Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-28T09:28:31.5040251Z Initialized empty Git repository in /home/runner/work/cli/cli/.git/
+2026-11-28T09:28:31.5059510Z [command]/usr/bin/git remote add origin https://github.com/AliDev-1/cli
+2026-11-28T09:28:31.5271142Z ##[endgroup]
+2026-11-28T09:28:31.5272839Z ##[group]Disabling automatic garbage collection
+2026-11-28T09:28:31.5277802Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-28T09:28:31.5321738Z ##[endgroup]
+2026-11-28T09:28:31.5322970Z ##[group]Setting up auth
+2026-11-28T09:28:31.5329916Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-28T09:28:31.5389811Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-28T09:28:31.6243437Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-28T09:28:31.6287838Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-28T09:28:31.6527928Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-28T09:28:31.6571295Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-28T09:28:31.6850517Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-28T09:28:31.6906221Z ##[endgroup]
+2026-11-28T09:28:31.6907045Z ##[group]Fetching the repository
+2026-11-28T09:28:31.6923920Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin ad44071f361942e42ebabf95df36652afaaf4e94
+2026-11-28T09:28:32.2660788Z From https://github.com/AliDev-1/cli
+2026-11-28T09:28:32.2661579Z  * branch            ad44071f361942e42ebabf95df36652afaaf4e94 -> FETCH_HEAD
+2026-11-28T09:28:32.2666175Z ##[endgroup]
+2026-11-28T09:28:32.2666843Z ##[group]Determining the checkout info
+2026-11-28T09:28:32.2668429Z ##[endgroup]
+2026-11-28T09:28:32.2674461Z [command]/usr/bin/git sparse-checkout disable
+2026-11-28T09:28:32.2746329Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-11-28T09:28:32.2787478Z ##[group]Checking out the ref
+2026-11-28T09:28:32.2791372Z [command]/usr/bin/git checkout --progress --force ad44071f361942e42ebabf95df36652afaaf4e94
+2026-11-28T09:28:32.3020233Z Note: switching to 'ad44071f361942e42ebabf95df36652afaaf4e94'.
+2026-11-28T09:28:32.3020654Z 
+2026-11-28T09:28:32.3020947Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-11-28T09:28:32.3021576Z changes and commit them, and you can discard any commits you make in this
+2026-11-28T09:28:32.3022316Z state without impacting any branches by switching back to a branch.
+2026-11-28T09:28:32.3022659Z 
+2026-11-28T09:28:32.3022913Z If you want to create a new branch to retain commits you create, you may
+2026-11-28T09:28:32.3023858Z do so (now or later) by using -c with the switch command. Example:
+2026-11-28T09:28:32.3024228Z 
+2026-11-28T09:28:32.3024425Z   git switch -c <new-branch-name>
+2026-11-28T09:28:32.3024667Z 
+2026-11-28T09:28:32.3025044Z Or undo this operation with:
+2026-11-28T09:28:32.3025266Z 
+2026-11-28T09:28:32.3025396Z   git switch -
+2026-11-28T09:28:32.3025576Z 
+2026-11-28T09:28:32.3025849Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-11-28T09:28:32.3026247Z 
+2026-11-28T09:28:32.3026592Z HEAD is now at ad44071 Also compare the full unfiltered regression suite on the pinned environment
+2026-11-28T09:28:32.3031687Z ##[endgroup]
+2026-11-28T09:28:32.3083022Z [command]/usr/bin/git log -1 --format=%H
+2026-11-28T09:28:32.3117279Z ad44071f361942e42ebabf95df36652afaaf4e94
+2026-11-28T09:28:32.3390982Z ##[group]Run actions/setup-python@v5
+2026-11-28T09:28:32.3391421Z with:
+2026-11-28T09:28:32.3391706Z   python-version: 3.9
+2026-11-28T09:28:32.3392061Z   check-latest: false
+2026-11-28T09:28:32.3395107Z   token: ***
+2026-11-28T09:28:32.3395429Z   update-environment: true
+2026-11-28T09:28:32.3395781Z   allow-prereleases: false
+2026-11-28T09:28:32.3396118Z   freethreaded: false
+2026-11-28T09:28:32.3396444Z ##[endgroup]
+2026-11-28T09:28:32.4791211Z ##[group]Installed versions
+2026-11-28T09:28:32.4867862Z Version 3.9 was not found in the local cache
+2026-11-28T09:28:32.5041414Z (node:2324) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-28T09:28:32.5042349Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-28T09:28:33.1989622Z Version 3.9 is available for downloading
+2026-11-28T09:28:33.1990838Z Download from "https://github.com/actions/python-versions/releases/download/3.9.25-19039189640/python-3.9.25-linux-24.04-x64.tar.gz"
+2026-11-28T09:28:33.7469712Z Extract downloaded archive
+2026-11-28T09:28:33.7635739Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/78b13580-cbc5-459c-ba79-88abed5bfa3f -f /home/runner/work/_temp/3e1c90da-82ab-4e5f-a4ed-167ac4ecf8c0
+2026-11-28T09:28:35.1877951Z Execute installation script
+2026-11-28T09:28:35.2004679Z Check if Python hostedtoolcache folder exist...
+2026-11-28T09:28:35.2010906Z Create Python 3.9.25 folder
+2026-11-28T09:28:35.2021275Z Copy Python binaries to hostedtoolcache folder
+2026-11-28T09:28:35.6680973Z Create additional symlinks (Required for the UsePythonVersion Azure Pipelines task and the setup-python GitHub Action)
+2026-11-28T09:28:35.6724158Z Upgrading pip...
+2026-11-28T09:28:37.9162117Z Looking in links: /tmp/tmpskh1prtc
+2026-11-28T09:28:37.9167713Z Requirement already satisfied: setuptools in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (79.0.1)
+2026-11-28T09:28:37.9173453Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (23.0.1)
+2026-11-28T09:28:39.1009790Z Collecting pip
+2026-11-28T09:28:39.1790321Z Downloading pip-26.0.1-py3-none-any.whl (1.8 MB)
+2026-11-28T09:28:39.2789362Z ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.8/1.8 MB 18.4 MB/s eta 0:00:00
+2026-11-28T09:28:39.2789862Z 
+2026-11-28T09:28:39.3406530Z Installing collected packages: pip
+2026-11-28T09:28:39.3407748Z Attempting uninstall: pip
+2026-11-28T09:28:39.3414485Z Found existing installation: pip 23.0.1
+2026-11-28T09:28:39.5169377Z Uninstalling pip-23.0.1:
+2026-11-28T09:28:39.5242643Z Successfully uninstalled pip-23.0.1
+2026-11-28T09:28:40.3733153Z Successfully installed pip-26.0.1
+2026-11-28T09:28:40.4244552Z Create complete file
+2026-11-28T09:28:40.4291797Z Successfully set up CPython (3.9.25)
+2026-11-28T09:28:40.4292582Z ##[endgroup]
+2026-11-28T09:28:40.4503183Z ##[group]Run python -m pip install -r case-study-3-track-a/requirements.txt
+2026-11-28T09:28:40.4504111Z [36;1mpython -m pip install -r case-study-3-track-a/requirements.txt[0m
+2026-11-28T09:28:40.4504666Z [36;1mpython -m pip install -c case-study-3-track-a/requirements.txt '.[test]'[0m
+2026-11-28T09:28:40.4505185Z [36;1mpython -m pip install --no-deps --no-build-isolation -e .[0m
+2026-11-28T09:28:40.4553349Z shell: /usr/bin/bash -e {0}
+2026-11-28T09:28:40.4553889Z env:
+2026-11-28T09:28:40.4554180Z   pythonLocation: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:28:40.4554891Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib/pkgconfig
+2026-11-28T09:28:40.4555328Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:28:40.4555720Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:28:40.4556098Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:28:40.4556513Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib
+2026-11-28T09:28:40.4556833Z ##[endgroup]
+2026-11-28T09:28:40.8739287Z Collecting pytest==8.4.2 (from -r case-study-3-track-a/requirements.txt (line 1))
+2026-11-28T09:28:40.9285860Z   Downloading pytest-8.4.2-py3-none-any.whl.metadata (7.7 kB)
+2026-11-28T09:28:40.9528382Z Collecting pytest-httpbin==2.1.0 (from -r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:28:40.9656960Z   Downloading pytest_httpbin-2.1.0-py3-none-any.whl.metadata (2.3 kB)
+2026-11-28T09:28:41.0052206Z Collecting pytest-mock==3.15.1 (from -r case-study-3-track-a/requirements.txt (line 3))
+2026-11-28T09:28:41.0178551Z   Downloading pytest_mock-3.15.1-py3-none-any.whl.metadata (3.9 kB)
+2026-11-28T09:28:41.0450754Z Collecting responses==0.25.8 (from -r case-study-3-track-a/requirements.txt (line 4))
+2026-11-28T09:28:41.0574707Z   Downloading responses-0.25.8-py3-none-any.whl.metadata (47 kB)
+2026-11-28T09:28:41.1051166Z Collecting Werkzeug==2.0.3 (from -r case-study-3-track-a/requirements.txt (line 5))
+2026-11-28T09:28:41.1173434Z   Downloading Werkzeug-2.0.3-py3-none-any.whl.metadata (4.5 kB)
+2026-11-28T09:28:41.1421768Z Collecting Flask==2.0.3 (from -r case-study-3-track-a/requirements.txt (line 6))
+2026-11-28T09:28:41.1549148Z   Downloading Flask-2.0.3-py3-none-any.whl.metadata (3.8 kB)
+2026-11-28T09:28:41.3464721Z Collecting charset-normalizer==3.3.2 (from -r case-study-3-track-a/requirements.txt (line 7))
+2026-11-28T09:28:41.3606885Z   Downloading charset_normalizer-3.3.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (33 kB)
+2026-11-28T09:28:41.3958787Z Collecting requests==2.32.5 (from -r case-study-3-track-a/requirements.txt (line 8))
+2026-11-28T09:28:41.4077660Z   Downloading requests-2.32.5-py3-none-any.whl.metadata (4.9 kB)
+2026-11-28T09:28:41.4362108Z Collecting Pygments==2.19.2 (from -r case-study-3-track-a/requirements.txt (line 9))
+2026-11-28T09:28:41.4480325Z   Downloading pygments-2.19.2-py3-none-any.whl.metadata (2.5 kB)
+2026-11-28T09:28:41.4927121Z Collecting rich==13.9.4 (from -r case-study-3-track-a/requirements.txt (line 10))
+2026-11-28T09:28:41.5047654Z   Downloading rich-13.9.4-py3-none-any.whl.metadata (18 kB)
+2026-11-28T09:28:41.5290315Z Collecting build==1.3.0 (from -r case-study-3-track-a/requirements.txt (line 11))
+2026-11-28T09:28:41.5416471Z   Downloading build-1.3.0-py3-none-any.whl.metadata (5.6 kB)
+2026-11-28T09:28:41.6499345Z Collecting setuptools==80.9.0 (from -r case-study-3-track-a/requirements.txt (line 12))
+2026-11-28T09:28:41.6619234Z   Downloading setuptools-80.9.0-py3-none-any.whl.metadata (6.6 kB)
+2026-11-28T09:28:41.6992883Z Collecting wheel==0.45.1 (from -r case-study-3-track-a/requirements.txt (line 13))
+2026-11-28T09:28:41.7112539Z   Downloading wheel-0.45.1-py3-none-any.whl.metadata (2.3 kB)
+2026-11-28T09:28:41.7341398Z Collecting exceptiongroup>=1 (from pytest==8.4.2->-r case-study-3-track-a/requirements.txt (line 1))
+2026-11-28T09:28:41.7460745Z   Downloading exceptiongroup-1.3.2-py3-none-any.whl.metadata (7.1 kB)
+2026-11-28T09:28:41.7651987Z Collecting iniconfig>=1 (from pytest==8.4.2->-r case-study-3-track-a/requirements.txt (line 1))
+2026-11-28T09:28:41.7773465Z   Downloading iniconfig-2.1.0-py3-none-any.whl.metadata (2.7 kB)
+2026-11-28T09:28:41.8044600Z Collecting packaging>=20 (from pytest==8.4.2->-r case-study-3-track-a/requirements.txt (line 1))
+2026-11-28T09:28:41.8161814Z   Downloading packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+2026-11-28T09:28:41.8372669Z Collecting pluggy<2,>=1.5 (from pytest==8.4.2->-r case-study-3-track-a/requirements.txt (line 1))
+2026-11-28T09:28:41.8486972Z   Downloading pluggy-1.6.0-py3-none-any.whl.metadata (4.8 kB)
+2026-11-28T09:28:41.8934272Z Collecting tomli>=1 (from pytest==8.4.2->-r case-study-3-track-a/requirements.txt (line 1))
+2026-11-28T09:28:41.9051255Z   Downloading tomli-2.5.0-py3-none-any.whl.metadata (10 kB)
+2026-11-28T09:28:41.9268878Z Collecting httpbin (from pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:28:41.9396102Z   Downloading httpbin-0.10.4-py2.py3-none-any.whl.metadata (6.8 kB)
+2026-11-28T09:28:41.9848465Z Collecting urllib3<3.0,>=1.25.10 (from responses==0.25.8->-r case-study-3-track-a/requirements.txt (line 4))
+2026-11-28T09:28:41.9967403Z   Downloading urllib3-2.6.3-py3-none-any.whl.metadata (6.9 kB)
+2026-11-28T09:28:42.0767352Z Collecting pyyaml (from responses==0.25.8->-r case-study-3-track-a/requirements.txt (line 4))
+2026-11-28T09:28:42.0895907Z   Downloading pyyaml-6.0.3-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.4 kB)
+2026-11-28T09:28:42.1173273Z Collecting idna<4,>=2.5 (from requests==2.32.5->-r case-study-3-track-a/requirements.txt (line 8))
+2026-11-28T09:28:42.1290914Z   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+2026-11-28T09:28:42.1707102Z Collecting certifi>=2017.4.17 (from requests==2.32.5->-r case-study-3-track-a/requirements.txt (line 8))
+2026-11-28T09:28:42.1827028Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+2026-11-28T09:28:42.2179485Z Collecting Jinja2>=3.0 (from Flask==2.0.3->-r case-study-3-track-a/requirements.txt (line 6))
+2026-11-28T09:28:42.2302895Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+2026-11-28T09:28:42.2570330Z Collecting itsdangerous>=2.0 (from Flask==2.0.3->-r case-study-3-track-a/requirements.txt (line 6))
+2026-11-28T09:28:42.2687893Z   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+2026-11-28T09:28:42.3042103Z Collecting click>=7.1.2 (from Flask==2.0.3->-r case-study-3-track-a/requirements.txt (line 6))
+2026-11-28T09:28:42.3170810Z   Downloading click-8.1.8-py3-none-any.whl.metadata (2.3 kB)
+2026-11-28T09:28:42.3474738Z Collecting markdown-it-py>=2.2.0 (from rich==13.9.4->-r case-study-3-track-a/requirements.txt (line 10))
+2026-11-28T09:28:42.3606726Z   Downloading markdown_it_py-3.0.0-py3-none-any.whl.metadata (6.9 kB)
+2026-11-28T09:28:42.4132405Z Collecting typing-extensions<5.0,>=4.0.0 (from rich==13.9.4->-r case-study-3-track-a/requirements.txt (line 10))
+2026-11-28T09:28:42.4254120Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-11-28T09:28:42.5216941Z Collecting pyproject_hooks (from build==1.3.0->-r case-study-3-track-a/requirements.txt (line 11))
+2026-11-28T09:28:42.5344159Z   Downloading pyproject_hooks-1.3.3-py3-none-any.whl.metadata (1.3 kB)
+2026-11-28T09:28:42.6214428Z Collecting importlib-metadata>=4.6 (from build==1.3.0->-r case-study-3-track-a/requirements.txt (line 11))
+2026-11-28T09:28:42.6331100Z   Downloading importlib_metadata-8.7.1-py3-none-any.whl.metadata (4.7 kB)
+2026-11-28T09:28:42.6910815Z Collecting zipp>=3.20 (from importlib-metadata>=4.6->build==1.3.0->-r case-study-3-track-a/requirements.txt (line 11))
+2026-11-28T09:28:42.7034394Z   Downloading zipp-3.23.1-py3-none-any.whl.metadata (3.6 kB)
+2026-11-28T09:28:42.8824910Z Collecting MarkupSafe>=2.0 (from Jinja2>=3.0->Flask==2.0.3->-r case-study-3-track-a/requirements.txt (line 6))
+2026-11-28T09:28:42.8956490Z   Downloading markupsafe-3.0.4-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+2026-11-28T09:28:42.9161957Z Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich==13.9.4->-r case-study-3-track-a/requirements.txt (line 10))
+2026-11-28T09:28:42.9279583Z   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+2026-11-28T09:28:42.9634707Z Collecting brotlicffi (from httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:28:42.9762301Z   Downloading brotlicffi-1.2.1.0-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (7.6 kB)
+2026-11-28T09:28:43.0017039Z Collecting decorator (from httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:28:43.0137062Z   Downloading decorator-5.3.2-py3-none-any.whl.metadata (4.1 kB)
+2026-11-28T09:28:43.0182400Z INFO: pip is looking at multiple versions of httpbin to determine which version is compatible with other requirements. This could take a while.
+2026-11-28T09:28:43.0187683Z Collecting httpbin (from pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:28:43.0311997Z   Downloading httpbin-0.10.3-py2.py3-none-any.whl.metadata (6.4 kB)
+2026-11-28T09:28:43.0567298Z Collecting flasgger (from httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:28:43.0689874Z   Downloading flasgger-0.9.7.1.tar.gz (4.0 MB)
+2026-11-28T09:28:43.1249552Z      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.0/4.0 MB 102.7 MB/s  0:00:00
+2026-11-28T09:28:43.3431590Z   Installing build dependencies: started
+2026-11-28T09:28:44.0430127Z   Installing build dependencies: finished with status 'done'
+2026-11-28T09:28:44.0440476Z   Getting requirements to build wheel: started
+2026-11-28T09:28:44.4257540Z   Getting requirements to build wheel: finished with status 'done'
+2026-11-28T09:28:44.4270605Z   Preparing metadata (pyproject.toml): started
+2026-11-28T09:28:44.6292891Z   Preparing metadata (pyproject.toml): finished with status 'done'
+2026-11-28T09:28:44.6338140Z Collecting httpbin (from pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:28:44.6469003Z   Downloading httpbin-0.10.2-py2.py3-none-any.whl.metadata (6.2 kB)
+2026-11-28T09:28:44.6687259Z   Downloading httpbin-0.10.1-py2.py3-none-any.whl.metadata (6.1 kB)
+2026-11-28T09:28:44.6960293Z Collecting six (from httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:28:44.7079295Z   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+2026-11-28T09:28:44.9123098Z Collecting greenlet<3.0 (from httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:28:44.9251915Z   Downloading greenlet-2.0.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+2026-11-28T09:28:45.1066755Z Collecting cffi>=1.0.0 (from brotlicffi->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:28:45.1189641Z   Downloading cffi-2.0.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.6 kB)
+2026-11-28T09:28:45.1404745Z Collecting pycparser (from cffi>=1.0.0->brotlicffi->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:28:45.1522818Z   Downloading pycparser-2.23-py3-none-any.whl.metadata (993 bytes)
+2026-11-28T09:28:45.1924733Z Collecting jsonschema>=3.0.1 (from flasgger->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:28:45.2047863Z   Downloading jsonschema-4.25.1-py3-none-any.whl.metadata (7.6 kB)
+2026-11-28T09:28:45.2353268Z Collecting mistune (from flasgger->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:28:45.2486644Z   Downloading mistune-3.3.4-py3-none-any.whl.metadata (1.9 kB)
+2026-11-28T09:28:45.2744498Z Collecting attrs>=22.2.0 (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:28:45.2861339Z   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+2026-11-28T09:28:45.3075393Z Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:28:45.3192531Z   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+2026-11-28T09:28:45.3514499Z Collecting referencing>=0.28.4 (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:28:45.3634717Z   Downloading referencing-0.36.2-py3-none-any.whl.metadata (2.8 kB)
+2026-11-28T09:28:45.7221617Z Collecting rpds-py>=0.7.1 (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:28:45.7351143Z   Downloading rpds_py-0.27.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+2026-11-28T09:28:45.7694710Z Downloading pytest-8.4.2-py3-none-any.whl (365 kB)
+2026-11-28T09:28:45.7867333Z Downloading pytest_httpbin-2.1.0-py3-none-any.whl (8.3 kB)
+2026-11-28T09:28:45.8010444Z Downloading pytest_mock-3.15.1-py3-none-any.whl (10 kB)
+2026-11-28T09:28:45.8155545Z Downloading responses-0.25.8-py3-none-any.whl (34 kB)
+2026-11-28T09:28:45.8302663Z Downloading requests-2.32.5-py3-none-any.whl (64 kB)
+2026-11-28T09:28:45.8451106Z Downloading charset_normalizer-3.3.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (142 kB)
+2026-11-28T09:28:45.8600594Z Downloading Werkzeug-2.0.3-py3-none-any.whl (289 kB)
+2026-11-28T09:28:45.8752036Z Downloading Flask-2.0.3-py3-none-any.whl (95 kB)
+2026-11-28T09:28:45.8891584Z Downloading pygments-2.19.2-py3-none-any.whl (1.2 MB)
+2026-11-28T09:28:45.8965963Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 214.3 MB/s  0:00:00
+2026-11-28T09:28:45.9081550Z Downloading rich-13.9.4-py3-none-any.whl (242 kB)
+2026-11-28T09:28:45.9240696Z Downloading build-1.3.0-py3-none-any.whl (23 kB)
+2026-11-28T09:28:45.9382101Z Downloading setuptools-80.9.0-py3-none-any.whl (1.2 MB)
+2026-11-28T09:28:45.9475609Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 146.2 MB/s  0:00:00
+2026-11-28T09:28:45.9592539Z Downloading wheel-0.45.1-py3-none-any.whl (72 kB)
+2026-11-28T09:28:45.9733846Z Downloading idna-3.20-py3-none-any.whl (69 kB)
+2026-11-28T09:28:45.9870792Z Downloading pluggy-1.6.0-py3-none-any.whl (20 kB)
+2026-11-28T09:28:46.0009911Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-11-28T09:28:46.0151284Z Downloading urllib3-2.6.3-py3-none-any.whl (131 kB)
+2026-11-28T09:28:46.0295342Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+2026-11-28T09:28:46.0433094Z Downloading click-8.1.8-py3-none-any.whl (98 kB)
+2026-11-28T09:28:46.0573142Z Downloading exceptiongroup-1.3.2-py3-none-any.whl (16 kB)
+2026-11-28T09:28:46.0716500Z Downloading importlib_metadata-8.7.1-py3-none-any.whl (27 kB)
+2026-11-28T09:28:46.0854505Z Downloading iniconfig-2.1.0-py3-none-any.whl (6.0 kB)
+2026-11-28T09:28:46.0995730Z Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+2026-11-28T09:28:46.1145404Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+2026-11-28T09:28:46.1287211Z Downloading markdown_it_py-3.0.0-py3-none-any.whl (87 kB)
+2026-11-28T09:28:46.1432596Z Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+2026-11-28T09:28:46.1575992Z Downloading markupsafe-3.0.4-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (20 kB)
+2026-11-28T09:28:46.1711969Z Downloading packaging-26.3-py3-none-any.whl (129 kB)
+2026-11-28T09:28:46.1852486Z Downloading tomli-2.5.0-py3-none-any.whl (14 kB)
+2026-11-28T09:28:46.1996972Z Downloading zipp-3.23.1-py3-none-any.whl (10 kB)
+2026-11-28T09:28:46.2167321Z Downloading httpbin-0.10.1-py2.py3-none-any.whl (100 kB)
+2026-11-28T09:28:46.2316286Z Downloading greenlet-2.0.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (610 kB)
+2026-11-28T09:28:46.2371347Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 610.9/610.9 kB 118.5 MB/s  0:00:00
+2026-11-28T09:28:46.2495626Z Downloading brotlicffi-1.2.1.0-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.5 MB)
+2026-11-28T09:28:46.2568641Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 257.0 MB/s  0:00:00
+2026-11-28T09:28:46.2689594Z Downloading cffi-2.0.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (216 kB)
+2026-11-28T09:28:46.2834255Z Downloading decorator-5.3.2-py3-none-any.whl (11 kB)
+2026-11-28T09:28:46.2974476Z Downloading jsonschema-4.25.1-py3-none-any.whl (90 kB)
+2026-11-28T09:28:46.3111534Z Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+2026-11-28T09:28:46.3264323Z Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+2026-11-28T09:28:46.3402306Z Downloading pyyaml-6.0.3-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (750 kB)
+2026-11-28T09:28:46.3485804Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 750.8/750.8 kB 94.3 MB/s  0:00:00
+2026-11-28T09:28:46.3606964Z Downloading referencing-0.36.2-py3-none-any.whl (26 kB)
+2026-11-28T09:28:46.3749241Z Downloading rpds_py-0.27.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (384 kB)
+2026-11-28T09:28:46.3902027Z Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+2026-11-28T09:28:46.4046291Z Downloading mistune-3.3.4-py3-none-any.whl (66 kB)
+2026-11-28T09:28:46.4188719Z Downloading pycparser-2.23-py3-none-any.whl (118 kB)
+2026-11-28T09:28:46.4327947Z Downloading pyproject_hooks-1.3.3-py3-none-any.whl (10 kB)
+2026-11-28T09:28:46.5252194Z Building wheels for collected packages: flasgger
+2026-11-28T09:28:46.5262199Z   Building wheel for flasgger (pyproject.toml): started
+2026-11-28T09:28:47.3577517Z   Building wheel for flasgger (pyproject.toml): finished with status 'done'
+2026-11-28T09:28:47.3618642Z   Created wheel for flasgger: filename=flasgger-0.9.7.1-py2.py3-none-any.whl size=3865269 sha256=14be476ea5a19e3f3c0452ebb78872851a564560f0f6b80ac4e0c295d8af1921
+2026-11-28T09:28:47.3620734Z   Stored in directory: /home/runner/.cache/pip/wheels/69/31/2f/1b3309d9916f63b5cd6eefddda4f19d9f77899739025cc5ce4
+2026-11-28T09:28:47.3656172Z Successfully built flasgger
+2026-11-28T09:28:47.4553380Z Installing collected packages: zipp, wheel, Werkzeug, urllib3, typing-extensions, tomli, six, setuptools, rpds-py, pyyaml, pyproject_hooks, Pygments, pycparser, pluggy, packaging, mdurl, MarkupSafe, itsdangerous, iniconfig, idna, greenlet, decorator, click, charset-normalizer, certifi, attrs, requests, referencing, mistune, markdown-it-py, Jinja2, importlib-metadata, exceptiongroup, cffi, rich, responses, pytest, jsonschema-specifications, Flask, build, brotlicffi, pytest-mock, jsonschema, flasgger, httpbin, pytest-httpbin
+2026-11-28T09:28:47.7529734Z   Attempting uninstall: setuptools
+2026-11-28T09:28:47.7537563Z     Found existing installation: setuptools 79.0.1
+2026-11-28T09:28:47.7952186Z     Uninstalling setuptools-79.0.1:
+2026-11-28T09:28:47.8139721Z       Successfully uninstalled setuptools-79.0.1
+2026-11-28T09:28:50.7761440Z 
+2026-11-28T09:28:50.7840638Z Successfully installed Flask-2.0.3 Jinja2-3.1.6 MarkupSafe-3.0.4 Pygments-2.19.2 Werkzeug-2.0.3 attrs-26.1.0 brotlicffi-1.2.1.0 build-1.3.0 certifi-2026.11.20 cffi-2.0.0 charset-normalizer-3.3.2 click-8.1.8 decorator-5.3.2 exceptiongroup-1.3.2 flasgger-0.9.7.1 greenlet-2.0.2 httpbin-0.10.1 idna-3.20 importlib-metadata-8.7.1 iniconfig-2.1.0 itsdangerous-2.2.0 jsonschema-4.25.1 jsonschema-specifications-2025.9.1 markdown-it-py-3.0.0 mdurl-0.1.2 mistune-3.3.4 packaging-26.3 pluggy-1.6.0 pycparser-2.23 pyproject_hooks-1.3.3 pytest-8.4.2 pytest-httpbin-2.1.0 pytest-mock-3.15.1 pyyaml-6.0.3 referencing-0.36.2 requests-2.32.5 responses-0.25.8 rich-13.9.4 rpds-py-0.27.1 setuptools-80.9.0 six-1.17.0 tomli-2.5.0 typing-extensions-4.16.0 urllib3-2.6.3 wheel-0.45.1 zipp-3.23.1
+2026-11-28T09:28:51.4005643Z Processing ./.
+2026-11-28T09:28:51.4042686Z   Installing build dependencies: started
+2026-11-28T09:28:52.1146081Z   Installing build dependencies: finished with status 'done'
+2026-11-28T09:28:52.1156928Z   Getting requirements to build wheel: started
+2026-11-28T09:28:52.4560774Z   Getting requirements to build wheel: finished with status 'done'
+2026-11-28T09:28:52.4574395Z   Preparing metadata (pyproject.toml): started
+2026-11-28T09:28:52.6472069Z   Preparing metadata (pyproject.toml): finished with status 'done'
+2026-11-28T09:28:52.6542895Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (26.0.1)
+2026-11-28T09:28:52.6548713Z Requirement already satisfied: charset_normalizer>=2.0.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (3.3.2)
+2026-11-28T09:28:52.7193478Z Collecting defusedxml>=0.6.0 (from httpie==3.2.4)
+2026-11-28T09:28:52.7953774Z   Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+2026-11-28T09:28:52.8090305Z Requirement already satisfied: requests>=2.22.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from requests[socks]>=2.22.0->httpie==3.2.4) (2.32.5)
+2026-11-28T09:28:52.8097044Z Requirement already satisfied: Pygments>=2.5.2 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (2.19.2)
+2026-11-28T09:28:52.8275491Z Collecting requests-toolbelt>=0.9.1 (from httpie==3.2.4)
+2026-11-28T09:28:52.8476865Z   Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl.metadata (14 kB)
+2026-11-28T09:28:53.2501072Z Collecting multidict>=4.7.0 (from httpie==3.2.4)
+2026-11-28T09:28:53.2709874Z   Downloading multidict-6.7.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (5.3 kB)
+2026-11-28T09:28:53.2748178Z Requirement already satisfied: setuptools in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (80.9.0)
+2026-11-28T09:28:53.2753229Z Requirement already satisfied: rich>=9.10.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (13.9.4)
+2026-11-28T09:28:53.2771428Z Requirement already satisfied: pytest in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (8.4.2)
+2026-11-28T09:28:53.2778353Z Requirement already satisfied: pytest-httpbin>=0.0.6 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (2.1.0)
+2026-11-28T09:28:53.2783878Z Requirement already satisfied: responses in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (0.25.8)
+2026-11-28T09:28:53.2789540Z Requirement already satisfied: pytest-mock in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (3.15.1)
+2026-11-28T09:28:53.2796235Z Requirement already satisfied: werkzeug<2.1.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (2.0.3)
+2026-11-28T09:28:53.2831304Z Requirement already satisfied: typing-extensions>=4.1.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from multidict>=4.7.0->httpie==3.2.4) (4.16.0)
+2026-11-28T09:28:53.2848998Z Requirement already satisfied: httpbin in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from pytest-httpbin>=0.0.6->httpie==3.2.4) (0.10.1)
+2026-11-28T09:28:53.2868251Z Requirement already satisfied: idna<4,>=2.5 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from requests>=2.22.0->requests[socks]>=2.22.0->httpie==3.2.4) (3.20)
+2026-11-28T09:28:53.2873830Z Requirement already satisfied: urllib3<3,>=1.21.1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from requests>=2.22.0->requests[socks]>=2.22.0->httpie==3.2.4) (2.6.3)
+2026-11-28T09:28:53.2878913Z Requirement already satisfied: certifi>=2017.4.17 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from requests>=2.22.0->requests[socks]>=2.22.0->httpie==3.2.4) (2026.11.20)
+2026-11-28T09:28:53.3096750Z Collecting PySocks!=1.5.7,>=1.5.6 (from requests[socks]>=2.22.0->httpie==3.2.4)
+2026-11-28T09:28:53.3297989Z   Downloading PySocks-1.7.1-py3-none-any.whl.metadata (13 kB)
+2026-11-28T09:28:53.3370287Z Requirement already satisfied: markdown-it-py>=2.2.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from rich>=9.10.0->httpie==3.2.4) (3.0.0)
+2026-11-28T09:28:53.3428733Z Requirement already satisfied: mdurl~=0.1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from markdown-it-py>=2.2.0->rich>=9.10.0->httpie==3.2.4) (0.1.2)
+2026-11-28T09:28:53.3457456Z Requirement already satisfied: Flask in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (2.0.3)
+2026-11-28T09:28:53.3461761Z Requirement already satisfied: brotlicffi in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (1.2.1.0)
+2026-11-28T09:28:53.3466184Z Requirement already satisfied: decorator in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (5.3.2)
+2026-11-28T09:28:53.3470213Z Requirement already satisfied: flasgger in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (0.9.7.1)
+2026-11-28T09:28:53.3476623Z Requirement already satisfied: six in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (1.17.0)
+2026-11-28T09:28:53.3483130Z Requirement already satisfied: greenlet<3.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (2.0.2)
+2026-11-28T09:28:53.3513889Z Requirement already satisfied: cffi>=1.0.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from brotlicffi->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (2.0.0)
+2026-11-28T09:28:53.3526790Z Requirement already satisfied: pycparser in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from cffi>=1.0.0->brotlicffi->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (2.23)
+2026-11-28T09:28:53.3555896Z Requirement already satisfied: PyYAML>=3.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (6.0.3)
+2026-11-28T09:28:53.3560842Z Requirement already satisfied: jsonschema>=3.0.1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (4.25.1)
+2026-11-28T09:28:53.3564814Z Requirement already satisfied: mistune in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (3.3.4)
+2026-11-28T09:28:53.3570152Z Requirement already satisfied: packaging in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (26.3)
+2026-11-28T09:28:53.3589372Z Requirement already satisfied: Jinja2>=3.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from Flask->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (3.1.6)
+2026-11-28T09:28:53.3594504Z Requirement already satisfied: itsdangerous>=2.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from Flask->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (2.2.0)
+2026-11-28T09:28:53.3600072Z Requirement already satisfied: click>=7.1.2 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from Flask->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (8.1.8)
+2026-11-28T09:28:53.3631318Z Requirement already satisfied: MarkupSafe>=2.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from Jinja2>=3.0->Flask->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (3.0.4)
+2026-11-28T09:28:53.3669974Z Requirement already satisfied: attrs>=22.2.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (26.1.0)
+2026-11-28T09:28:53.3675342Z Requirement already satisfied: jsonschema-specifications>=2023.03.6 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (2025.9.1)
+2026-11-28T09:28:53.3680009Z Requirement already satisfied: referencing>=0.28.4 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (0.36.2)
+2026-11-28T09:28:53.3684680Z Requirement already satisfied: rpds-py>=0.7.1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (0.27.1)
+2026-11-28T09:28:53.3815532Z Requirement already satisfied: exceptiongroup>=1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from pytest->httpie==3.2.4) (1.3.2)
+2026-11-28T09:28:53.3820582Z Requirement already satisfied: iniconfig>=1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from pytest->httpie==3.2.4) (2.1.0)
+2026-11-28T09:28:53.3826891Z Requirement already satisfied: pluggy<2,>=1.5 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from pytest->httpie==3.2.4) (1.6.0)
+2026-11-28T09:28:53.3834948Z Requirement already satisfied: tomli>=1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from pytest->httpie==3.2.4) (2.5.0)
+2026-11-28T09:28:53.4244355Z Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+2026-11-28T09:28:53.4487090Z Downloading multidict-6.7.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (240 kB)
+2026-11-28T09:28:53.5037463Z Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl (54 kB)
+2026-11-28T09:28:53.5249862Z Downloading PySocks-1.7.1-py3-none-any.whl (16 kB)
+2026-11-28T09:28:53.5336735Z Building wheels for collected packages: httpie
+2026-11-28T09:28:53.5345900Z   Building wheel for httpie (pyproject.toml): started
+2026-11-28T09:28:53.8230458Z   Building wheel for httpie (pyproject.toml): finished with status 'done'
+2026-11-28T09:28:53.8239272Z   Created wheel for httpie: filename=httpie-3.2.4-py3-none-any.whl size=128017 sha256=4af4f6f55210fd40a2a79ab4d9aa4b1e08f65e690f79cc8c2bde8b56ad6d2048
+2026-11-28T09:28:53.8241154Z   Stored in directory: /tmp/pip-ephem-wheel-cache-nqve5is8/wheels/ae/a1/a3/10ed921717f5dc3cce983061484d6d31e0c5df82710774b2cf
+2026-11-28T09:28:53.8270068Z Successfully built httpie
+2026-11-28T09:28:53.8455418Z Installing collected packages: PySocks, multidict, defusedxml, requests-toolbelt, httpie
+2026-11-28T09:28:54.0065448Z 
+2026-11-28T09:28:54.0147022Z Successfully installed PySocks-1.7.1 defusedxml-0.7.1 httpie-3.2.4 multidict-6.7.1 requests-toolbelt-1.0.0
+2026-11-28T09:28:54.4369175Z Obtaining file:///home/runner/work/cli/cli
+2026-11-28T09:28:54.4380524Z   Checking if build backend supports build_editable: started
+2026-11-28T09:28:54.5712785Z   Checking if build backend supports build_editable: finished with status 'done'
+2026-11-28T09:28:54.5731174Z   Preparing editable metadata (pyproject.toml): started
+2026-11-28T09:28:54.7757013Z   Preparing editable metadata (pyproject.toml): finished with status 'done'
+2026-11-28T09:28:54.7829481Z Building wheels for collected packages: httpie
+2026-11-28T09:28:54.7838730Z   Building editable for httpie (pyproject.toml): started
+2026-11-28T09:28:55.0234311Z   Building editable for httpie (pyproject.toml): finished with status 'done'
+2026-11-28T09:28:55.0242076Z   Created wheel for httpie: filename=httpie-3.2.4-0.editable-py3-none-any.whl size=7501 sha256=243aca2873dd0bbec9f483c4c5f540ca9e841d68bd149805f08607541ef2d10a
+2026-11-28T09:28:55.0244369Z   Stored in directory: /tmp/pip-ephem-wheel-cache-yeya0wv7/wheels/ae/a1/a3/10ed921717f5dc3cce983061484d6d31e0c5df82710774b2cf
+2026-11-28T09:28:55.0274750Z Successfully built httpie
+2026-11-28T09:28:55.0278221Z Installing collected packages: httpie
+2026-11-28T09:28:55.0280505Z   Attempting uninstall: httpie
+2026-11-28T09:28:55.0289278Z     Found existing installation: httpie 3.2.4
+2026-11-28T09:28:55.0391584Z     Uninstalling httpie-3.2.4:
+2026-11-28T09:28:55.0419851Z       Successfully uninstalled httpie-3.2.4
+2026-11-28T09:28:55.0647741Z Successfully installed httpie-3.2.4
+2026-11-28T09:28:55.1084669Z ##[group]Run python - <<'PY'
+2026-11-28T09:28:55.1085003Z [36;1mpython - <<'PY'[0m
+2026-11-28T09:28:55.1085256Z [36;1mimport site, sys, tempfile[0m
+2026-11-28T09:28:55.1085537Z [36;1mfrom pathlib import Path[0m
+2026-11-28T09:28:55.1085831Z [36;1mfrom unittest.mock import patch[0m
+2026-11-28T09:28:55.1086171Z [36;1mfrom tests.utils import MockEnvironment, httpie[0m
+2026-11-28T09:28:55.1086548Z [36;1mfrom tests.utils.plugins_cli import Interface[0m
+2026-11-28T09:28:55.1087178Z [36;1mwith tempfile.TemporaryDirectory() as directory:[0m
+2026-11-28T09:28:55.1087597Z [36;1m    interface = Interface(Path(directory), MockEnvironment())[0m
+2026-11-28T09:28:55.1087999Z [36;1m    plugin = interface.make_dummy_plugin()[0m
+2026-11-28T09:28:55.1088449Z [36;1m    with patch('sys.path', list(set(sys.path).difference(site.getsitepackages()))):[0m
+2026-11-28T09:28:55.1089143Z [36;1m        response = httpie('--debug', 'plugins', 'install', str(plugin.path), env=interface.environment)[0m
+2026-11-28T09:28:55.1089655Z [36;1m    print('EXIT', response.exit_status)[0m
+2026-11-28T09:28:55.1089967Z [36;1m    print('STDOUT', response)[0m
+2026-11-28T09:28:55.1090252Z [36;1m    print('STDERR', response.stderr)[0m
+2026-11-28T09:28:55.1090526Z [36;1mPY[0m
+2026-11-28T09:28:55.1134959Z shell: /usr/bin/bash -e {0}
+2026-11-28T09:28:55.1135211Z env:
+2026-11-28T09:28:55.1135484Z   pythonLocation: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:28:55.1135934Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib/pkgconfig
+2026-11-28T09:28:55.1136363Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:28:55.1136734Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:28:55.1137102Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:28:55.1137472Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib
+2026-11-28T09:28:55.1137786Z ##[endgroup]
+2026-11-28T09:28:57.3859016Z EXIT ExitStatus.SUCCESS
+2026-11-28T09:28:57.3859614Z STDOUT Installing /tmp/tmpyelvx9fm/httpie-0fa6d031...
+2026-11-28T09:28:57.3860208Z Processing /tmp/tmpyelvx9fm/httpie-0fa6d031
+2026-11-28T09:28:57.3860659Z   Installing build dependencies: started
+2026-11-28T09:28:57.3861028Z   Installing build dependencies: finished with status 'done'
+2026-11-28T09:28:57.3861438Z   Getting requirements to build wheel: started
+2026-11-28T09:28:57.3861839Z   Getting requirements to build wheel: finished with status 'done'
+2026-11-28T09:28:57.3862277Z   Preparing metadata (pyproject.toml): started
+2026-11-28T09:28:57.3862681Z   Preparing metadata (pyproject.toml): finished with status 'done'
+2026-11-28T09:28:57.3863447Z Requirement already satisfied: httpie in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie-0fa6d031==1.0.0) (3.2.4)
+2026-11-28T09:28:57.3864741Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie->httpie-0fa6d031==1.0.0) (26.0.1)
+2026-11-28T09:28:57.3865894Z Requirement already satisfied: charset_normalizer>=2.0.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie->httpie-0fa6d031==1.0.0) (3.3.2)
+2026-11-28T09:28:57.3867078Z Requirement already satisfied: defusedxml>=0.6.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie->httpie-0fa6d031==1.0.0) (0.7.1)
+2026-11-28T09:28:57.3868321Z Requirement already satisfied: requests>=2.22.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from requests[socks]>=2.22.0->httpie->httpie-0fa6d031==1.0.0) (2.32.5)
+2026-11-28T09:28:57.3869598Z Requirement already satisfied: Pygments>=2.5.2 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie->httpie-0fa6d031==1.0.0) (2.19.2)
+2026-11-28T09:28:57.3870790Z Requirement already satisfied: requests-toolbelt>=0.9.1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie->httpie-0fa6d031==1.0.0) (1.0.0)
+2026-11-28T09:28:57.3872285Z Requirement already satisfied: multidict>=4.7.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie->httpie-0fa6d031==1.0.0) (6.7.1)
+2026-11-28T09:28:57.3873437Z Requirement already satisfied: setuptools in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie->httpie-0fa6d031==1.0.0) (80.9.0)
+2026-11-28T09:28:57.3874839Z Requirement already satisfied: rich>=9.10.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie->httpie-0fa6d031==1.0.0) (13.9.4)
+2026-11-28T09:28:57.3876265Z Requirement already satisfied: typing-extensions>=4.1.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from multidict>=4.7.0->httpie->httpie-0fa6d031==1.0.0) (4.16.0)
+2026-11-28T09:28:57.3877699Z Requirement already satisfied: idna<4,>=2.5 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from requests>=2.22.0->requests[socks]>=2.22.0->httpie->httpie-0fa6d031==1.0.0) (3.20)
+2026-11-28T09:28:57.3879103Z Requirement already satisfied: urllib3<3,>=1.21.1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from requests>=2.22.0->requests[socks]>=2.22.0->httpie->httpie-0fa6d031==1.0.0) (2.6.3)
+2026-11-28T09:28:57.3880442Z Requirement already satisfied: certifi>=2017.4.17 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from requests>=2.22.0->requests[socks]>=2.22.0->httpie->httpie-0fa6d031==1.0.0) (2026.11.20)
+2026-11-28T09:28:57.3881751Z Requirement already satisfied: PySocks!=1.5.7,>=1.5.6 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from requests[socks]>=2.22.0->httpie->httpie-0fa6d031==1.0.0) (1.7.1)
+2026-11-28T09:28:57.3882952Z Requirement already satisfied: markdown-it-py>=2.2.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from rich>=9.10.0->httpie->httpie-0fa6d031==1.0.0) (3.0.0)
+2026-11-28T09:28:57.3884522Z Requirement already satisfied: mdurl~=0.1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from markdown-it-py>=2.2.0->rich>=9.10.0->httpie->httpie-0fa6d031==1.0.0) (0.1.2)
+2026-11-28T09:28:57.3885353Z Building wheels for collected packages: httpie-0fa6d031
+2026-11-28T09:28:57.3885754Z   Building wheel for httpie-0fa6d031 (pyproject.toml): started
+2026-11-28T09:28:57.3886237Z   Building wheel for httpie-0fa6d031 (pyproject.toml): finished with status 'done'
+2026-11-28T09:28:57.3887076Z   Created wheel for httpie-0fa6d031: filename=httpie_0fa6d031-1.0.0-py3-none-any.whl size=1530 sha256=f8bfdc4bde181f25b1ae28e24dc106fc0799c8a68e87ac4d7dee59bb52601268
+2026-11-28T09:28:57.3888018Z   Stored in directory: /home/runner/.cache/pip/wheels/1f/5c/ed/880991b132098de247c488648452bab705df949b1237c98ffb
+2026-11-28T09:28:57.3888532Z Successfully built httpie-0fa6d031
+2026-11-28T09:28:57.3888823Z Installing collected packages: httpie-0fa6d031
+2026-11-28T09:28:57.3889146Z Successfully installed httpie-0fa6d031-1.0.0
+2026-11-28T09:28:57.3889347Z 
+2026-11-28T09:28:57.3889427Z STDERR HTTPie 3.2.4
+2026-11-28T09:28:57.3889627Z Requests 2.32.5
+2026-11-28T09:28:57.3889824Z Pygments 2.19.2
+2026-11-28T09:28:57.3890038Z Python 3.9.25 (main, Nov  3 2025, 15:16:36) 
+2026-11-28T09:28:57.3890299Z [GCC 13.3.0]
+2026-11-28T09:28:57.3890519Z /opt/hostedtoolcache/Python/3.9.25/x64/bin/python
+2026-11-28T09:28:57.3890809Z Linux 7.0.0-1020-azure
+2026-11-28T09:28:57.3890934Z 
+2026-11-28T09:28:57.3891168Z <MockEnvironment {'cleanup': <function MockEnvironment.cleanup at 0x7f10c08eed30>,
+2026-11-28T09:28:57.3891566Z  'colors': 0,
+2026-11-28T09:28:57.3891834Z  'config': {'default_options': [], 'disable_update_warnings': True},
+2026-11-28T09:28:57.3892226Z  'config_dir': PosixPath('/tmp/httpie_config_ebj0p5_n'),
+2026-11-28T09:28:57.3892718Z  'create_temp_config_dir': <function MockEnvironment.create_temp_config_dir at 0x7f10c08eeca0>,
+2026-11-28T09:28:57.3893161Z  'is_windows': False,
+2026-11-28T09:28:57.3893370Z  'program_name': 'httpie',
+2026-11-28T09:28:57.3893706Z  'quiet': 0,
+2026-11-28T09:28:57.3893890Z  'show_displays': False,
+2026-11-28T09:28:57.3894343Z  'stderr': <_io.TextIOWrapper name=4 mode='w+t' encoding='utf-8'>,
+2026-11-28T09:28:57.3894693Z  'stdin_encoding': 'utf-8',
+2026-11-28T09:28:57.3894915Z  'stdin_isatty': True,
+2026-11-28T09:28:57.3895216Z  'stdout': <tempfile._TemporaryFileWrapper object at 0x7f10c081d850>,
+2026-11-28T09:28:57.3895567Z  'stdout_encoding': 'utf-8',
+2026-11-28T09:28:57.3895798Z  'stdout_isatty': True}>
+2026-11-28T09:28:57.3895928Z 
+2026-11-28T09:28:57.3896027Z <PluginManager {'adapters': [],
+2026-11-28T09:28:57.3896449Z  'auth': [<class 'httpie.plugins.builtin.BasicAuthPlugin'>,
+2026-11-28T09:28:57.3914923Z           <class 'httpie.plugins.builtin.DigestAuthPlugin'>,
+2026-11-28T09:28:57.3915659Z           <class 'httpie.plugins.builtin.BearerAuthPlugin'>],
+2026-11-28T09:28:57.3916044Z  'converters': [],
+2026-11-28T09:28:57.3916408Z  'formatters': [<class 'httpie.output.formatters.headers.HeadersFormatter'>,
+2026-11-28T09:28:57.3916910Z                 <class 'httpie.output.formatters.json.JSONFormatter'>,
+2026-11-28T09:28:57.3917351Z                 <class 'httpie.output.formatters.xml.XMLFormatter'>,
+2026-11-28T09:28:57.3917794Z                 <class 'httpie.output.formatters.colors.ColorFormatter'>]}>
+2026-11-28T09:28:57.3918105Z 
+2026-11-28T09:28:57.4416162Z Post job cleanup.
+2026-11-28T09:28:57.5647120Z (node:2606) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-28T09:28:57.5648404Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-28T09:28:57.5822099Z Post job cleanup.
+2026-11-28T09:28:57.6828038Z [command]/usr/bin/git version
+2026-11-28T09:28:57.6877215Z git version 2.56.1
+2026-11-28T09:28:57.6923280Z Temporarily overriding HOME='/home/runner/work/_temp/b5dde8ea-f7cc-465c-ab13-21d3316d200a' before making global git config changes
+2026-11-28T09:28:57.6924839Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-28T09:28:57.6929742Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cli/cli
+2026-11-28T09:28:57.6974156Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-28T09:28:57.7015235Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-28T09:28:57.7315914Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-28T09:28:57.7383209Z http.https://github.com/.extraheader
+2026-11-28T09:28:57.7403477Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-28T09:28:57.7441926Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-28T09:28:57.7914572Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-28T09:28:57.7960089Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-28T09:28:57.8424758Z Cleaning up orphan processes
+2026-11-28T09:28:57.8830418Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

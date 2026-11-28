@@ -1,0 +1,1229 @@
+﻿2026-11-28T09:30:23.7932866Z Current runner version: '2.338.2'
+2026-11-28T09:30:23.7954818Z ##[group]Runner Image Provisioner
+2026-11-28T09:30:23.7955623Z Hosted Compute Agent
+2026-11-28T09:30:23.7956175Z Version: 20261111.635
+2026-11-28T09:30:23.7956894Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-11-28T09:30:23.7957927Z Build Date: 2026-11-11T01:49:01Z
+2026-11-28T09:30:23.7958705Z Worker ID: {aa14a512-e632-460e-9678-6eb4445cd3b7}
+2026-11-28T09:30:23.7959385Z Region: westcentralus
+2026-11-28T09:30:23.7959907Z Cloud: Azure
+2026-11-28T09:30:23.7960525Z ##[endgroup]
+2026-11-28T09:30:23.7961890Z ##[group]Operating System
+2026-11-28T09:30:23.7962539Z Ubuntu
+2026-11-28T09:30:23.7963065Z 24.04.5
+2026-11-28T09:30:23.7963557Z LTS
+2026-11-28T09:30:23.7964120Z ##[endgroup]
+2026-11-28T09:30:23.7964647Z ##[group]Runner Image
+2026-11-28T09:30:23.7965272Z Image: ubuntu-24.04
+2026-11-28T09:30:23.7965818Z Version: 20261122.23.1
+2026-11-28T09:30:23.7967325Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261122.23/images/ubuntu/Ubuntu2404-Readme.md
+2026-11-28T09:30:23.7968804Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261122.23
+2026-11-28T09:30:23.7969781Z ##[endgroup]
+2026-11-28T09:30:23.7970808Z ##[group]GITHUB_TOKEN Permissions
+2026-11-28T09:30:23.7972651Z Contents: read
+2026-11-28T09:30:23.7973254Z Metadata: read
+2026-11-28T09:30:23.7973779Z ##[endgroup]
+2026-11-28T09:30:23.7975755Z Secret source: Actions
+2026-11-28T09:30:23.7976643Z Cache mode: write
+2026-11-28T09:30:23.7977544Z Prepare workflow directory
+2026-11-28T09:30:23.8383168Z Prepare all required actions
+2026-11-28T09:30:23.8426279Z Getting action download info
+2026-11-28T09:30:24.1079723Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-28T09:30:24.2118647Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-11-28T09:30:24.3347825Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-11-28T09:30:24.5275958Z Complete job name: full-suite
+2026-11-28T09:30:24.6148717Z ##[group]Run actions/checkout@v4
+2026-11-28T09:30:24.6149538Z with:
+2026-11-28T09:30:24.6149948Z   fetch-depth: 0
+2026-11-28T09:30:24.6150375Z   repository: AliDev-1/cli
+2026-11-28T09:30:24.6153900Z   token: ***
+2026-11-28T09:30:24.6154312Z   ssh-strict: true
+2026-11-28T09:30:24.6154724Z   ssh-user: git
+2026-11-28T09:30:24.6155147Z   persist-credentials: true
+2026-11-28T09:30:24.6155600Z   clean: true
+2026-11-28T09:30:24.6156010Z   sparse-checkout-cone-mode: true
+2026-11-28T09:30:24.6156488Z   fetch-tags: false
+2026-11-28T09:30:24.6156899Z   show-progress: true
+2026-11-28T09:30:24.6157430Z   lfs: false
+2026-11-28T09:30:24.6157802Z   submodules: false
+2026-11-28T09:30:24.6158226Z   set-safe-directory: true
+2026-11-28T09:30:24.6158694Z   allow-unsafe-pr-checkout: false
+2026-11-28T09:30:24.6159423Z env:
+2026-11-28T09:30:24.6159812Z   CS3_INCLUDE_EXTERNAL: 1
+2026-11-28T09:30:24.6160244Z ##[endgroup]
+2026-11-28T09:30:24.8630046Z Syncing repository: AliDev-1/cli
+2026-11-28T09:30:24.8633001Z ##[group]Getting Git version info
+2026-11-28T09:30:24.8633968Z Working directory is '/home/runner/work/cli/cli'
+2026-11-28T09:30:24.8635003Z [command]/usr/bin/git version
+2026-11-28T09:30:24.8737946Z git version 2.56.1
+2026-11-28T09:30:24.8759980Z ##[endgroup]
+2026-11-28T09:30:24.8799038Z Temporarily overriding HOME='/home/runner/work/_temp/2e6e37d7-2ffd-4831-a32d-c8c3183aca9e' before making global git config changes
+2026-11-28T09:30:24.8801790Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-28T09:30:24.8810383Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cli/cli
+2026-11-28T09:30:24.8884954Z Deleting the contents of '/home/runner/work/cli/cli'
+2026-11-28T09:30:24.8887426Z ##[group]Initializing the repository
+2026-11-28T09:30:24.8888849Z [command]/usr/bin/git init /home/runner/work/cli/cli
+2026-11-28T09:30:24.9040089Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-28T09:30:24.9041904Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-28T09:30:24.9052501Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-28T09:30:24.9053493Z hint: call:
+2026-11-28T09:30:24.9053887Z hint:
+2026-11-28T09:30:24.9054575Z hint: 	git config --global init.defaultBranch <name>
+2026-11-28T09:30:24.9055733Z hint:
+2026-11-28T09:30:24.9056598Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-28T09:30:24.9058152Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-28T09:30:24.9059333Z hint:
+2026-11-28T09:30:24.9059987Z hint: 	git branch -m <name>
+2026-11-28T09:30:24.9060682Z hint:
+2026-11-28T09:30:24.9061595Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-28T09:30:24.9063035Z Initialized empty Git repository in /home/runner/work/cli/cli/.git/
+2026-11-28T09:30:24.9065361Z [command]/usr/bin/git remote add origin https://github.com/AliDev-1/cli
+2026-11-28T09:30:24.9112296Z ##[endgroup]
+2026-11-28T09:30:24.9113791Z ##[group]Disabling automatic garbage collection
+2026-11-28T09:30:24.9116072Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-28T09:30:24.9163134Z ##[endgroup]
+2026-11-28T09:30:24.9164373Z ##[group]Setting up auth
+2026-11-28T09:30:24.9167218Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-28T09:30:24.9204460Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-28T09:30:24.9586263Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-28T09:30:24.9632417Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-28T09:30:24.9868900Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-28T09:30:24.9911912Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-28T09:30:25.0134217Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-28T09:30:25.0182139Z ##[endgroup]
+2026-11-28T09:30:25.0183369Z ##[group]Fetching the repository
+2026-11-28T09:30:25.0194932Z [command]/usr/bin/git -c protocol.version=2 fetch --prune --no-recurse-submodules origin +refs/heads/*:refs/remotes/origin/* +refs/tags/*:refs/tags/* +0a87b3a268239fe2dcc7d5bde0c2d6ebd2299385:refs/remotes/pull/2/merge
+2026-11-28T09:30:25.9824471Z From https://github.com/AliDev-1/cli
+2026-11-28T09:30:25.9826533Z  * [new branch]      case-study-3/track-a                     -> origin/case-study-3/track-a
+2026-11-28T09:30:25.9829209Z  * [new branch]      case-study-3/track-a-evidence            -> origin/case-study-3/track-a-evidence
+2026-11-28T09:30:25.9831441Z  * [new branch]      master                                   -> origin/master
+2026-11-28T09:30:25.9833425Z  * [new ref]         0a87b3a268239fe2dcc7d5bde0c2d6ebd2299385 -> pull/2/merge
+2026-11-28T09:30:25.9837504Z ##[endgroup]
+2026-11-28T09:30:25.9839093Z ##[group]Determining the checkout info
+2026-11-28T09:30:25.9840821Z ##[endgroup]
+2026-11-28T09:30:25.9841780Z [command]/usr/bin/git sparse-checkout disable
+2026-11-28T09:30:25.9915002Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-11-28T09:30:25.9954375Z ##[group]Checking out the ref
+2026-11-28T09:30:25.9956006Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/2/merge
+2026-11-28T09:30:26.0190889Z Note: switching to 'refs/remotes/pull/2/merge'.
+2026-11-28T09:30:26.0192697Z 
+2026-11-28T09:30:26.0194083Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-11-28T09:30:26.0196010Z changes and commit them, and you can discard any commits you make in this
+2026-11-28T09:30:26.0197645Z state without impacting any branches by switching back to a branch.
+2026-11-28T09:30:26.0198427Z 
+2026-11-28T09:30:26.0198952Z If you want to create a new branch to retain commits you create, you may
+2026-11-28T09:30:26.0200187Z do so (now or later) by using -c with the switch command. Example:
+2026-11-28T09:30:26.0200944Z 
+2026-11-28T09:30:26.0201314Z   git switch -c <new-branch-name>
+2026-11-28T09:30:26.0202204Z 
+2026-11-28T09:30:26.0202723Z Or undo this operation with:
+2026-11-28T09:30:26.0203540Z 
+2026-11-28T09:30:26.0203971Z   git switch -
+2026-11-28T09:30:26.0204585Z 
+2026-11-28T09:30:26.0205629Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-11-28T09:30:26.0206661Z 
+2026-11-28T09:30:26.0208201Z HEAD is now at 0a87b3a Merge 6867e174dc50b00039b91cac8d84c47c7f2f0097 into 5b604c37c6c67e18e7c3e9aee6c88a8c22b98345
+2026-11-28T09:30:26.0211585Z ##[endgroup]
+2026-11-28T09:30:26.0251836Z [command]/usr/bin/git log -1 --format=%H
+2026-11-28T09:30:26.0283405Z 0a87b3a268239fe2dcc7d5bde0c2d6ebd2299385
+2026-11-28T09:30:26.0723940Z ##[group]Run actions/setup-python@v5
+2026-11-28T09:30:26.0725115Z with:
+2026-11-28T09:30:26.0725927Z   python-version: 3.9
+2026-11-28T09:30:26.0726855Z   check-latest: false
+2026-11-28T09:30:26.0737042Z   token: ***
+2026-11-28T09:30:26.0737931Z   update-environment: true
+2026-11-28T09:30:26.0739003Z   allow-prereleases: false
+2026-11-28T09:30:26.0740019Z   freethreaded: false
+2026-11-28T09:30:26.0740907Z env:
+2026-11-28T09:30:26.0741683Z   CS3_INCLUDE_EXTERNAL: 1
+2026-11-28T09:30:26.0742638Z ##[endgroup]
+2026-11-28T09:30:26.2110376Z ##[group]Installed versions
+2026-11-28T09:30:26.2178490Z Version 3.9 was not found in the local cache
+2026-11-28T09:30:26.2348890Z (node:2420) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-28T09:30:26.2352910Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-28T09:30:27.2401092Z Version 3.9 is available for downloading
+2026-11-28T09:30:27.2403084Z Download from "https://github.com/actions/python-versions/releases/download/3.9.25-19039189640/python-3.9.25-linux-24.04-x64.tar.gz"
+2026-11-28T09:30:27.9697888Z Extract downloaded archive
+2026-11-28T09:30:27.9887423Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/bcec4bb0-e6e6-4b44-b5fd-ead9af494715 -f /home/runner/work/_temp/bc72d946-445d-4fbc-ba1f-366cbe13ce01
+2026-11-28T09:30:29.2944945Z Execute installation script
+2026-11-28T09:30:29.3092858Z Check if Python hostedtoolcache folder exist...
+2026-11-28T09:30:29.3097793Z Create Python 3.9.25 folder
+2026-11-28T09:30:29.3109654Z Copy Python binaries to hostedtoolcache folder
+2026-11-28T09:30:29.7295101Z Create additional symlinks (Required for the UsePythonVersion Azure Pipelines task and the setup-python GitHub Action)
+2026-11-28T09:30:29.7332837Z Upgrading pip...
+2026-11-28T09:30:32.1351316Z Looking in links: /tmp/tmpw1_xnhp7
+2026-11-28T09:30:32.1356347Z Requirement already satisfied: setuptools in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (79.0.1)
+2026-11-28T09:30:32.1361815Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (23.0.1)
+2026-11-28T09:30:33.8107932Z Collecting pip
+2026-11-28T09:30:33.8882470Z Downloading pip-26.0.1-py3-none-any.whl (1.8 MB)
+2026-11-28T09:30:33.9863340Z ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.8/1.8 MB 18.7 MB/s eta 0:00:00
+2026-11-28T09:30:33.9863855Z 
+2026-11-28T09:30:34.0443882Z Installing collected packages: pip
+2026-11-28T09:30:34.0445289Z Attempting uninstall: pip
+2026-11-28T09:30:34.0451118Z Found existing installation: pip 23.0.1
+2026-11-28T09:30:34.2068735Z Uninstalling pip-23.0.1:
+2026-11-28T09:30:34.2133758Z Successfully uninstalled pip-23.0.1
+2026-11-28T09:30:34.9967138Z Successfully installed pip-26.0.1
+2026-11-28T09:30:35.0442178Z Create complete file
+2026-11-28T09:30:35.0487810Z Successfully set up CPython (3.9.25)
+2026-11-28T09:30:35.0489248Z ##[endgroup]
+2026-11-28T09:30:35.0780610Z ##[group]Run python -m pip install -r case-study-3-track-a/requirements.txt
+2026-11-28T09:30:35.0781277Z [36;1mpython -m pip install -r case-study-3-track-a/requirements.txt[0m
+2026-11-28T09:30:35.0781845Z [36;1mpython -m pip install -c case-study-3-track-a/requirements.txt '.[test]'[0m
+2026-11-28T09:30:35.0830454Z shell: /usr/bin/bash -e {0}
+2026-11-28T09:30:35.0830730Z env:
+2026-11-28T09:30:35.0830950Z   CS3_INCLUDE_EXTERNAL: 1
+2026-11-28T09:30:35.0831252Z   pythonLocation: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:30:35.0831696Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib/pkgconfig
+2026-11-28T09:30:35.0832118Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:30:35.0832501Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:30:35.0832880Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:30:35.0833272Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib
+2026-11-28T09:30:35.0833638Z ##[endgroup]
+2026-11-28T09:30:35.5090175Z Collecting pytest==8.4.2 (from -r case-study-3-track-a/requirements.txt (line 1))
+2026-11-28T09:30:35.5852798Z   Downloading pytest-8.4.2-py3-none-any.whl.metadata (7.7 kB)
+2026-11-28T09:30:35.6177208Z Collecting pytest-httpbin==2.1.0 (from -r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:30:35.6381002Z   Downloading pytest_httpbin-2.1.0-py3-none-any.whl.metadata (2.3 kB)
+2026-11-28T09:30:35.6808967Z Collecting pytest-mock==3.15.1 (from -r case-study-3-track-a/requirements.txt (line 3))
+2026-11-28T09:30:35.7008628Z   Downloading pytest_mock-3.15.1-py3-none-any.whl.metadata (3.9 kB)
+2026-11-28T09:30:35.7349648Z Collecting responses==0.25.8 (from -r case-study-3-track-a/requirements.txt (line 4))
+2026-11-28T09:30:35.7558079Z   Downloading responses-0.25.8-py3-none-any.whl.metadata (47 kB)
+2026-11-28T09:30:35.8141504Z Collecting Werkzeug==2.0.3 (from -r case-study-3-track-a/requirements.txt (line 5))
+2026-11-28T09:30:35.8345972Z   Downloading Werkzeug-2.0.3-py3-none-any.whl.metadata (4.5 kB)
+2026-11-28T09:30:35.8671888Z Collecting Flask==2.0.3 (from -r case-study-3-track-a/requirements.txt (line 6))
+2026-11-28T09:30:35.8884106Z   Downloading Flask-2.0.3-py3-none-any.whl.metadata (3.8 kB)
+2026-11-28T09:30:36.0903952Z Collecting charset-normalizer==3.3.2 (from -r case-study-3-track-a/requirements.txt (line 7))
+2026-11-28T09:30:36.1115305Z   Downloading charset_normalizer-3.3.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (33 kB)
+2026-11-28T09:30:36.1529141Z Collecting requests==2.32.5 (from -r case-study-3-track-a/requirements.txt (line 8))
+2026-11-28T09:30:36.1730264Z   Downloading requests-2.32.5-py3-none-any.whl.metadata (4.9 kB)
+2026-11-28T09:30:36.2069532Z Collecting Pygments==2.19.2 (from -r case-study-3-track-a/requirements.txt (line 9))
+2026-11-28T09:30:36.2267888Z   Downloading pygments-2.19.2-py3-none-any.whl.metadata (2.5 kB)
+2026-11-28T09:30:36.2751221Z Collecting rich==13.9.4 (from -r case-study-3-track-a/requirements.txt (line 10))
+2026-11-28T09:30:36.2951010Z   Downloading rich-13.9.4-py3-none-any.whl.metadata (18 kB)
+2026-11-28T09:30:36.3252816Z Collecting build==1.3.0 (from -r case-study-3-track-a/requirements.txt (line 11))
+2026-11-28T09:30:36.3457989Z   Downloading build-1.3.0-py3-none-any.whl.metadata (5.6 kB)
+2026-11-28T09:30:36.4546516Z Collecting setuptools==80.9.0 (from -r case-study-3-track-a/requirements.txt (line 12))
+2026-11-28T09:30:36.4750579Z   Downloading setuptools-80.9.0-py3-none-any.whl.metadata (6.6 kB)
+2026-11-28T09:30:36.5180183Z Collecting wheel==0.45.1 (from -r case-study-3-track-a/requirements.txt (line 13))
+2026-11-28T09:30:36.5377579Z   Downloading wheel-0.45.1-py3-none-any.whl.metadata (2.3 kB)
+2026-11-28T09:30:36.5786065Z Collecting pip==24.0 (from -r case-study-3-track-a/requirements.txt (line 14))
+2026-11-28T09:30:36.5986040Z   Downloading pip-24.0-py3-none-any.whl.metadata (3.6 kB)
+2026-11-28T09:30:36.6278220Z Collecting exceptiongroup>=1 (from pytest==8.4.2->-r case-study-3-track-a/requirements.txt (line 1))
+2026-11-28T09:30:36.6477746Z   Downloading exceptiongroup-1.3.2-py3-none-any.whl.metadata (7.1 kB)
+2026-11-28T09:30:36.6791064Z Collecting iniconfig>=1 (from pytest==8.4.2->-r case-study-3-track-a/requirements.txt (line 1))
+2026-11-28T09:30:36.6989729Z   Downloading iniconfig-2.1.0-py3-none-any.whl.metadata (2.7 kB)
+2026-11-28T09:30:36.7323556Z Collecting packaging>=20 (from pytest==8.4.2->-r case-study-3-track-a/requirements.txt (line 1))
+2026-11-28T09:30:36.7519988Z   Downloading packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+2026-11-28T09:30:36.7801710Z Collecting pluggy<2,>=1.5 (from pytest==8.4.2->-r case-study-3-track-a/requirements.txt (line 1))
+2026-11-28T09:30:36.8000371Z   Downloading pluggy-1.6.0-py3-none-any.whl.metadata (4.8 kB)
+2026-11-28T09:30:36.8536159Z Collecting tomli>=1 (from pytest==8.4.2->-r case-study-3-track-a/requirements.txt (line 1))
+2026-11-28T09:30:36.8733972Z   Downloading tomli-2.5.0-py3-none-any.whl.metadata (10 kB)
+2026-11-28T09:30:36.9029647Z Collecting httpbin (from pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:30:36.9238629Z   Downloading httpbin-0.10.4-py2.py3-none-any.whl.metadata (6.8 kB)
+2026-11-28T09:30:36.9745322Z Collecting urllib3<3.0,>=1.25.10 (from responses==0.25.8->-r case-study-3-track-a/requirements.txt (line 4))
+2026-11-28T09:30:36.9944634Z   Downloading urllib3-2.6.3-py3-none-any.whl.metadata (6.9 kB)
+2026-11-28T09:30:37.0700017Z Collecting pyyaml (from responses==0.25.8->-r case-study-3-track-a/requirements.txt (line 4))
+2026-11-28T09:30:37.0904410Z   Downloading pyyaml-6.0.3-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.4 kB)
+2026-11-28T09:30:37.1250444Z Collecting idna<4,>=2.5 (from requests==2.32.5->-r case-study-3-track-a/requirements.txt (line 8))
+2026-11-28T09:30:37.1447218Z   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+2026-11-28T09:30:37.1889113Z Collecting certifi>=2017.4.17 (from requests==2.32.5->-r case-study-3-track-a/requirements.txt (line 8))
+2026-11-28T09:30:37.2087998Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+2026-11-28T09:30:37.2427539Z Collecting Jinja2>=3.0 (from Flask==2.0.3->-r case-study-3-track-a/requirements.txt (line 6))
+2026-11-28T09:30:37.2629364Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+2026-11-28T09:30:37.2905429Z Collecting itsdangerous>=2.0 (from Flask==2.0.3->-r case-study-3-track-a/requirements.txt (line 6))
+2026-11-28T09:30:37.3107325Z   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+2026-11-28T09:30:37.3441854Z Collecting click>=7.1.2 (from Flask==2.0.3->-r case-study-3-track-a/requirements.txt (line 6))
+2026-11-28T09:30:37.3641827Z   Downloading click-8.1.8-py3-none-any.whl.metadata (2.3 kB)
+2026-11-28T09:30:37.3961059Z Collecting markdown-it-py>=2.2.0 (from rich==13.9.4->-r case-study-3-track-a/requirements.txt (line 10))
+2026-11-28T09:30:37.4158172Z   Downloading markdown_it_py-3.0.0-py3-none-any.whl.metadata (6.9 kB)
+2026-11-28T09:30:37.4547928Z Collecting typing-extensions<5.0,>=4.0.0 (from rich==13.9.4->-r case-study-3-track-a/requirements.txt (line 10))
+2026-11-28T09:30:37.4745875Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-11-28T09:30:37.5048384Z Collecting pyproject_hooks (from build==1.3.0->-r case-study-3-track-a/requirements.txt (line 11))
+2026-11-28T09:30:37.5247407Z   Downloading pyproject_hooks-1.3.3-py3-none-any.whl.metadata (1.3 kB)
+2026-11-28T09:30:37.5690432Z Collecting importlib-metadata>=4.6 (from build==1.3.0->-r case-study-3-track-a/requirements.txt (line 11))
+2026-11-28T09:30:37.5887332Z   Downloading importlib_metadata-8.7.1-py3-none-any.whl.metadata (4.7 kB)
+2026-11-28T09:30:37.6344308Z Collecting zipp>=3.20 (from importlib-metadata>=4.6->build==1.3.0->-r case-study-3-track-a/requirements.txt (line 11))
+2026-11-28T09:30:37.6547596Z   Downloading zipp-3.23.1-py3-none-any.whl.metadata (3.6 kB)
+2026-11-28T09:30:37.7389046Z Collecting MarkupSafe>=2.0 (from Jinja2>=3.0->Flask==2.0.3->-r case-study-3-track-a/requirements.txt (line 6))
+2026-11-28T09:30:37.7598091Z   Downloading markupsafe-3.0.4-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+2026-11-28T09:30:37.7857543Z Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich==13.9.4->-r case-study-3-track-a/requirements.txt (line 10))
+2026-11-28T09:30:37.8055772Z   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+2026-11-28T09:30:37.8764773Z Collecting brotlicffi (from httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:30:37.8973330Z   Downloading brotlicffi-1.2.1.0-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (7.6 kB)
+2026-11-28T09:30:37.9292344Z Collecting decorator (from httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:30:37.9492321Z   Downloading decorator-5.3.2-py3-none-any.whl.metadata (4.1 kB)
+2026-11-28T09:30:37.9534372Z INFO: pip is looking at multiple versions of httpbin to determine which version is compatible with other requirements. This could take a while.
+2026-11-28T09:30:37.9539248Z Collecting httpbin (from pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:30:37.9750335Z   Downloading httpbin-0.10.3-py2.py3-none-any.whl.metadata (6.4 kB)
+2026-11-28T09:30:38.0070405Z Collecting flasgger (from httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:30:38.0270795Z   Downloading flasgger-0.9.7.1.tar.gz (4.0 MB)
+2026-11-28T09:30:38.1253214Z      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.0/4.0 MB 53.4 MB/s  0:00:00
+2026-11-28T09:30:38.3313788Z   Installing build dependencies: started
+2026-11-28T09:30:39.1385827Z   Installing build dependencies: finished with status 'done'
+2026-11-28T09:30:39.1395419Z   Getting requirements to build wheel: started
+2026-11-28T09:30:39.4850985Z   Getting requirements to build wheel: finished with status 'done'
+2026-11-28T09:30:39.4863307Z   Preparing metadata (pyproject.toml): started
+2026-11-28T09:30:39.6735223Z   Preparing metadata (pyproject.toml): finished with status 'done'
+2026-11-28T09:30:39.6775423Z Collecting httpbin (from pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:30:39.6986531Z   Downloading httpbin-0.10.2-py2.py3-none-any.whl.metadata (6.2 kB)
+2026-11-28T09:30:39.7247440Z   Downloading httpbin-0.10.1-py2.py3-none-any.whl.metadata (6.1 kB)
+2026-11-28T09:30:39.7575496Z Collecting six (from httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:30:39.7774688Z   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+2026-11-28T09:30:39.9703616Z Collecting greenlet<3.0 (from httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:30:39.9910090Z   Downloading greenlet-2.0.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+2026-11-28T09:30:40.1612306Z Collecting cffi>=1.0.0 (from brotlicffi->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:30:40.1814755Z   Downloading cffi-2.0.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.6 kB)
+2026-11-28T09:30:40.2097248Z Collecting pycparser (from cffi>=1.0.0->brotlicffi->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:30:40.2298198Z   Downloading pycparser-2.23-py3-none-any.whl.metadata (993 bytes)
+2026-11-28T09:30:40.2750404Z Collecting jsonschema>=3.0.1 (from flasgger->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:30:40.2950874Z   Downloading jsonschema-4.25.1-py3-none-any.whl.metadata (7.6 kB)
+2026-11-28T09:30:40.3324994Z Collecting mistune (from flasgger->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:30:40.3528778Z   Downloading mistune-3.3.4-py3-none-any.whl.metadata (1.9 kB)
+2026-11-28T09:30:40.3848918Z Collecting attrs>=22.2.0 (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:30:40.4050576Z   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+2026-11-28T09:30:40.4350164Z Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:30:40.4552039Z   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+2026-11-28T09:30:40.4938681Z Collecting referencing>=0.28.4 (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:30:40.5138102Z   Downloading referencing-0.36.2-py3-none-any.whl.metadata (2.8 kB)
+2026-11-28T09:30:40.8801112Z Collecting rpds-py>=0.7.1 (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:30:40.9029192Z   Downloading rpds_py-0.27.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+2026-11-28T09:30:40.9441262Z Downloading pytest-8.4.2-py3-none-any.whl (365 kB)
+2026-11-28T09:30:40.9673430Z Downloading pytest_httpbin-2.1.0-py3-none-any.whl (8.3 kB)
+2026-11-28T09:30:40.9893461Z Downloading pytest_mock-3.15.1-py3-none-any.whl (10 kB)
+2026-11-28T09:30:41.0139991Z Downloading responses-0.25.8-py3-none-any.whl (34 kB)
+2026-11-28T09:30:41.0359497Z Downloading requests-2.32.5-py3-none-any.whl (64 kB)
+2026-11-28T09:30:41.0588081Z Downloading charset_normalizer-3.3.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (142 kB)
+2026-11-28T09:30:41.0813934Z Downloading Werkzeug-2.0.3-py3-none-any.whl (289 kB)
+2026-11-28T09:30:41.1052298Z Downloading Flask-2.0.3-py3-none-any.whl (95 kB)
+2026-11-28T09:30:41.1273039Z Downloading pygments-2.19.2-py3-none-any.whl (1.2 MB)
+2026-11-28T09:30:41.1340477Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 232.6 MB/s  0:00:00
+2026-11-28T09:30:41.1538610Z Downloading rich-13.9.4-py3-none-any.whl (242 kB)
+2026-11-28T09:30:41.1771534Z Downloading build-1.3.0-py3-none-any.whl (23 kB)
+2026-11-28T09:30:41.1990414Z Downloading setuptools-80.9.0-py3-none-any.whl (1.2 MB)
+2026-11-28T09:30:41.2060376Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 210.9 MB/s  0:00:00
+2026-11-28T09:30:41.2257486Z Downloading wheel-0.45.1-py3-none-any.whl (72 kB)
+2026-11-28T09:30:41.2476039Z Downloading pip-24.0-py3-none-any.whl (2.1 MB)
+2026-11-28T09:30:41.2567470Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 277.8 MB/s  0:00:00
+2026-11-28T09:30:41.2766014Z Downloading idna-3.20-py3-none-any.whl (69 kB)
+2026-11-28T09:30:41.2988067Z Downloading pluggy-1.6.0-py3-none-any.whl (20 kB)
+2026-11-28T09:30:41.3206251Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-11-28T09:30:41.3423279Z Downloading urllib3-2.6.3-py3-none-any.whl (131 kB)
+2026-11-28T09:30:41.3642732Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+2026-11-28T09:30:41.3867352Z Downloading click-8.1.8-py3-none-any.whl (98 kB)
+2026-11-28T09:30:41.4088025Z Downloading exceptiongroup-1.3.2-py3-none-any.whl (16 kB)
+2026-11-28T09:30:41.4307304Z Downloading importlib_metadata-8.7.1-py3-none-any.whl (27 kB)
+2026-11-28T09:30:41.4523943Z Downloading iniconfig-2.1.0-py3-none-any.whl (6.0 kB)
+2026-11-28T09:30:41.4740880Z Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+2026-11-28T09:30:41.4957280Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+2026-11-28T09:30:41.5176590Z Downloading markdown_it_py-3.0.0-py3-none-any.whl (87 kB)
+2026-11-28T09:30:41.5395007Z Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+2026-11-28T09:30:41.5612478Z Downloading markupsafe-3.0.4-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (20 kB)
+2026-11-28T09:30:41.5827103Z Downloading packaging-26.3-py3-none-any.whl (129 kB)
+2026-11-28T09:30:41.6051053Z Downloading tomli-2.5.0-py3-none-any.whl (14 kB)
+2026-11-28T09:30:41.6270128Z Downloading zipp-3.23.1-py3-none-any.whl (10 kB)
+2026-11-28T09:30:41.6501510Z Downloading httpbin-0.10.1-py2.py3-none-any.whl (100 kB)
+2026-11-28T09:30:41.6736793Z Downloading greenlet-2.0.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (610 kB)
+2026-11-28T09:30:41.6786677Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 610.9/610.9 kB 122.3 MB/s  0:00:00
+2026-11-28T09:30:41.7001823Z Downloading brotlicffi-1.2.1.0-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.5 MB)
+2026-11-28T09:30:41.7071395Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 282.7 MB/s  0:00:00
+2026-11-28T09:30:41.7270818Z Downloading cffi-2.0.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (216 kB)
+2026-11-28T09:30:41.7492200Z Downloading decorator-5.3.2-py3-none-any.whl (11 kB)
+2026-11-28T09:30:41.7714969Z Downloading jsonschema-4.25.1-py3-none-any.whl (90 kB)
+2026-11-28T09:30:41.7934815Z Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+2026-11-28T09:30:41.8157228Z Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+2026-11-28T09:30:41.8377578Z Downloading pyyaml-6.0.3-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (750 kB)
+2026-11-28T09:30:41.8434021Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 750.8/750.8 kB 146.2 MB/s  0:00:00
+2026-11-28T09:30:41.8635324Z Downloading referencing-0.36.2-py3-none-any.whl (26 kB)
+2026-11-28T09:30:41.8877899Z Downloading rpds_py-0.27.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (384 kB)
+2026-11-28T09:30:41.9104702Z Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+2026-11-28T09:30:41.9320842Z Downloading mistune-3.3.4-py3-none-any.whl (66 kB)
+2026-11-28T09:30:41.9538829Z Downloading pycparser-2.23-py3-none-any.whl (118 kB)
+2026-11-28T09:30:41.9761981Z Downloading pyproject_hooks-1.3.3-py3-none-any.whl (10 kB)
+2026-11-28T09:30:42.0204382Z Building wheels for collected packages: flasgger
+2026-11-28T09:30:42.0213031Z   Building wheel for flasgger (pyproject.toml): started
+2026-11-28T09:30:42.7798464Z   Building wheel for flasgger (pyproject.toml): finished with status 'done'
+2026-11-28T09:30:42.7836491Z   Created wheel for flasgger: filename=flasgger-0.9.7.1-py2.py3-none-any.whl size=3865269 sha256=5d4e24a987f3cd59a71da9002357f1e8fb55b13261758ebb241f4789189f4d9b
+2026-11-28T09:30:42.7838379Z   Stored in directory: /home/runner/.cache/pip/wheels/69/31/2f/1b3309d9916f63b5cd6eefddda4f19d9f77899739025cc5ce4
+2026-11-28T09:30:42.7870874Z Successfully built flasgger
+2026-11-28T09:30:42.8802298Z Installing collected packages: zipp, wheel, Werkzeug, urllib3, typing-extensions, tomli, six, setuptools, rpds-py, pyyaml, pyproject_hooks, Pygments, pycparser, pluggy, pip, packaging, mdurl, MarkupSafe, itsdangerous, iniconfig, idna, greenlet, decorator, click, charset-normalizer, certifi, attrs, requests, referencing, mistune, markdown-it-py, Jinja2, importlib-metadata, exceptiongroup, cffi, rich, responses, pytest, jsonschema-specifications, Flask, build, brotlicffi, pytest-mock, jsonschema, flasgger, httpbin, pytest-httpbin
+2026-11-28T09:30:43.1502427Z   Attempting uninstall: setuptools
+2026-11-28T09:30:43.1509772Z     Found existing installation: setuptools 79.0.1
+2026-11-28T09:30:43.1881987Z     Uninstalling setuptools-79.0.1:
+2026-11-28T09:30:43.2043405Z       Successfully uninstalled setuptools-79.0.1
+2026-11-28T09:30:44.6136615Z   Attempting uninstall: pip
+2026-11-28T09:30:44.6142769Z     Found existing installation: pip 26.0.1
+2026-11-28T09:30:44.6523812Z     Uninstalling pip-26.0.1:
+2026-11-28T09:30:44.6584181Z       Successfully uninstalled pip-26.0.1
+2026-11-28T09:30:46.8586450Z 
+2026-11-28T09:30:46.8660341Z Successfully installed Flask-2.0.3 Jinja2-3.1.6 MarkupSafe-3.0.4 Pygments-2.19.2 Werkzeug-2.0.3 attrs-26.1.0 brotlicffi-1.2.1.0 build-1.3.0 certifi-2026.11.20 cffi-2.0.0 charset-normalizer-3.3.2 click-8.1.8 decorator-5.3.2 exceptiongroup-1.3.2 flasgger-0.9.7.1 greenlet-2.0.2 httpbin-0.10.1 idna-3.20 importlib-metadata-8.7.1 iniconfig-2.1.0 itsdangerous-2.2.0 jsonschema-4.25.1 jsonschema-specifications-2025.9.1 markdown-it-py-3.0.0 mdurl-0.1.2 mistune-3.3.4 packaging-26.3 pip-24.0 pluggy-1.6.0 pycparser-2.23 pyproject_hooks-1.3.3 pytest-8.4.2 pytest-httpbin-2.1.0 pytest-mock-3.15.1 pyyaml-6.0.3 referencing-0.36.2 requests-2.32.5 responses-0.25.8 rich-13.9.4 rpds-py-0.27.1 setuptools-80.9.0 six-1.17.0 tomli-2.5.0 typing-extensions-4.16.0 urllib3-2.6.3 wheel-0.45.1 zipp-3.23.1
+2026-11-28T09:30:47.5025719Z Processing /home/runner/work/cli/cli
+2026-11-28T09:30:47.5033274Z   Preparing metadata (setup.py): started
+2026-11-28T09:30:47.6767419Z   Preparing metadata (setup.py): finished with status 'done'
+2026-11-28T09:30:47.6930669Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (24.0)
+2026-11-28T09:30:47.6938232Z Requirement already satisfied: charset_normalizer>=2.0.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (3.3.2)
+2026-11-28T09:30:47.7915722Z Collecting defusedxml>=0.6.0 (from httpie==3.2.4)
+2026-11-28T09:30:47.8678441Z   Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+2026-11-28T09:30:47.8810368Z Requirement already satisfied: requests>=2.22.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from requests[socks]>=2.22.0->httpie==3.2.4) (2.32.5)
+2026-11-28T09:30:47.8822091Z Requirement already satisfied: Pygments>=2.5.2 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (2.19.2)
+2026-11-28T09:30:47.9167637Z Collecting requests-toolbelt>=0.9.1 (from httpie==3.2.4)
+2026-11-28T09:30:47.9363857Z   Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl.metadata (14 kB)
+2026-11-28T09:30:48.4122169Z Collecting multidict>=4.7.0 (from httpie==3.2.4)
+2026-11-28T09:30:48.4338917Z   Downloading multidict-6.7.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (5.3 kB)
+2026-11-28T09:30:48.4368763Z Requirement already satisfied: setuptools in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (80.9.0)
+2026-11-28T09:30:48.4375992Z Requirement already satisfied: rich>=9.10.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (13.9.4)
+2026-11-28T09:30:48.4411536Z Requirement already satisfied: pytest in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (8.4.2)
+2026-11-28T09:30:48.4419771Z Requirement already satisfied: pytest-httpbin>=0.0.6 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (2.1.0)
+2026-11-28T09:30:48.4424009Z Requirement already satisfied: responses in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (0.25.8)
+2026-11-28T09:30:48.4429056Z Requirement already satisfied: pytest-mock in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (3.15.1)
+2026-11-28T09:30:48.4437796Z Requirement already satisfied: werkzeug<2.1.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (2.0.3)
+2026-11-28T09:30:48.4507182Z Requirement already satisfied: typing-extensions>=4.1.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from multidict>=4.7.0->httpie==3.2.4) (4.16.0)
+2026-11-28T09:30:48.4561128Z Requirement already satisfied: httpbin in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from pytest-httpbin>=0.0.6->httpie==3.2.4) (0.10.1)
+2026-11-28T09:30:48.4626248Z Requirement already satisfied: idna<4,>=2.5 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from requests>=2.22.0->requests[socks]>=2.22.0->httpie==3.2.4) (3.20)
+2026-11-28T09:30:48.4633421Z Requirement already satisfied: urllib3<3,>=1.21.1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from requests>=2.22.0->requests[socks]>=2.22.0->httpie==3.2.4) (2.6.3)
+2026-11-28T09:30:48.4642477Z Requirement already satisfied: certifi>=2017.4.17 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from requests>=2.22.0->requests[socks]>=2.22.0->httpie==3.2.4) (2026.11.20)
+2026-11-28T09:30:48.5023374Z Collecting PySocks!=1.5.7,>=1.5.6 (from requests[socks]>=2.22.0->httpie==3.2.4)
+2026-11-28T09:30:48.5221347Z   Downloading PySocks-1.7.1-py3-none-any.whl.metadata (13 kB)
+2026-11-28T09:30:48.5318244Z Requirement already satisfied: markdown-it-py>=2.2.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from rich>=9.10.0->httpie==3.2.4) (3.0.0)
+2026-11-28T09:30:48.5520664Z Requirement already satisfied: exceptiongroup>=1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from pytest->httpie==3.2.4) (1.3.2)
+2026-11-28T09:30:48.5528212Z Requirement already satisfied: iniconfig>=1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from pytest->httpie==3.2.4) (2.1.0)
+2026-11-28T09:30:48.5536675Z Requirement already satisfied: packaging>=20 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from pytest->httpie==3.2.4) (26.3)
+2026-11-28T09:30:48.5544024Z Requirement already satisfied: pluggy<2,>=1.5 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from pytest->httpie==3.2.4) (1.6.0)
+2026-11-28T09:30:48.5557437Z Requirement already satisfied: tomli>=1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from pytest->httpie==3.2.4) (2.5.0)
+2026-11-28T09:30:48.5744458Z Requirement already satisfied: pyyaml in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from responses->httpie==3.2.4) (6.0.3)
+2026-11-28T09:30:48.6614994Z Requirement already satisfied: mdurl~=0.1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from markdown-it-py>=2.2.0->rich>=9.10.0->httpie==3.2.4) (0.1.2)
+2026-11-28T09:30:48.7020283Z Requirement already satisfied: Flask in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (2.0.3)
+2026-11-28T09:30:48.7022574Z Requirement already satisfied: brotlicffi in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (1.2.1.0)
+2026-11-28T09:30:48.7024880Z Requirement already satisfied: decorator in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (5.3.2)
+2026-11-28T09:30:48.7029967Z Requirement already satisfied: flasgger in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (0.9.7.1)
+2026-11-28T09:30:48.7035433Z Requirement already satisfied: six in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (1.17.0)
+2026-11-28T09:30:48.7049039Z Requirement already satisfied: greenlet<3.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (2.0.2)
+2026-11-28T09:30:48.7264632Z Requirement already satisfied: cffi>=1.0.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from brotlicffi->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (2.0.0)
+2026-11-28T09:30:48.7386008Z Requirement already satisfied: jsonschema>=3.0.1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (4.25.1)
+2026-11-28T09:30:48.7391062Z Requirement already satisfied: mistune in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (3.3.4)
+2026-11-28T09:30:48.7482671Z Requirement already satisfied: Jinja2>=3.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from Flask->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (3.1.6)
+2026-11-28T09:30:48.7490640Z Requirement already satisfied: itsdangerous>=2.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from Flask->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (2.2.0)
+2026-11-28T09:30:48.7520556Z Requirement already satisfied: click>=7.1.2 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from Flask->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (8.1.8)
+2026-11-28T09:30:48.7613644Z Requirement already satisfied: pycparser in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from cffi>=1.0.0->brotlicffi->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (2.23)
+2026-11-28T09:30:48.7771370Z Requirement already satisfied: MarkupSafe>=2.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from Jinja2>=3.0->Flask->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (3.0.4)
+2026-11-28T09:30:48.7961236Z Requirement already satisfied: attrs>=22.2.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (26.1.0)
+2026-11-28T09:30:48.7968760Z Requirement already satisfied: jsonschema-specifications>=2023.03.6 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (2025.9.1)
+2026-11-28T09:30:48.7975917Z Requirement already satisfied: referencing>=0.28.4 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (0.36.2)
+2026-11-28T09:30:48.7985085Z Requirement already satisfied: rpds-py>=0.7.1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (0.27.1)
+2026-11-28T09:30:48.8592927Z Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+2026-11-28T09:30:48.8834673Z Downloading multidict-6.7.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (240 kB)
+2026-11-28T09:30:48.9228323Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 240.3/240.3 kB 6.4 MB/s eta 0:00:00
+2026-11-28T09:30:48.9424879Z Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl (54 kB)
+2026-11-28T09:30:48.9466829Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54.5/54.5 kB 20.9 MB/s eta 0:00:00
+2026-11-28T09:30:48.9660478Z Downloading PySocks-1.7.1-py3-none-any.whl (16 kB)
+2026-11-28T09:30:48.9793648Z Building wheels for collected packages: httpie
+2026-11-28T09:30:48.9799822Z   Building wheel for httpie (setup.py): started
+2026-11-28T09:30:49.2705187Z   Building wheel for httpie (setup.py): finished with status 'done'
+2026-11-28T09:30:49.2712363Z   Created wheel for httpie: filename=httpie-3.2.4-py3-none-any.whl size=128017 sha256=691b7e692fb6e4b463256f44200ddbfc3227bf08224ff6b5d91130bc3b5377c2
+2026-11-28T09:30:49.2714537Z   Stored in directory: /tmp/pip-ephem-wheel-cache-ls2dae2e/wheels/ae/a1/a3/10ed921717f5dc3cce983061484d6d31e0c5df82710774b2cf
+2026-11-28T09:30:49.2746435Z Successfully built httpie
+2026-11-28T09:30:49.3429993Z Installing collected packages: PySocks, multidict, defusedxml, requests-toolbelt, httpie
+2026-11-28T09:30:49.5102361Z Successfully installed PySocks-1.7.1 defusedxml-0.7.1 httpie-3.2.4 multidict-6.7.1 requests-toolbelt-1.0.0
+2026-11-28T09:30:49.5298366Z 
+2026-11-28T09:30:49.5298757Z [notice] A new release of pip is available: 24.0 -> 26.0.1
+2026-11-28T09:30:49.5300547Z [notice] To update, run: pip install --upgrade pip
+2026-11-28T09:30:49.6284432Z ##[group]Run python case-study-3-track-a/verify.py
+2026-11-28T09:30:49.6284842Z [36;1mpython case-study-3-track-a/verify.py[0m
+2026-11-28T09:30:49.6328681Z shell: /usr/bin/bash -e {0}
+2026-11-28T09:30:49.6328911Z env:
+2026-11-28T09:30:49.6329088Z   CS3_INCLUDE_EXTERNAL: 1
+2026-11-28T09:30:49.6329360Z   pythonLocation: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:30:49.6329758Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib/pkgconfig
+2026-11-28T09:30:49.6330141Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:30:49.6330481Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:30:49.6330815Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:30:49.6331343Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib
+2026-11-28T09:30:49.6331632Z ##[endgroup]
+2026-11-28T09:30:49.6707916Z Preparing worktree (detached HEAD 5b604c3)
+2026-11-28T09:30:49.6951465Z HEAD is now at 5b604c3 Fix `https` behaviour in fish (#1611)
+2026-11-28T09:32:17.9807426Z dependencies exit 0
+2026-11-28T09:32:17.9808022Z attrs==26.1.0
+2026-11-28T09:32:17.9808422Z brotlicffi==1.2.1.0
+2026-11-28T09:32:17.9808821Z build==1.3.0
+2026-11-28T09:32:17.9809191Z certifi==2026.11.20
+2026-11-28T09:32:17.9809574Z cffi==2.0.0
+2026-11-28T09:32:17.9809983Z charset-normalizer==3.3.2
+2026-11-28T09:32:17.9810450Z click==8.1.8
+2026-11-28T09:32:17.9810810Z decorator==5.3.2
+2026-11-28T09:32:17.9811188Z defusedxml==0.7.1
+2026-11-28T09:32:17.9811588Z exceptiongroup==1.3.2
+2026-11-28T09:32:17.9811891Z flasgger==0.9.7.1
+2026-11-28T09:32:17.9812173Z Flask==2.0.3
+2026-11-28T09:32:17.9812440Z greenlet==2.0.2
+2026-11-28T09:32:17.9812720Z httpbin==0.10.1
+2026-11-28T09:32:17.9813067Z httpie @ file:///home/runner/work/cli/cli
+2026-11-28T09:32:17.9813479Z idna==3.20
+2026-11-28T09:32:17.9813765Z importlib_metadata==8.7.1
+2026-11-28T09:32:17.9814101Z iniconfig==2.1.0
+2026-11-28T09:32:17.9814398Z itsdangerous==2.2.0
+2026-11-28T09:32:17.9814760Z Jinja2==3.1.6
+2026-11-28T09:32:17.9815229Z jsonschema==4.25.1
+2026-11-28T09:32:17.9815774Z jsonschema-specifications==2025.9.1
+2026-11-28T09:32:17.9816407Z markdown-it-py==3.0.0
+2026-11-28T09:32:17.9816909Z MarkupSafe==3.0.4
+2026-11-28T09:32:17.9817484Z mdurl==0.1.2
+2026-11-28T09:32:17.9817926Z mistune==3.3.4
+2026-11-28T09:32:17.9818356Z multidict==6.7.1
+2026-11-28T09:32:17.9818815Z packaging==26.3
+2026-11-28T09:32:17.9819280Z pluggy==1.6.0
+2026-11-28T09:32:17.9819689Z pycparser==2.23
+2026-11-28T09:32:17.9820123Z Pygments==2.19.2
+2026-11-28T09:32:17.9820516Z pyproject_hooks==1.3.3
+2026-11-28T09:32:17.9820723Z PySocks==1.7.1
+2026-11-28T09:32:17.9820892Z pytest==8.4.2
+2026-11-28T09:32:17.9821069Z pytest-httpbin==2.1.0
+2026-11-28T09:32:17.9821266Z pytest-mock==3.15.1
+2026-11-28T09:32:17.9821631Z PyYAML==6.0.3
+2026-11-28T09:32:17.9821921Z referencing==0.36.2
+2026-11-28T09:32:17.9822173Z requests==2.32.5
+2026-11-28T09:32:17.9822363Z requests-toolbelt==1.0.0
+2026-11-28T09:32:17.9822568Z responses==0.25.8
+2026-11-28T09:32:17.9822749Z rich==13.9.4
+2026-11-28T09:32:17.9822916Z rpds-py==0.27.1
+2026-11-28T09:32:17.9823093Z six==1.17.0
+2026-11-28T09:32:17.9823251Z tomli==2.5.0
+2026-11-28T09:32:17.9823425Z typing_extensions==4.16.0
+2026-11-28T09:32:17.9823622Z urllib3==2.6.3
+2026-11-28T09:32:17.9823791Z Werkzeug==2.0.3
+2026-11-28T09:32:17.9823958Z zipp==3.23.1
+2026-11-28T09:32:17.9824057Z 
+2026-11-28T09:32:17.9824137Z baseline-install exit 0
+2026-11-28T09:32:17.9824356Z Obtaining file:///tmp/cs3-test-baseline
+2026-11-28T09:32:17.9824630Z   Preparing metadata (setup.py): started
+2026-11-28T09:32:17.9824959Z   Preparing metadata (setup.py): finished with status 'done'
+2026-11-28T09:32:17.9825335Z Installing collected packages: httpie
+2026-11-28T09:32:17.9825598Z   Attempting uninstall: httpie
+2026-11-28T09:32:17.9825854Z     Found existing installation: httpie 3.2.4
+2026-11-28T09:32:17.9826132Z     Uninstalling httpie-3.2.4:
+2026-11-28T09:32:17.9826379Z       Successfully uninstalled httpie-3.2.4
+2026-11-28T09:32:17.9827378Z   Running setup.py develop for httpie
+2026-11-28T09:32:17.9827864Z Successfully installed httpie-3.2.4
+2026-11-28T09:32:17.9828143Z 
+2026-11-28T09:32:17.9828377Z [notice] A new release of pip is available: 24.0 -> 26.0.1
+2026-11-28T09:32:17.9828931Z [notice] To update, run: pip install --upgrade pip
+2026-11-28T09:32:17.9829280Z 
+2026-11-28T09:32:17.9829416Z baseline-focused exit 0
+2026-11-28T09:32:17.9829841Z ..................                                                       [100%]
+2026-11-28T09:32:17.9830345Z 18 passed in 0.11s
+2026-11-28T09:32:17.9830625Z 
+2026-11-28T09:32:17.9830757Z baseline-suite exit 0
+2026-11-28T09:32:17.9831195Z ...........................................s............................ [  6%]
+2026-11-28T09:32:17.9831828Z ...........................s............................................ [ 13%]
+2026-11-28T09:32:17.9832678Z ..............................................s......................... [ 20%]
+2026-11-28T09:32:17.9833316Z ........................................................................ [ 27%]
+2026-11-28T09:32:17.9833923Z ........................................................................ [ 34%]
+2026-11-28T09:32:17.9834515Z ........................................................................ [ 41%]
+2026-11-28T09:32:17.9835120Z ........................................................................ [ 48%]
+2026-11-28T09:32:17.9835712Z ........................................................................ [ 54%]
+2026-11-28T09:32:17.9836304Z ........................................................................ [ 61%]
+2026-11-28T09:32:17.9836905Z ............................................xxx......................... [ 68%]
+2026-11-28T09:32:17.9837679Z ........................................................................ [ 75%]
+2026-11-28T09:32:17.9838312Z ............................s....x...................................... [ 82%]
+2026-11-28T09:32:17.9839375Z ...................................pytest-httpbin server hit an exception serving request: [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1147)
+2026-11-28T09:32:17.9840315Z attempting to ignore so the rest of the tests can run
+2026-11-28T09:32:17.9840981Z .....pytest-httpbin server hit an exception serving request: TLS/SSL connection has been closed (EOF) (_ssl.c:1147)
+2026-11-28T09:32:17.9841610Z attempting to ignore so the rest of the tests can run
+2026-11-28T09:32:17.9842018Z ................................ [ 89%]
+2026-11-28T09:32:17.9842436Z ........................................................................ [ 96%]
+2026-11-28T09:32:17.9844064Z s.........................................                               [100%]/opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/cs3-test-baseline/tests/fixtures/test.txt'>
+2026-11-28T09:32:17.9845303Z   gc.collect()
+2026-11-28T09:32:17.9845768Z ResourceWarning: Enable tracemalloc to get the object allocation traceback
+2026-11-28T09:32:17.9846179Z 
+2026-11-28T09:32:17.9846445Z 1041 passed, 5 skipped, 4 xfailed, 126 warnings in 82.47s (0:01:22)
+2026-11-28T09:32:17.9847219Z sys:1: ResourceWarning: unclosed file <_io.BufferedRandom name='addopts='>
+2026-11-28T09:32:17.9847562Z 
+2026-11-28T09:32:17.9847650Z baseline-build exit 0
+2026-11-28T09:32:17.9847909Z httpie/config.py -> build/lib/httpie
+2026-11-28T09:32:17.9848269Z creating build/lib/httpie/plugins
+2026-11-28T09:32:17.9848605Z copying httpie/plugins/manager.py -> build/lib/httpie/plugins
+2026-11-28T09:32:17.9849114Z copying httpie/plugins/builtin.py -> build/lib/httpie/plugins
+2026-11-28T09:32:17.9849532Z copying httpie/plugins/registry.py -> build/lib/httpie/plugins
+2026-11-28T09:32:17.9849939Z copying httpie/plugins/__init__.py -> build/lib/httpie/plugins
+2026-11-28T09:32:17.9850347Z copying httpie/plugins/base.py -> build/lib/httpie/plugins
+2026-11-28T09:32:17.9850687Z creating build/lib/httpie/cli
+2026-11-28T09:32:17.9850981Z copying httpie/cli/definition.py -> build/lib/httpie/cli
+2026-11-28T09:32:17.9851518Z copying httpie/cli/options.py -> build/lib/httpie/cli
+2026-11-28T09:32:17.9851881Z copying httpie/cli/utils.py -> build/lib/httpie/cli
+2026-11-28T09:32:17.9852214Z copying httpie/cli/dicts.py -> build/lib/httpie/cli
+2026-11-28T09:32:17.9852564Z copying httpie/cli/exceptions.py -> build/lib/httpie/cli
+2026-11-28T09:32:17.9852928Z copying httpie/cli/argparser.py -> build/lib/httpie/cli
+2026-11-28T09:32:17.9853279Z copying httpie/cli/__init__.py -> build/lib/httpie/cli
+2026-11-28T09:32:17.9853621Z copying httpie/cli/argtypes.py -> build/lib/httpie/cli
+2026-11-28T09:32:17.9853980Z copying httpie/cli/requestitems.py -> build/lib/httpie/cli
+2026-11-28T09:32:17.9854344Z copying httpie/cli/constants.py -> build/lib/httpie/cli
+2026-11-28T09:32:17.9854787Z creating build/lib/httpie/manager
+2026-11-28T09:32:17.9855106Z copying httpie/manager/compat.py -> build/lib/httpie/manager
+2026-11-28T09:32:17.9855498Z copying httpie/manager/__main__.py -> build/lib/httpie/manager
+2026-11-28T09:32:17.9855885Z copying httpie/manager/core.py -> build/lib/httpie/manager
+2026-11-28T09:32:17.9856271Z copying httpie/manager/__init__.py -> build/lib/httpie/manager
+2026-11-28T09:32:17.9856654Z copying httpie/manager/cli.py -> build/lib/httpie/manager
+2026-11-28T09:32:17.9857170Z creating build/lib/httpie/output
+2026-11-28T09:32:17.9857524Z copying httpie/output/utils.py -> build/lib/httpie/output
+2026-11-28T09:32:17.9857906Z copying httpie/output/processing.py -> build/lib/httpie/output
+2026-11-28T09:32:17.9858309Z copying httpie/output/__init__.py -> build/lib/httpie/output
+2026-11-28T09:32:17.9858691Z copying httpie/output/streams.py -> build/lib/httpie/output
+2026-11-28T09:32:17.9859066Z copying httpie/output/models.py -> build/lib/httpie/output
+2026-11-28T09:32:17.9859437Z copying httpie/output/writer.py -> build/lib/httpie/output
+2026-11-28T09:32:17.9859756Z creating build/lib/httpie/internal
+2026-11-28T09:32:17.9860087Z copying httpie/internal/daemons.py -> build/lib/httpie/internal
+2026-11-28T09:32:17.9860547Z copying httpie/internal/__build_channel__.py -> build/lib/httpie/internal
+2026-11-28T09:32:17.9861005Z copying httpie/internal/__init__.py -> build/lib/httpie/internal
+2026-11-28T09:32:17.9861439Z copying httpie/internal/daemon_runner.py -> build/lib/httpie/internal
+2026-11-28T09:32:17.9861902Z copying httpie/internal/update_warnings.py -> build/lib/httpie/internal
+2026-11-28T09:32:17.9862278Z creating build/lib/httpie/legacy
+2026-11-28T09:32:17.9862649Z copying httpie/legacy/v3_1_0_session_cookie_format.py -> build/lib/httpie/legacy
+2026-11-28T09:32:17.9863168Z copying httpie/legacy/v3_2_0_session_header_format.py -> build/lib/httpie/legacy
+2026-11-28T09:32:17.9863615Z copying httpie/legacy/__init__.py -> build/lib/httpie/legacy
+2026-11-28T09:32:17.9863959Z creating build/lib/httpie/cli/nested_json
+2026-11-28T09:32:17.9864352Z copying httpie/cli/nested_json/interpret.py -> build/lib/httpie/cli/nested_json
+2026-11-28T09:32:17.9864860Z copying httpie/cli/nested_json/parse.py -> build/lib/httpie/cli/nested_json
+2026-11-28T09:32:17.9865365Z copying httpie/cli/nested_json/errors.py -> build/lib/httpie/cli/nested_json
+2026-11-28T09:32:17.9865857Z copying httpie/cli/nested_json/tokens.py -> build/lib/httpie/cli/nested_json
+2026-11-28T09:32:17.9866348Z copying httpie/cli/nested_json/__init__.py -> build/lib/httpie/cli/nested_json
+2026-11-28T09:32:17.9866746Z creating build/lib/httpie/manager/tasks
+2026-11-28T09:32:17.9867355Z copying httpie/manager/tasks/sessions.py -> build/lib/httpie/manager/tasks
+2026-11-28T09:32:17.9867848Z copying httpie/manager/tasks/plugins.py -> build/lib/httpie/manager/tasks
+2026-11-28T09:32:17.9868345Z copying httpie/manager/tasks/check_updates.py -> build/lib/httpie/manager/tasks
+2026-11-28T09:32:17.9868847Z copying httpie/manager/tasks/__init__.py -> build/lib/httpie/manager/tasks
+2026-11-28T09:32:17.9869356Z copying httpie/manager/tasks/export_args.py -> build/lib/httpie/manager/tasks
+2026-11-28T09:32:17.9869752Z creating build/lib/httpie/output/lexers
+2026-11-28T09:32:17.9870252Z copying httpie/output/lexers/common.py -> build/lib/httpie/output/lexers
+2026-11-28T09:32:17.9870724Z copying httpie/output/lexers/json.py -> build/lib/httpie/output/lexers
+2026-11-28T09:32:17.9871189Z copying httpie/output/lexers/http.py -> build/lib/httpie/output/lexers
+2026-11-28T09:32:17.9871652Z copying httpie/output/lexers/metadata.py -> build/lib/httpie/output/lexers
+2026-11-28T09:32:17.9872128Z copying httpie/output/lexers/__init__.py -> build/lib/httpie/output/lexers
+2026-11-28T09:32:17.9872532Z creating build/lib/httpie/output/formatters
+2026-11-28T09:32:17.9872958Z copying httpie/output/formatters/headers.py -> build/lib/httpie/output/formatters
+2026-11-28T09:32:17.9873484Z copying httpie/output/formatters/xml.py -> build/lib/httpie/output/formatters
+2026-11-28T09:32:17.9874125Z copying httpie/output/formatters/json.py -> build/lib/httpie/output/formatters
+2026-11-28T09:32:17.9874648Z copying httpie/output/formatters/colors.py -> build/lib/httpie/output/formatters
+2026-11-28T09:32:17.9875188Z copying httpie/output/formatters/__init__.py -> build/lib/httpie/output/formatters
+2026-11-28T09:32:17.9875603Z creating build/lib/httpie/output/ui
+2026-11-28T09:32:17.9875955Z copying httpie/output/ui/rich_progress.py -> build/lib/httpie/output/ui
+2026-11-28T09:32:17.9876413Z copying httpie/output/ui/rich_help.py -> build/lib/httpie/output/ui
+2026-11-28T09:32:17.9876861Z copying httpie/output/ui/palette.py -> build/lib/httpie/output/ui
+2026-11-28T09:32:17.9877507Z copying httpie/output/ui/man_pages.py -> build/lib/httpie/output/ui
+2026-11-28T09:32:17.9877949Z copying httpie/output/ui/__init__.py -> build/lib/httpie/output/ui
+2026-11-28T09:32:17.9878383Z copying httpie/output/ui/rich_utils.py -> build/lib/httpie/output/ui
+2026-11-28T09:32:17.9878835Z copying httpie/output/ui/rich_palette.py -> build/lib/httpie/output/ui
+2026-11-28T09:32:17.9879228Z installing to build/bdist.linux-x86_64/wheel
+2026-11-28T09:32:17.9879501Z running install
+2026-11-28T09:32:17.9879698Z running install_lib
+2026-11-28T09:32:17.9879924Z creating build/bdist.linux-x86_64/wheel
+2026-11-28T09:32:17.9880219Z creating build/bdist.linux-x86_64/wheel/httpie
+2026-11-28T09:32:17.9880627Z copying build/lib/httpie/compat.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:32:17.9881160Z copying build/lib/httpie/sessions.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:32:17.9881657Z copying build/lib/httpie/utils.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:32:17.9882154Z copying build/lib/httpie/uploads.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:32:17.9882587Z creating build/bdist.linux-x86_64/wheel/httpie/plugins
+2026-11-28T09:32:17.9883077Z copying build/lib/httpie/plugins/manager.py -> build/bdist.linux-x86_64/wheel/./httpie/plugins
+2026-11-28T09:32:17.9883700Z copying build/lib/httpie/plugins/builtin.py -> build/bdist.linux-x86_64/wheel/./httpie/plugins
+2026-11-28T09:32:17.9884348Z copying build/lib/httpie/plugins/registry.py -> build/bdist.linux-x86_64/wheel/./httpie/plugins
+2026-11-28T09:32:17.9884973Z copying build/lib/httpie/plugins/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/plugins
+2026-11-28T09:32:17.9885579Z copying build/lib/httpie/plugins/base.py -> build/bdist.linux-x86_64/wheel/./httpie/plugins
+2026-11-28T09:32:17.9886129Z copying build/lib/httpie/status.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:32:17.9886632Z copying build/lib/httpie/__main__.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:32:17.9887307Z copying build/lib/httpie/context.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:32:17.9887809Z copying build/lib/httpie/client.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:32:17.9888307Z copying build/lib/httpie/encoding.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:32:17.9888801Z copying build/lib/httpie/core.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:32:17.9889215Z creating build/bdist.linux-x86_64/wheel/httpie/cli
+2026-11-28T09:32:17.9889803Z copying build/lib/httpie/cli/definition.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:32:17.9890376Z copying build/lib/httpie/cli/options.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:32:17.9890962Z copying build/lib/httpie/cli/utils.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:32:17.9891514Z copying build/lib/httpie/cli/dicts.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:32:17.9892075Z copying build/lib/httpie/cli/exceptions.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:32:17.9892577Z creating build/bdist.linux-x86_64/wheel/httpie/cli/nested_json
+2026-11-28T09:32:17.9893148Z copying build/lib/httpie/cli/nested_json/interpret.py -> build/bdist.linux-x86_64/wheel/./httpie/cli/nested_json
+2026-11-28T09:32:17.9894017Z copying build/lib/httpie/cli/nested_json/parse.py -> build/bdist.linux-x86_64/wheel/./httpie/cli/nested_json
+2026-11-28T09:32:17.9894723Z copying build/lib/httpie/cli/nested_json/errors.py -> build/bdist.linux-x86_64/wheel/./httpie/cli/nested_json
+2026-11-28T09:32:17.9895432Z copying build/lib/httpie/cli/nested_json/tokens.py -> build/bdist.linux-x86_64/wheel/./httpie/cli/nested_json
+2026-11-28T09:32:17.9896135Z copying build/lib/httpie/cli/nested_json/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/cli/nested_json
+2026-11-28T09:32:17.9896777Z copying build/lib/httpie/cli/argparser.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:32:17.9897576Z copying build/lib/httpie/cli/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:32:17.9898128Z copying build/lib/httpie/cli/argtypes.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:32:17.9898716Z copying build/lib/httpie/cli/requestitems.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:32:17.9899307Z copying build/lib/httpie/cli/constants.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:32:17.9899865Z copying build/lib/httpie/downloads.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:32:17.9900322Z creating build/bdist.linux-x86_64/wheel/httpie/manager
+2026-11-28T09:32:17.9900803Z copying build/lib/httpie/manager/compat.py -> build/bdist.linux-x86_64/wheel/./httpie/manager
+2026-11-28T09:32:17.9901411Z copying build/lib/httpie/manager/__main__.py -> build/bdist.linux-x86_64/wheel/./httpie/manager
+2026-11-28T09:32:17.9902006Z copying build/lib/httpie/manager/core.py -> build/bdist.linux-x86_64/wheel/./httpie/manager
+2026-11-28T09:32:17.9902600Z copying build/lib/httpie/manager/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/manager
+2026-11-28T09:32:17.9903191Z copying build/lib/httpie/manager/cli.py -> build/bdist.linux-x86_64/wheel/./httpie/manager
+2026-11-28T09:32:17.9903693Z creating build/bdist.linux-x86_64/wheel/httpie/manager/tasks
+2026-11-28T09:32:17.9904246Z copying build/lib/httpie/manager/tasks/sessions.py -> build/bdist.linux-x86_64/wheel/./httpie/manager/tasks
+2026-11-28T09:32:17.9904959Z copying build/lib/httpie/manager/tasks/plugins.py -> build/bdist.linux-x86_64/wheel/./httpie/manager/tasks
+2026-11-28T09:32:17.9905674Z copying build/lib/httpie/manager/tasks/check_updates.py -> build/bdist.linux-x86_64/wheel/./httpie/manager/tasks
+2026-11-28T09:32:17.9906382Z copying build/lib/httpie/manager/tasks/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/manager/tasks
+2026-11-28T09:32:17.9907290Z copying build/lib/httpie/manager/tasks/export_args.py -> build/bdist.linux-x86_64/wheel/./httpie/manager/tasks
+2026-11-28T09:32:17.9907935Z copying build/lib/httpie/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:32:17.9908429Z copying build/lib/httpie/ssl_.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:32:17.9908851Z creating build/bdist.linux-x86_64/wheel/httpie/output
+2026-11-28T09:32:17.9909232Z creating build/bdist.linux-x86_64/wheel/httpie/output/lexers
+2026-11-28T09:32:17.9909774Z copying build/lib/httpie/output/lexers/common.py -> build/bdist.linux-x86_64/wheel/./httpie/output/lexers
+2026-11-28T09:32:17.9910585Z copying build/lib/httpie/output/lexers/json.py -> build/bdist.linux-x86_64/wheel/./httpie/output/lexers
+2026-11-28T09:32:17.9911259Z copying build/lib/httpie/output/lexers/http.py -> build/bdist.linux-x86_64/wheel/./httpie/output/lexers
+2026-11-28T09:32:17.9911952Z copying build/lib/httpie/output/lexers/metadata.py -> build/bdist.linux-x86_64/wheel/./httpie/output/lexers
+2026-11-28T09:32:17.9912637Z copying build/lib/httpie/output/lexers/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/output/lexers
+2026-11-28T09:32:17.9913196Z creating build/bdist.linux-x86_64/wheel/httpie/output/formatters
+2026-11-28T09:32:17.9913784Z copying build/lib/httpie/output/formatters/headers.py -> build/bdist.linux-x86_64/wheel/./httpie/output/formatters
+2026-11-28T09:32:17.9914522Z copying build/lib/httpie/output/formatters/xml.py -> build/bdist.linux-x86_64/wheel/./httpie/output/formatters
+2026-11-28T09:32:17.9915367Z copying build/lib/httpie/output/formatters/json.py -> build/bdist.linux-x86_64/wheel/./httpie/output/formatters
+2026-11-28T09:32:17.9916115Z copying build/lib/httpie/output/formatters/colors.py -> build/bdist.linux-x86_64/wheel/./httpie/output/formatters
+2026-11-28T09:32:17.9916867Z copying build/lib/httpie/output/formatters/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/output/formatters
+2026-11-28T09:32:17.9917739Z copying build/lib/httpie/output/utils.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:32:17.9918357Z copying build/lib/httpie/output/processing.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:32:17.9918866Z creating build/bdist.linux-x86_64/wheel/httpie/output/ui
+2026-11-28T09:32:17.9919389Z copying build/lib/httpie/output/ui/rich_progress.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:32:17.9920047Z copying build/lib/httpie/output/ui/rich_help.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:32:17.9920692Z copying build/lib/httpie/output/ui/palette.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:32:17.9921343Z copying build/lib/httpie/output/ui/man_pages.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:32:17.9921977Z copying build/lib/httpie/output/ui/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:32:17.9922636Z copying build/lib/httpie/output/ui/rich_utils.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:32:17.9923291Z copying build/lib/httpie/output/ui/rich_palette.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:32:17.9923917Z copying build/lib/httpie/output/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:32:17.9924514Z copying build/lib/httpie/output/streams.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:32:17.9925115Z copying build/lib/httpie/output/models.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:32:17.9925751Z copying build/lib/httpie/output/writer.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:32:17.9926317Z copying build/lib/httpie/adapters.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:32:17.9926841Z copying build/lib/httpie/cookies.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:32:17.9927518Z copying build/lib/httpie/models.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:32:17.9928017Z copying build/lib/httpie/config.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:32:17.9928453Z creating build/bdist.linux-x86_64/wheel/httpie/internal
+2026-11-28T09:32:17.9928951Z copying build/lib/httpie/internal/daemons.py -> build/bdist.linux-x86_64/wheel/./httpie/internal
+2026-11-28T09:32:17.9929620Z copying build/lib/httpie/internal/__build_channel__.py -> build/bdist.linux-x86_64/wheel/./httpie/internal
+2026-11-28T09:32:17.9930272Z copying build/lib/httpie/internal/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/internal
+2026-11-28T09:32:17.9930926Z copying build/lib/httpie/internal/daemon_runner.py -> build/bdist.linux-x86_64/wheel/./httpie/internal
+2026-11-28T09:32:17.9931740Z copying build/lib/httpie/internal/update_warnings.py -> build/bdist.linux-x86_64/wheel/./httpie/internal
+2026-11-28T09:32:17.9932269Z creating build/bdist.linux-x86_64/wheel/httpie/legacy
+2026-11-28T09:32:17.9932820Z copying build/lib/httpie/legacy/v3_1_0_session_cookie_format.py -> build/bdist.linux-x86_64/wheel/./httpie/legacy
+2026-11-28T09:32:17.9933547Z copying build/lib/httpie/legacy/v3_2_0_session_header_format.py -> build/bdist.linux-x86_64/wheel/./httpie/legacy
+2026-11-28T09:32:17.9934201Z copying build/lib/httpie/legacy/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/legacy
+2026-11-28T09:32:17.9934639Z running install_data
+2026-11-28T09:32:17.9934925Z creating build/bdist.linux-x86_64/wheel/httpie-3.2.4.data/data
+2026-11-28T09:32:17.9935384Z creating build/bdist.linux-x86_64/wheel/httpie-3.2.4.data/data/share/man/man1
+2026-11-28T09:32:17.9936068Z copying extras/man/http.1 -> build/bdist.linux-x86_64/wheel/httpie-3.2.4.data/data/share/man/man1
+2026-11-28T09:32:17.9936694Z copying extras/man/https.1 -> build/bdist.linux-x86_64/wheel/httpie-3.2.4.data/data/share/man/man1
+2026-11-28T09:32:17.9937571Z copying extras/man/httpie.1 -> build/bdist.linux-x86_64/wheel/httpie-3.2.4.data/data/share/man/man1
+2026-11-28T09:32:17.9938023Z running install_egg_info
+2026-11-28T09:32:17.9938233Z running egg_info
+2026-11-28T09:32:17.9938471Z writing httpie.egg-info/PKG-INFO
+2026-11-28T09:32:17.9938797Z writing dependency_links to httpie.egg-info/dependency_links.txt
+2026-11-28T09:32:17.9939206Z writing entry points to httpie.egg-info/entry_points.txt
+2026-11-28T09:32:17.9939566Z writing requirements to httpie.egg-info/requires.txt
+2026-11-28T09:32:17.9939924Z writing top-level names to httpie.egg-info/top_level.txt
+2026-11-28T09:32:17.9940276Z reading manifest file 'httpie.egg-info/SOURCES.txt'
+2026-11-28T09:32:17.9940597Z reading manifest template 'MANIFEST.in'
+2026-11-28T09:32:17.9940869Z adding license file 'LICENSE'
+2026-11-28T09:32:17.9941117Z adding license file 'AUTHORS.md'
+2026-11-28T09:32:17.9941401Z writing manifest file 'httpie.egg-info/SOURCES.txt'
+2026-11-28T09:32:17.9941860Z Copying httpie.egg-info to build/bdist.linux-x86_64/wheel/./httpie-3.2.4-py3.9.egg-info
+2026-11-28T09:32:17.9942297Z running install_scripts
+2026-11-28T09:32:17.9942608Z creating build/bdist.linux-x86_64/wheel/httpie-3.2.4.dist-info/WHEEL
+2026-11-28T09:32:17.9943482Z creating '/home/runner/work/cli/cli/case-study-3-track-a/evidence-tests/baseline-wheel/.tmp-kojhod36/httpie-3.2.4-py3-none-any.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+2026-11-28T09:32:17.9944254Z adding 'httpie/__init__.py'
+2026-11-28T09:32:17.9944487Z adding 'httpie/__main__.py'
+2026-11-28T09:32:17.9944719Z adding 'httpie/adapters.py'
+2026-11-28T09:32:17.9944950Z adding 'httpie/client.py'
+2026-11-28T09:32:17.9945173Z adding 'httpie/compat.py'
+2026-11-28T09:32:17.9945407Z adding 'httpie/config.py'
+2026-11-28T09:32:17.9945646Z adding 'httpie/context.py'
+2026-11-28T09:32:17.9945899Z adding 'httpie/cookies.py'
+2026-11-28T09:32:17.9946123Z adding 'httpie/core.py'
+2026-11-28T09:32:17.9946347Z adding 'httpie/downloads.py'
+2026-11-28T09:32:17.9946590Z adding 'httpie/encoding.py'
+2026-11-28T09:32:17.9946830Z adding 'httpie/models.py'
+2026-11-28T09:32:17.9947269Z adding 'httpie/sessions.py'
+2026-11-28T09:32:17.9947498Z adding 'httpie/ssl_.py'
+2026-11-28T09:32:17.9947715Z adding 'httpie/status.py'
+2026-11-28T09:32:17.9947940Z adding 'httpie/uploads.py'
+2026-11-28T09:32:17.9948164Z adding 'httpie/utils.py'
+2026-11-28T09:32:17.9948394Z adding 'httpie/cli/__init__.py'
+2026-11-28T09:32:17.9948644Z adding 'httpie/cli/argparser.py'
+2026-11-28T09:32:17.9948896Z adding 'httpie/cli/argtypes.py'
+2026-11-28T09:32:17.9949131Z adding 'httpie/cli/constants.py'
+2026-11-28T09:32:17.9949375Z adding 'httpie/cli/definition.py'
+2026-11-28T09:32:17.9949626Z adding 'httpie/cli/dicts.py'
+2026-11-28T09:32:17.9949871Z adding 'httpie/cli/exceptions.py'
+2026-11-28T09:32:17.9950123Z adding 'httpie/cli/options.py'
+2026-11-28T09:32:17.9950370Z adding 'httpie/cli/requestitems.py'
+2026-11-28T09:32:17.9950630Z adding 'httpie/cli/utils.py'
+2026-11-28T09:32:17.9951013Z adding 'httpie/cli/nested_json/__init__.py'
+2026-11-28T09:32:17.9951327Z adding 'httpie/cli/nested_json/errors.py'
+2026-11-28T09:32:17.9951631Z adding 'httpie/cli/nested_json/interpret.py'
+2026-11-28T09:32:17.9951927Z adding 'httpie/cli/nested_json/parse.py'
+2026-11-28T09:32:17.9952206Z adding 'httpie/cli/nested_json/tokens.py'
+2026-11-28T09:32:17.9952497Z adding 'httpie/internal/__build_channel__.py'
+2026-11-28T09:32:17.9952786Z adding 'httpie/internal/__init__.py'
+2026-11-28T09:32:17.9953056Z adding 'httpie/internal/daemon_runner.py'
+2026-11-28T09:32:17.9953331Z adding 'httpie/internal/daemons.py'
+2026-11-28T09:32:17.9953600Z adding 'httpie/internal/update_warnings.py'
+2026-11-28T09:32:17.9953888Z adding 'httpie/legacy/__init__.py'
+2026-11-28T09:32:17.9954307Z adding 'httpie/legacy/v3_1_0_session_cookie_format.py'
+2026-11-28T09:32:17.9954656Z adding 'httpie/legacy/v3_2_0_session_header_format.py'
+2026-11-28T09:32:17.9954963Z adding 'httpie/manager/__init__.py'
+2026-11-28T09:32:17.9955219Z adding 'httpie/manager/__main__.py'
+2026-11-28T09:32:17.9955468Z adding 'httpie/manager/cli.py'
+2026-11-28T09:32:17.9955712Z adding 'httpie/manager/compat.py'
+2026-11-28T09:32:17.9955974Z adding 'httpie/manager/core.py'
+2026-11-28T09:32:17.9956227Z adding 'httpie/manager/tasks/__init__.py'
+2026-11-28T09:32:17.9956524Z adding 'httpie/manager/tasks/check_updates.py'
+2026-11-28T09:32:17.9956839Z adding 'httpie/manager/tasks/export_args.py'
+2026-11-28T09:32:17.9957251Z adding 'httpie/manager/tasks/plugins.py'
+2026-11-28T09:32:17.9957535Z adding 'httpie/manager/tasks/sessions.py'
+2026-11-28T09:32:17.9957809Z adding 'httpie/output/__init__.py'
+2026-11-28T09:32:17.9958064Z adding 'httpie/output/models.py'
+2026-11-28T09:32:17.9958321Z adding 'httpie/output/processing.py'
+2026-11-28T09:32:17.9958589Z adding 'httpie/output/streams.py'
+2026-11-28T09:32:17.9958838Z adding 'httpie/output/utils.py'
+2026-11-28T09:32:17.9959078Z adding 'httpie/output/writer.py'
+2026-11-28T09:32:17.9959346Z adding 'httpie/output/formatters/__init__.py'
+2026-11-28T09:32:17.9959655Z adding 'httpie/output/formatters/colors.py'
+2026-11-28T09:32:17.9959949Z adding 'httpie/output/formatters/headers.py'
+2026-11-28T09:32:17.9960235Z adding 'httpie/output/formatters/json.py'
+2026-11-28T09:32:17.9960508Z adding 'httpie/output/formatters/xml.py'
+2026-11-28T09:32:17.9960783Z adding 'httpie/output/lexers/__init__.py'
+2026-11-28T09:32:17.9961054Z adding 'httpie/output/lexers/common.py'
+2026-11-28T09:32:17.9961325Z adding 'httpie/output/lexers/http.py'
+2026-11-28T09:32:17.9961589Z adding 'httpie/output/lexers/json.py'
+2026-11-28T09:32:17.9961855Z adding 'httpie/output/lexers/metadata.py'
+2026-11-28T09:32:17.9962123Z adding 'httpie/output/ui/__init__.py'
+2026-11-28T09:32:17.9962395Z adding 'httpie/output/ui/man_pages.py'
+2026-11-28T09:32:17.9962668Z adding 'httpie/output/ui/palette.py'
+2026-11-28T09:32:17.9962928Z adding 'httpie/output/ui/rich_help.py'
+2026-11-28T09:32:17.9963197Z adding 'httpie/output/ui/rich_palette.py'
+2026-11-28T09:32:17.9963486Z adding 'httpie/output/ui/rich_progress.py'
+2026-11-28T09:32:17.9963766Z adding 'httpie/output/ui/rich_utils.py'
+2026-11-28T09:32:17.9964031Z adding 'httpie/plugins/__init__.py'
+2026-11-28T09:32:17.9964283Z adding 'httpie/plugins/base.py'
+2026-11-28T09:32:17.9964530Z adding 'httpie/plugins/builtin.py'
+2026-11-28T09:32:17.9964786Z adding 'httpie/plugins/manager.py'
+2026-11-28T09:32:17.9965048Z adding 'httpie/plugins/registry.py'
+2026-11-28T09:32:17.9965344Z adding 'httpie-3.2.4.data/data/share/man/man1/http.1'
+2026-11-28T09:32:17.9965697Z adding 'httpie-3.2.4.data/data/share/man/man1/httpie.1'
+2026-11-28T09:32:17.9966053Z adding 'httpie-3.2.4.data/data/share/man/man1/https.1'
+2026-11-28T09:32:17.9966392Z adding 'httpie-3.2.4.dist-info/licenses/AUTHORS.md'
+2026-11-28T09:32:17.9966725Z adding 'httpie-3.2.4.dist-info/licenses/LICENSE'
+2026-11-28T09:32:17.9967131Z adding 'httpie-3.2.4.dist-info/METADATA'
+2026-11-28T09:32:17.9967402Z adding 'httpie-3.2.4.dist-info/WHEEL'
+2026-11-28T09:32:17.9967873Z adding 'httpie-3.2.4.dist-info/entry_points.txt'
+2026-11-28T09:32:17.9968202Z adding 'httpie-3.2.4.dist-info/top_level.txt'
+2026-11-28T09:32:17.9968488Z adding 'httpie-3.2.4.dist-info/RECORD'
+2026-11-28T09:32:17.9968755Z removing build/bdist.linux-x86_64/wheel
+2026-11-28T09:32:17.9969041Z WARNING License classifiers are deprecated.
+2026-11-28T09:32:17.9969310Z !!
+2026-11-28T09:32:17.9969404Z 
+2026-11-28T09:32:17.9969537Z         ********************************************************************************
+2026-11-28T09:32:17.9970038Z         Please consider removing the following classifiers in favor of a SPDX license expression:
+2026-11-28T09:32:17.9970402Z 
+2026-11-28T09:32:17.9970529Z         License :: OSI Approved :: BSD License
+2026-11-28T09:32:17.9970726Z 
+2026-11-28T09:32:17.9971154Z         See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+2026-11-28T09:32:17.9971675Z         ********************************************************************************
+2026-11-28T09:32:17.9971901Z 
+2026-11-28T09:32:17.9971977Z !!
+2026-11-28T09:32:17.9972189Z Successfully built httpie-3.2.4-py3-none-any.whl
+2026-11-28T09:33:44.9915942Z 
+2026-11-28T09:33:44.9918401Z refactored-install exit 0
+2026-11-28T09:33:44.9919045Z Obtaining file:///home/runner/work/cli/cli
+2026-11-28T09:33:44.9919725Z   Preparing metadata (setup.py): started
+2026-11-28T09:33:44.9920434Z   Preparing metadata (setup.py): finished with status 'done'
+2026-11-28T09:33:44.9921175Z Installing collected packages: httpie
+2026-11-28T09:33:44.9921731Z   Attempting uninstall: httpie
+2026-11-28T09:33:44.9922277Z     Found existing installation: httpie 3.2.4
+2026-11-28T09:33:44.9922841Z     Uninstalling httpie-3.2.4:
+2026-11-28T09:33:44.9923344Z       Successfully uninstalled httpie-3.2.4
+2026-11-28T09:33:44.9923995Z   Running setup.py develop for httpie
+2026-11-28T09:33:44.9924575Z Successfully installed httpie-3.2.4
+2026-11-28T09:33:44.9924942Z 
+2026-11-28T09:33:44.9925245Z [notice] A new release of pip is available: 24.0 -> 26.0.1
+2026-11-28T09:33:44.9925983Z [notice] To update, run: pip install --upgrade pip
+2026-11-28T09:33:44.9926326Z 
+2026-11-28T09:33:44.9926478Z refactored-focused exit 0
+2026-11-28T09:33:44.9926916Z ..................                                                       [100%]
+2026-11-28T09:33:44.9927590Z 18 passed in 0.11s
+2026-11-28T09:33:44.9927787Z 
+2026-11-28T09:33:44.9927924Z refactored-suite exit 0
+2026-11-28T09:33:44.9928366Z ...........................................s............................ [  6%]
+2026-11-28T09:33:44.9928916Z ...........................s............................................ [ 13%]
+2026-11-28T09:33:44.9929288Z ..............................................s......................... [ 20%]
+2026-11-28T09:33:44.9929635Z ........................................................................ [ 27%]
+2026-11-28T09:33:44.9929976Z ........................................................................ [ 34%]
+2026-11-28T09:33:44.9930327Z ........................................................................ [ 41%]
+2026-11-28T09:33:44.9930660Z ........................................................................ [ 48%]
+2026-11-28T09:33:44.9930987Z ........................................................................ [ 54%]
+2026-11-28T09:33:44.9931317Z ........................................................................ [ 61%]
+2026-11-28T09:33:44.9931651Z ............................................xxx......................... [ 68%]
+2026-11-28T09:33:44.9931996Z ........................................................................ [ 75%]
+2026-11-28T09:33:44.9932338Z ............................s....x...................................... [ 82%]
+2026-11-28T09:33:44.9932956Z ..................................pytest-httpbin server hit an exception serving request: [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1147)
+2026-11-28T09:33:44.9933547Z attempting to ignore so the rest of the tests can run
+2026-11-28T09:33:44.9934294Z .pytest-httpbin server hit an exception serving request: [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1147)
+2026-11-28T09:33:44.9934814Z attempting to ignore so the rest of the tests can run
+2026-11-28T09:33:44.9935310Z .....pytest-httpbin server hit an exception serving request: TLS/SSL connection has been closed (EOF) (_ssl.c:1147)
+2026-11-28T09:33:44.9935820Z attempting to ignore so the rest of the tests can run
+2026-11-28T09:33:44.9936095Z ................................ [ 89%]
+2026-11-28T09:33:44.9936383Z ........................................................................ [ 96%]
+2026-11-28T09:33:44.9937567Z s.........................................                               [100%]/opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/cli/cli/tests/fixtures/test.txt'>
+2026-11-28T09:33:44.9938664Z   gc.collect()
+2026-11-28T09:33:44.9938965Z ResourceWarning: Enable tracemalloc to get the object allocation traceback
+2026-11-28T09:33:44.9939894Z /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/cli/cli/tests/fixtures/test.txt'>
+2026-11-28T09:33:44.9940684Z   gc.collect()
+2026-11-28T09:33:44.9940974Z ResourceWarning: Enable tracemalloc to get the object allocation traceback
+2026-11-28T09:33:44.9941859Z /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/cli/cli/tests/fixtures/test.txt'>
+2026-11-28T09:33:44.9942681Z   gc.collect()
+2026-11-28T09:33:44.9942986Z ResourceWarning: Enable tracemalloc to get the object allocation traceback
+2026-11-28T09:33:44.9943946Z /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/cli/cli/tests/fixtures/test.txt'>
+2026-11-28T09:33:44.9944782Z   gc.collect()
+2026-11-28T09:33:44.9945092Z ResourceWarning: Enable tracemalloc to get the object allocation traceback
+2026-11-28T09:33:44.9945392Z 
+2026-11-28T09:33:44.9945564Z 1041 passed, 5 skipped, 4 xfailed, 123 warnings in 81.63s (0:01:21)
+2026-11-28T09:33:44.9946015Z sys:1: ResourceWarning: unclosed file <_io.BufferedRandom name='addopts='>
+2026-11-28T09:33:44.9946310Z 
+2026-11-28T09:33:44.9946399Z refactored-build exit 0
+2026-11-28T09:33:44.9946627Z t.py -> build/lib/httpie
+2026-11-28T09:33:44.9946888Z copying httpie/encoding.py -> build/lib/httpie
+2026-11-28T09:33:44.9948415Z copying httpie/core.py -> build/lib/httpie
+2026-11-28T09:33:44.9948970Z copying httpie/downloads.py -> build/lib/httpie
+2026-11-28T09:33:44.9949461Z copying httpie/__init__.py -> build/lib/httpie
+2026-11-28T09:33:44.9949777Z copying httpie/ssl_.py -> build/lib/httpie
+2026-11-28T09:33:44.9950080Z copying httpie/adapters.py -> build/lib/httpie
+2026-11-28T09:33:44.9950390Z copying httpie/cookies.py -> build/lib/httpie
+2026-11-28T09:33:44.9950695Z copying httpie/models.py -> build/lib/httpie
+2026-11-28T09:33:44.9950989Z copying httpie/config.py -> build/lib/httpie
+2026-11-28T09:33:44.9951347Z copying httpie/plugins/manager.py -> build/lib/httpie/plugins
+2026-11-28T09:33:44.9951763Z copying httpie/plugins/builtin.py -> build/lib/httpie/plugins
+2026-11-28T09:33:44.9952195Z copying httpie/plugins/registry.py -> build/lib/httpie/plugins
+2026-11-28T09:33:44.9952599Z copying httpie/plugins/__init__.py -> build/lib/httpie/plugins
+2026-11-28T09:33:44.9953025Z copying httpie/plugins/base.py -> build/lib/httpie/plugins
+2026-11-28T09:33:44.9953402Z copying httpie/cli/definition.py -> build/lib/httpie/cli
+2026-11-28T09:33:44.9953757Z copying httpie/cli/options.py -> build/lib/httpie/cli
+2026-11-28T09:33:44.9954098Z copying httpie/cli/utils.py -> build/lib/httpie/cli
+2026-11-28T09:33:44.9954424Z copying httpie/cli/dicts.py -> build/lib/httpie/cli
+2026-11-28T09:33:44.9954766Z copying httpie/cli/exceptions.py -> build/lib/httpie/cli
+2026-11-28T09:33:44.9955286Z copying httpie/cli/argparser.py -> build/lib/httpie/cli
+2026-11-28T09:33:44.9955655Z copying httpie/cli/__init__.py -> build/lib/httpie/cli
+2026-11-28T09:33:44.9956067Z copying httpie/cli/argtypes.py -> build/lib/httpie/cli
+2026-11-28T09:33:44.9956493Z copying httpie/cli/requestitems.py -> build/lib/httpie/cli
+2026-11-28T09:33:44.9956889Z copying httpie/cli/constants.py -> build/lib/httpie/cli
+2026-11-28T09:33:44.9957701Z copying httpie/manager/compat.py -> build/lib/httpie/manager
+2026-11-28T09:33:44.9958239Z copying httpie/manager/__main__.py -> build/lib/httpie/manager
+2026-11-28T09:33:44.9958729Z copying httpie/manager/core.py -> build/lib/httpie/manager
+2026-11-28T09:33:44.9959169Z copying httpie/manager/__init__.py -> build/lib/httpie/manager
+2026-11-28T09:33:44.9959734Z copying httpie/manager/cli.py -> build/lib/httpie/manager
+2026-11-28T09:33:44.9960256Z copying httpie/output/utils.py -> build/lib/httpie/output
+2026-11-28T09:33:45.0009156Z copying httpie/output/processing.py -> build/lib/httpie/output
+2026-11-28T09:33:45.0009885Z copying httpie/output/__init__.py -> build/lib/httpie/output
+2026-11-28T09:33:45.0010433Z copying httpie/output/streams.py -> build/lib/httpie/output
+2026-11-28T09:33:45.0010798Z copying httpie/output/models.py -> build/lib/httpie/output
+2026-11-28T09:33:45.0011154Z copying httpie/output/writer.py -> build/lib/httpie/output
+2026-11-28T09:33:45.0011535Z copying httpie/internal/daemons.py -> build/lib/httpie/internal
+2026-11-28T09:33:45.0011961Z copying httpie/internal/__build_channel__.py -> build/lib/httpie/internal
+2026-11-28T09:33:45.0012383Z copying httpie/internal/__init__.py -> build/lib/httpie/internal
+2026-11-28T09:33:45.0012798Z copying httpie/internal/daemon_runner.py -> build/lib/httpie/internal
+2026-11-28T09:33:45.0013241Z copying httpie/internal/update_warnings.py -> build/lib/httpie/internal
+2026-11-28T09:33:45.0013726Z copying httpie/legacy/v3_1_0_session_cookie_format.py -> build/lib/httpie/legacy
+2026-11-28T09:33:45.0014208Z copying httpie/legacy/v3_2_0_session_header_format.py -> build/lib/httpie/legacy
+2026-11-28T09:33:45.0014647Z copying httpie/legacy/__init__.py -> build/lib/httpie/legacy
+2026-11-28T09:33:45.0015078Z copying httpie/cli/nested_json/interpret.py -> build/lib/httpie/cli/nested_json
+2026-11-28T09:33:45.0015549Z copying httpie/cli/nested_json/parse.py -> build/lib/httpie/cli/nested_json
+2026-11-28T09:33:45.0016057Z copying httpie/cli/nested_json/errors.py -> build/lib/httpie/cli/nested_json
+2026-11-28T09:33:45.0016519Z copying httpie/cli/nested_json/tokens.py -> build/lib/httpie/cli/nested_json
+2026-11-28T09:33:45.0017980Z copying httpie/cli/nested_json/__init__.py -> build/lib/httpie/cli/nested_json
+2026-11-28T09:33:45.0018766Z copying httpie/manager/tasks/sessions.py -> build/lib/httpie/manager/tasks
+2026-11-28T09:33:45.0019265Z copying httpie/manager/tasks/plugins.py -> build/lib/httpie/manager/tasks
+2026-11-28T09:33:45.0019760Z copying httpie/manager/tasks/check_updates.py -> build/lib/httpie/manager/tasks
+2026-11-28T09:33:45.0020509Z copying httpie/manager/tasks/__init__.py -> build/lib/httpie/manager/tasks
+2026-11-28T09:33:45.0021295Z copying httpie/manager/tasks/export_args.py -> build/lib/httpie/manager/tasks
+2026-11-28T09:33:45.0022112Z copying httpie/output/lexers/common.py -> build/lib/httpie/output/lexers
+2026-11-28T09:33:45.0022864Z copying httpie/output/lexers/json.py -> build/lib/httpie/output/lexers
+2026-11-28T09:33:45.0023648Z copying httpie/output/lexers/http.py -> build/lib/httpie/output/lexers
+2026-11-28T09:33:45.0024340Z copying httpie/output/lexers/metadata.py -> build/lib/httpie/output/lexers
+2026-11-28T09:33:45.0024906Z copying httpie/output/lexers/__init__.py -> build/lib/httpie/output/lexers
+2026-11-28T09:33:45.0025385Z copying httpie/output/formatters/headers.py -> build/lib/httpie/output/formatters
+2026-11-28T09:33:45.0025900Z copying httpie/output/formatters/xml.py -> build/lib/httpie/output/formatters
+2026-11-28T09:33:45.0026378Z copying httpie/output/formatters/json.py -> build/lib/httpie/output/formatters
+2026-11-28T09:33:45.0029614Z copying httpie/output/formatters/colors.py -> build/lib/httpie/output/formatters
+2026-11-28T09:33:45.0030235Z copying httpie/output/formatters/__init__.py -> build/lib/httpie/output/formatters
+2026-11-28T09:33:45.0030734Z copying httpie/output/ui/rich_progress.py -> build/lib/httpie/output/ui
+2026-11-28T09:33:45.0031180Z copying httpie/output/ui/rich_help.py -> build/lib/httpie/output/ui
+2026-11-28T09:33:45.0031588Z copying httpie/output/ui/palette.py -> build/lib/httpie/output/ui
+2026-11-28T09:33:45.0031984Z copying httpie/output/ui/man_pages.py -> build/lib/httpie/output/ui
+2026-11-28T09:33:45.0032385Z copying httpie/output/ui/__init__.py -> build/lib/httpie/output/ui
+2026-11-28T09:33:45.0032790Z copying httpie/output/ui/rich_utils.py -> build/lib/httpie/output/ui
+2026-11-28T09:33:45.0033321Z copying httpie/output/ui/rich_palette.py -> build/lib/httpie/output/ui
+2026-11-28T09:33:45.0033683Z installing to build/bdist.linux-x86_64/wheel
+2026-11-28T09:33:45.0033939Z running install
+2026-11-28T09:33:45.0034122Z running install_lib
+2026-11-28T09:33:45.0034337Z creating build/bdist.linux-x86_64/wheel
+2026-11-28T09:33:45.0034613Z creating build/bdist.linux-x86_64/wheel/httpie
+2026-11-28T09:33:45.0034992Z copying build/lib/httpie/compat.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:33:45.0035474Z copying build/lib/httpie/sessions.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:33:45.0035939Z copying build/lib/httpie/utils.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:33:45.0036394Z copying build/lib/httpie/uploads.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:33:45.0036802Z creating build/bdist.linux-x86_64/wheel/httpie/plugins
+2026-11-28T09:33:45.0037525Z copying build/lib/httpie/plugins/manager.py -> build/bdist.linux-x86_64/wheel/./httpie/plugins
+2026-11-28T09:33:45.0038117Z copying build/lib/httpie/plugins/builtin.py -> build/bdist.linux-x86_64/wheel/./httpie/plugins
+2026-11-28T09:33:45.0038739Z copying build/lib/httpie/plugins/registry.py -> build/bdist.linux-x86_64/wheel/./httpie/plugins
+2026-11-28T09:33:45.0039333Z copying build/lib/httpie/plugins/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/plugins
+2026-11-28T09:33:45.0039892Z copying build/lib/httpie/plugins/base.py -> build/bdist.linux-x86_64/wheel/./httpie/plugins
+2026-11-28T09:33:45.0040423Z copying build/lib/httpie/status.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:33:45.0040889Z copying build/lib/httpie/__main__.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:33:45.0041352Z copying build/lib/httpie/context.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:33:45.0041816Z copying build/lib/httpie/client.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:33:45.0042275Z copying build/lib/httpie/encoding.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:33:45.0042730Z copying build/lib/httpie/core.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:33:45.0043111Z creating build/bdist.linux-x86_64/wheel/httpie/cli
+2026-11-28T09:33:45.0043536Z copying build/lib/httpie/cli/definition.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:33:45.0044058Z copying build/lib/httpie/cli/options.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:33:45.0044574Z copying build/lib/httpie/cli/utils.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:33:45.0045064Z copying build/lib/httpie/cli/dicts.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:33:45.0045574Z copying build/lib/httpie/cli/exceptions.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:33:45.0046034Z creating build/bdist.linux-x86_64/wheel/httpie/cli/nested_json
+2026-11-28T09:33:45.0046561Z copying build/lib/httpie/cli/nested_json/interpret.py -> build/bdist.linux-x86_64/wheel/./httpie/cli/nested_json
+2026-11-28T09:33:45.0047397Z copying build/lib/httpie/cli/nested_json/parse.py -> build/bdist.linux-x86_64/wheel/./httpie/cli/nested_json
+2026-11-28T09:33:45.0048165Z copying build/lib/httpie/cli/nested_json/errors.py -> build/bdist.linux-x86_64/wheel/./httpie/cli/nested_json
+2026-11-28T09:33:45.0048808Z copying build/lib/httpie/cli/nested_json/tokens.py -> build/bdist.linux-x86_64/wheel/./httpie/cli/nested_json
+2026-11-28T09:33:45.0049446Z copying build/lib/httpie/cli/nested_json/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/cli/nested_json
+2026-11-28T09:33:45.0050032Z copying build/lib/httpie/cli/argparser.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:33:45.0050551Z copying build/lib/httpie/cli/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:33:45.0051056Z copying build/lib/httpie/cli/argtypes.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:33:45.0051603Z copying build/lib/httpie/cli/requestitems.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:33:45.0052250Z copying build/lib/httpie/cli/constants.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:33:45.0052778Z copying build/lib/httpie/downloads.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:33:45.0053189Z creating build/bdist.linux-x86_64/wheel/httpie/manager
+2026-11-28T09:33:45.0053627Z copying build/lib/httpie/manager/compat.py -> build/bdist.linux-x86_64/wheel/./httpie/manager
+2026-11-28T09:33:45.0054187Z copying build/lib/httpie/manager/__main__.py -> build/bdist.linux-x86_64/wheel/./httpie/manager
+2026-11-28T09:33:45.0054733Z copying build/lib/httpie/manager/core.py -> build/bdist.linux-x86_64/wheel/./httpie/manager
+2026-11-28T09:33:45.0055296Z copying build/lib/httpie/manager/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/manager
+2026-11-28T09:33:45.0055849Z copying build/lib/httpie/manager/cli.py -> build/bdist.linux-x86_64/wheel/./httpie/manager
+2026-11-28T09:33:45.0056309Z creating build/bdist.linux-x86_64/wheel/httpie/manager/tasks
+2026-11-28T09:33:45.0056809Z copying build/lib/httpie/manager/tasks/sessions.py -> build/bdist.linux-x86_64/wheel/./httpie/manager/tasks
+2026-11-28T09:33:45.0057716Z copying build/lib/httpie/manager/tasks/plugins.py -> build/bdist.linux-x86_64/wheel/./httpie/manager/tasks
+2026-11-28T09:33:45.0058370Z copying build/lib/httpie/manager/tasks/check_updates.py -> build/bdist.linux-x86_64/wheel/./httpie/manager/tasks
+2026-11-28T09:33:45.0059037Z copying build/lib/httpie/manager/tasks/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/manager/tasks
+2026-11-28T09:33:45.0059687Z copying build/lib/httpie/manager/tasks/export_args.py -> build/bdist.linux-x86_64/wheel/./httpie/manager/tasks
+2026-11-28T09:33:45.0060258Z copying build/lib/httpie/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:33:45.0060720Z copying build/lib/httpie/ssl_.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:33:45.0061110Z creating build/bdist.linux-x86_64/wheel/httpie/output
+2026-11-28T09:33:45.0061460Z creating build/bdist.linux-x86_64/wheel/httpie/output/lexers
+2026-11-28T09:33:45.0061953Z copying build/lib/httpie/output/lexers/common.py -> build/bdist.linux-x86_64/wheel/./httpie/output/lexers
+2026-11-28T09:33:45.0062581Z copying build/lib/httpie/output/lexers/json.py -> build/bdist.linux-x86_64/wheel/./httpie/output/lexers
+2026-11-28T09:33:45.0063198Z copying build/lib/httpie/output/lexers/http.py -> build/bdist.linux-x86_64/wheel/./httpie/output/lexers
+2026-11-28T09:33:45.0063832Z copying build/lib/httpie/output/lexers/metadata.py -> build/bdist.linux-x86_64/wheel/./httpie/output/lexers
+2026-11-28T09:33:45.0064464Z copying build/lib/httpie/output/lexers/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/output/lexers
+2026-11-28T09:33:45.0064978Z creating build/bdist.linux-x86_64/wheel/httpie/output/formatters
+2026-11-28T09:33:45.0065520Z copying build/lib/httpie/output/formatters/headers.py -> build/bdist.linux-x86_64/wheel/./httpie/output/formatters
+2026-11-28T09:33:45.0066206Z copying build/lib/httpie/output/formatters/xml.py -> build/bdist.linux-x86_64/wheel/./httpie/output/formatters
+2026-11-28T09:33:45.0067140Z copying build/lib/httpie/output/formatters/json.py -> build/bdist.linux-x86_64/wheel/./httpie/output/formatters
+2026-11-28T09:33:45.0067882Z copying build/lib/httpie/output/formatters/colors.py -> build/bdist.linux-x86_64/wheel/./httpie/output/formatters
+2026-11-28T09:33:45.0068603Z copying build/lib/httpie/output/formatters/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/output/formatters
+2026-11-28T09:33:45.0069244Z copying build/lib/httpie/output/utils.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:33:45.0069813Z copying build/lib/httpie/output/processing.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:33:45.0070280Z creating build/bdist.linux-x86_64/wheel/httpie/output/ui
+2026-11-28T09:33:45.0070779Z copying build/lib/httpie/output/ui/rich_progress.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:33:45.0071499Z copying build/lib/httpie/output/ui/rich_help.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:33:45.0072100Z copying build/lib/httpie/output/ui/palette.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:33:45.0072695Z copying build/lib/httpie/output/ui/man_pages.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:33:45.0073285Z copying build/lib/httpie/output/ui/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:33:45.0073873Z copying build/lib/httpie/output/ui/rich_utils.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:33:45.0074476Z copying build/lib/httpie/output/ui/rich_palette.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:33:45.0075053Z copying build/lib/httpie/output/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:33:45.0075597Z copying build/lib/httpie/output/streams.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:33:45.0076151Z copying build/lib/httpie/output/models.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:33:45.0076702Z copying build/lib/httpie/output/writer.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:33:45.0077461Z copying build/lib/httpie/adapters.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:33:45.0077953Z copying build/lib/httpie/cookies.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:33:45.0078418Z copying build/lib/httpie/models.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:33:45.0078871Z copying build/lib/httpie/config.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:33:45.0079270Z creating build/bdist.linux-x86_64/wheel/httpie/internal
+2026-11-28T09:33:45.0079756Z copying build/lib/httpie/internal/daemons.py -> build/bdist.linux-x86_64/wheel/./httpie/internal
+2026-11-28T09:33:45.0080367Z copying build/lib/httpie/internal/__build_channel__.py -> build/bdist.linux-x86_64/wheel/./httpie/internal
+2026-11-28T09:33:45.0080973Z copying build/lib/httpie/internal/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/internal
+2026-11-28T09:33:45.0081568Z copying build/lib/httpie/internal/daemon_runner.py -> build/bdist.linux-x86_64/wheel/./httpie/internal
+2026-11-28T09:33:45.0082193Z copying build/lib/httpie/internal/update_warnings.py -> build/bdist.linux-x86_64/wheel/./httpie/internal
+2026-11-28T09:33:45.0082678Z creating build/bdist.linux-x86_64/wheel/httpie/legacy
+2026-11-28T09:33:45.0083179Z copying build/lib/httpie/legacy/v3_1_0_session_cookie_format.py -> build/bdist.linux-x86_64/wheel/./httpie/legacy
+2026-11-28T09:33:45.0083847Z copying build/lib/httpie/legacy/v3_2_0_session_header_format.py -> build/bdist.linux-x86_64/wheel/./httpie/legacy
+2026-11-28T09:33:45.0084453Z copying build/lib/httpie/legacy/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/legacy
+2026-11-28T09:33:45.0084851Z running install_data
+2026-11-28T09:33:45.0085116Z creating build/bdist.linux-x86_64/wheel/httpie-3.2.4.data/data
+2026-11-28T09:33:45.0085541Z creating build/bdist.linux-x86_64/wheel/httpie-3.2.4.data/data/share/man/man1
+2026-11-28T09:33:45.0086054Z copying extras/man/http.1 -> build/bdist.linux-x86_64/wheel/httpie-3.2.4.data/data/share/man/man1
+2026-11-28T09:33:45.0086736Z copying extras/man/https.1 -> build/bdist.linux-x86_64/wheel/httpie-3.2.4.data/data/share/man/man1
+2026-11-28T09:33:45.0087534Z copying extras/man/httpie.1 -> build/bdist.linux-x86_64/wheel/httpie-3.2.4.data/data/share/man/man1
+2026-11-28T09:33:45.0087951Z running install_egg_info
+2026-11-28T09:33:45.0088145Z running egg_info
+2026-11-28T09:33:45.0088338Z writing httpie.egg-info/PKG-INFO
+2026-11-28T09:33:45.0088638Z writing dependency_links to httpie.egg-info/dependency_links.txt
+2026-11-28T09:33:45.0089006Z writing entry points to httpie.egg-info/entry_points.txt
+2026-11-28T09:33:45.0089337Z writing requirements to httpie.egg-info/requires.txt
+2026-11-28T09:33:45.0089658Z writing top-level names to httpie.egg-info/top_level.txt
+2026-11-28T09:33:45.0090102Z reading manifest file 'httpie.egg-info/SOURCES.txt'
+2026-11-28T09:33:45.0090398Z reading manifest template 'MANIFEST.in'
+2026-11-28T09:33:45.0090643Z adding license file 'LICENSE'
+2026-11-28T09:33:45.0090865Z adding license file 'AUTHORS.md'
+2026-11-28T09:33:45.0091124Z writing manifest file 'httpie.egg-info/SOURCES.txt'
+2026-11-28T09:33:45.0091538Z Copying httpie.egg-info to build/bdist.linux-x86_64/wheel/./httpie-3.2.4-py3.9.egg-info
+2026-11-28T09:33:45.0091930Z running install_scripts
+2026-11-28T09:33:45.0092243Z creating build/bdist.linux-x86_64/wheel/httpie-3.2.4.dist-info/WHEEL
+2026-11-28T09:33:45.0093061Z creating '/home/runner/work/cli/cli/case-study-3-track-a/evidence-tests/refactored-wheel/.tmp-9wwt0lgi/httpie-3.2.4-py3-none-any.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+2026-11-28T09:33:45.0093770Z adding 'httpie/__init__.py'
+2026-11-28T09:33:45.0093982Z adding 'httpie/__main__.py'
+2026-11-28T09:33:45.0094190Z adding 'httpie/adapters.py'
+2026-11-28T09:33:45.0094413Z adding 'httpie/client.py'
+2026-11-28T09:33:45.0094630Z adding 'httpie/compat.py'
+2026-11-28T09:33:45.0094828Z adding 'httpie/config.py'
+2026-11-28T09:33:45.0095026Z adding 'httpie/context.py'
+2026-11-28T09:33:45.0095232Z adding 'httpie/cookies.py'
+2026-11-28T09:33:45.0095437Z adding 'httpie/core.py'
+2026-11-28T09:33:45.0095645Z adding 'httpie/downloads.py'
+2026-11-28T09:33:45.0095861Z adding 'httpie/encoding.py'
+2026-11-28T09:33:45.0096078Z adding 'httpie/models.py'
+2026-11-28T09:33:45.0096275Z adding 'httpie/sessions.py'
+2026-11-28T09:33:45.0096471Z adding 'httpie/ssl_.py'
+2026-11-28T09:33:45.0096666Z adding 'httpie/status.py'
+2026-11-28T09:33:45.0096868Z adding 'httpie/uploads.py'
+2026-11-28T09:33:45.0097246Z adding 'httpie/utils.py'
+2026-11-28T09:33:45.0097453Z adding 'httpie/cli/__init__.py'
+2026-11-28T09:33:45.0097708Z adding 'httpie/cli/argparser.py'
+2026-11-28T09:33:45.0097931Z adding 'httpie/cli/argtypes.py'
+2026-11-28T09:33:45.0098150Z adding 'httpie/cli/constants.py'
+2026-11-28T09:33:45.0098382Z adding 'httpie/cli/definition.py'
+2026-11-28T09:33:45.0098608Z adding 'httpie/cli/dicts.py'
+2026-11-28T09:33:45.0098832Z adding 'httpie/cli/exceptions.py'
+2026-11-28T09:33:45.0099064Z adding 'httpie/cli/options.py'
+2026-11-28T09:33:45.0099290Z adding 'httpie/cli/requestitems.py'
+2026-11-28T09:33:45.0099527Z adding 'httpie/cli/utils.py'
+2026-11-28T09:33:45.0099793Z adding 'httpie/cli/nested_json/__init__.py'
+2026-11-28T09:33:45.0100085Z adding 'httpie/cli/nested_json/errors.py'
+2026-11-28T09:33:45.0100376Z adding 'httpie/cli/nested_json/interpret.py'
+2026-11-28T09:33:45.0100666Z adding 'httpie/cli/nested_json/parse.py'
+2026-11-28T09:33:45.0100946Z adding 'httpie/cli/nested_json/tokens.py'
+2026-11-28T09:33:45.0101240Z adding 'httpie/internal/__build_channel__.py'
+2026-11-28T09:33:45.0101532Z adding 'httpie/internal/__init__.py'
+2026-11-28T09:33:45.0101805Z adding 'httpie/internal/daemon_runner.py'
+2026-11-28T09:33:45.0102075Z adding 'httpie/internal/daemons.py'
+2026-11-28T09:33:45.0102341Z adding 'httpie/internal/update_warnings.py'
+2026-11-28T09:33:45.0102630Z adding 'httpie/legacy/__init__.py'
+2026-11-28T09:33:45.0102922Z adding 'httpie/legacy/v3_1_0_session_cookie_format.py'
+2026-11-28T09:33:45.0103268Z adding 'httpie/legacy/v3_2_0_session_header_format.py'
+2026-11-28T09:33:45.0103696Z adding 'httpie/manager/__init__.py'
+2026-11-28T09:33:45.0103954Z adding 'httpie/manager/__main__.py'
+2026-11-28T09:33:45.0104212Z adding 'httpie/manager/cli.py'
+2026-11-28T09:33:45.0104458Z adding 'httpie/manager/compat.py'
+2026-11-28T09:33:45.0104721Z adding 'httpie/manager/core.py'
+2026-11-28T09:33:45.0104971Z adding 'httpie/manager/tasks/__init__.py'
+2026-11-28T09:33:45.0105277Z adding 'httpie/manager/tasks/check_updates.py'
+2026-11-28T09:33:45.0105586Z adding 'httpie/manager/tasks/export_args.py'
+2026-11-28T09:33:45.0105880Z adding 'httpie/manager/tasks/plugins.py'
+2026-11-28T09:33:45.0106154Z adding 'httpie/manager/tasks/sessions.py'
+2026-11-28T09:33:45.0106421Z adding 'httpie/output/__init__.py'
+2026-11-28T09:33:45.0106791Z adding 'httpie/output/models.py'
+2026-11-28T09:33:45.0107284Z adding 'httpie/output/processing.py'
+2026-11-28T09:33:45.0107547Z adding 'httpie/output/streams.py'
+2026-11-28T09:33:45.0107797Z adding 'httpie/output/utils.py'
+2026-11-28T09:33:45.0108036Z adding 'httpie/output/writer.py'
+2026-11-28T09:33:45.0108304Z adding 'httpie/output/formatters/__init__.py'
+2026-11-28T09:33:45.0108602Z adding 'httpie/output/formatters/colors.py'
+2026-11-28T09:33:45.0108903Z adding 'httpie/output/formatters/headers.py'
+2026-11-28T09:33:45.0109191Z adding 'httpie/output/formatters/json.py'
+2026-11-28T09:33:45.0109501Z adding 'httpie/output/formatters/xml.py'
+2026-11-28T09:33:45.0109773Z adding 'httpie/output/lexers/__init__.py'
+2026-11-28T09:33:45.0110047Z adding 'httpie/output/lexers/common.py'
+2026-11-28T09:33:45.0110320Z adding 'httpie/output/lexers/http.py'
+2026-11-28T09:33:45.0110588Z adding 'httpie/output/lexers/json.py'
+2026-11-28T09:33:45.0110855Z adding 'httpie/output/lexers/metadata.py'
+2026-11-28T09:33:45.0111132Z adding 'httpie/output/ui/__init__.py'
+2026-11-28T09:33:45.0111392Z adding 'httpie/output/ui/man_pages.py'
+2026-11-28T09:33:45.0111655Z adding 'httpie/output/ui/palette.py'
+2026-11-28T09:33:45.0111917Z adding 'httpie/output/ui/rich_help.py'
+2026-11-28T09:33:45.0112186Z adding 'httpie/output/ui/rich_palette.py'
+2026-11-28T09:33:45.0112470Z adding 'httpie/output/ui/rich_progress.py'
+2026-11-28T09:33:45.0112753Z adding 'httpie/output/ui/rich_utils.py'
+2026-11-28T09:33:45.0113024Z adding 'httpie/plugins/__init__.py'
+2026-11-28T09:33:45.0113277Z adding 'httpie/plugins/base.py'
+2026-11-28T09:33:45.0113524Z adding 'httpie/plugins/builtin.py'
+2026-11-28T09:33:45.0113778Z adding 'httpie/plugins/manager.py'
+2026-11-28T09:33:45.0114025Z adding 'httpie/plugins/registry.py'
+2026-11-28T09:33:45.0114318Z adding 'httpie-3.2.4.data/data/share/man/man1/http.1'
+2026-11-28T09:33:45.0114670Z adding 'httpie-3.2.4.data/data/share/man/man1/httpie.1'
+2026-11-28T09:33:45.0115019Z adding 'httpie-3.2.4.data/data/share/man/man1/https.1'
+2026-11-28T09:33:45.0115366Z adding 'httpie-3.2.4.dist-info/licenses/AUTHORS.md'
+2026-11-28T09:33:45.0115690Z adding 'httpie-3.2.4.dist-info/licenses/LICENSE'
+2026-11-28T09:33:45.0116000Z adding 'httpie-3.2.4.dist-info/METADATA'
+2026-11-28T09:33:45.0116273Z adding 'httpie-3.2.4.dist-info/WHEEL'
+2026-11-28T09:33:45.0116530Z adding 'httpie-3.2.4.dist-info/entry_points.txt'
+2026-11-28T09:33:45.0116815Z adding 'httpie-3.2.4.dist-info/top_level.txt'
+2026-11-28T09:33:45.0117273Z adding 'httpie-3.2.4.dist-info/RECORD'
+2026-11-28T09:33:45.0117526Z removing build/bdist.linux-x86_64/wheel
+2026-11-28T09:33:45.0117782Z WARNING License classifiers are deprecated.
+2026-11-28T09:33:45.0118014Z !!
+2026-11-28T09:33:45.0118102Z 
+2026-11-28T09:33:45.0118216Z         ********************************************************************************
+2026-11-28T09:33:45.0118668Z         Please consider removing the following classifiers in favor of a SPDX license expression:
+2026-11-28T09:33:45.0118996Z 
+2026-11-28T09:33:45.0119129Z         License :: OSI Approved :: BSD License
+2026-11-28T09:33:45.0119298Z 
+2026-11-28T09:33:45.0119586Z         See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+2026-11-28T09:33:45.0120175Z         ********************************************************************************
+2026-11-28T09:33:45.0120390Z 
+2026-11-28T09:33:45.0120451Z !!
+2026-11-28T09:33:45.0120645Z Successfully built httpie-3.2.4-py3-none-any.whl
+2026-11-28T09:33:45.0120838Z 
+2026-11-28T09:33:45.0121261Z FINAL COMPARISON {"baseline": {"install": 0, "focused": 0, "suite": 0, "build": 0}, "refactored": {"install": 0, "focused": 0, "suite": 0, "build": 0}, "changed_outcomes": []}
+2026-11-28T09:33:45.0180454Z ##[group]Run actions/upload-artifact@v4
+2026-11-28T09:33:45.0180735Z with:
+2026-11-28T09:33:45.0180914Z   name: track-a-full-tests
+2026-11-28T09:33:45.0181159Z   path: case-study-3-track-a/evidence-tests/
+2026-11-28T09:33:45.0181424Z   if-no-files-found: warn
+2026-11-28T09:33:45.0181774Z   compression-level: 6
+2026-11-28T09:33:45.0181962Z   overwrite: false
+2026-11-28T09:33:45.0182149Z   include-hidden-files: false
+2026-11-28T09:33:45.0182350Z env:
+2026-11-28T09:33:45.0182509Z   CS3_INCLUDE_EXTERNAL: 1
+2026-11-28T09:33:45.0182768Z   pythonLocation: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:33:45.0183152Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib/pkgconfig
+2026-11-28T09:33:45.0183521Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:33:45.0183851Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:33:45.0184180Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:33:45.0184545Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib
+2026-11-28T09:33:45.0184827Z ##[endgroup]
+2026-11-28T09:33:45.1790489Z (node:3811) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-28T09:33:45.1791246Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-28T09:33:45.1901523Z With the provided path, there will be 25 files uploaded
+2026-11-28T09:33:45.1906326Z Artifact name is valid!
+2026-11-28T09:33:45.1907324Z Root directory input is valid!
+2026-11-28T09:33:45.5080972Z Beginning upload of artifact content to blob storage
+2026-11-28T09:33:45.5798271Z (node:3811) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-11-28T09:33:45.9641666Z Uploaded bytes 275511
+2026-11-28T09:33:46.0215077Z Finished uploading artifact content to blob storage!
+2026-11-28T09:33:46.0216193Z SHA256 digest of uploaded artifact zip is d1faab1dfffc181fa26de7de8b9ea12fe03555661b6b7c84537b80d652af5e25
+2026-11-28T09:33:46.0218787Z Finalizing artifact upload
+2026-11-28T09:33:46.3890082Z Artifact track-a-full-tests.zip successfully finalized. Artifact ID 15257971188
+2026-11-28T09:33:46.3891861Z Artifact track-a-full-tests has been successfully uploaded! Final size is 275511 bytes. Artifact ID is 15257971188
+2026-11-28T09:33:46.3897715Z Artifact download URL: https://github.com/AliDev-1/cli/actions/runs/46130770908/artifacts/15257971188
+2026-11-28T09:33:46.4085973Z Post job cleanup.
+2026-11-28T09:33:46.5224602Z (node:3823) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-28T09:33:46.5225441Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-28T09:33:46.5370832Z Post job cleanup.
+2026-11-28T09:33:46.6311234Z [command]/usr/bin/git version
+2026-11-28T09:33:46.6387843Z git version 2.56.1
+2026-11-28T09:33:46.6438231Z Temporarily overriding HOME='/home/runner/work/_temp/072dc004-8447-4076-bcae-b9cafcdfd32d' before making global git config changes
+2026-11-28T09:33:46.6467784Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-28T09:33:46.6468885Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cli/cli
+2026-11-28T09:33:46.6498551Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-28T09:33:46.6554761Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-28T09:33:46.6959689Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-28T09:33:46.7019800Z http.https://github.com/.extraheader
+2026-11-28T09:33:46.7031953Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-28T09:33:46.7099053Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-28T09:33:46.7343377Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-28T09:33:46.7389266Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-28T09:33:46.7778064Z Cleaning up orphan processes
+2026-11-28T09:33:46.8138119Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

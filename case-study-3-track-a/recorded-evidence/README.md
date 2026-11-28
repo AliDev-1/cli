@@ -36,6 +36,8 @@ AI assistance was used to orchestrate CPD, review source, prepare tests and edit
 The old upstream CI matrix and coverage workflow have separate environment failures; the study comparison must not be presented as proof that every inherited check passed.
 
 
-## Full-suite follow-up
+## Final full-suite verification
 
-[Unfiltered comparison](https://github.com/AliDev-1/cli/actions/runs/46129707838/job/140931963083) at `ad44071f361942e42ebabf95df36652afaaf4e94`: both versions recorded 1029 passed, 12 failed, 5 skipped and 4 xfailed, with zero deselections. The same twelve plugin-installation tests failed in both; no per-test outcome changed. Both focused runs passed 18 tests and both wheels built. `full-unfiltered-job.log` preserves the failure. This does not meet an all-tests-green claim; the failures remain unresolved.
+[Final workflow](https://github.com/AliDev-1/cli/actions/runs/46130770908), head `6867e174dc50b00039b91cac8d84c47c7f2f0097`: CPD, scoped regression, and full-suite jobs all pass. Both baseline and refactored full suites: **1041 passed, 5 skipped, 4 xfailed, zero deselected**, no changed outcomes; 18 focused passes each; both wheels build. Code style also passes. Set `CS3_INCLUDE_EXTERNAL=1` when invoking verify.py in a fresh checkout to run without the scope exclusions.
+
+`final-full-suite-job.log` and `final-scoped-job.log` record these final jobs. The first full comparison at `ad44071f361942e42ebabf95df36652afaaf4e94` had the same twelve plugin-installation failures on both versions (1029 passed, 5 skipped, 4 xfailed). Its `full-unfiltered-job.log` is preserved. Pinning pip to 24.0 resolved those failures without changing product code or existing test assertions. The separate diagnostic log records a successful standalone plugin install outside pytest. No all-platform or all-inherited-CI claim is made.
