@@ -32,7 +32,7 @@ for label, directory in [("baseline", base), ("refactored", root)]:
     install = run([sys.executable, "-m", "pip", "install", "--no-deps", "--no-build-isolation", "-e", "."], directory, label+"-install")
     focused = run([sys.executable, "-m", "pytest", "-o", "addopts=", "-q", "-p", "selection",
                    "tests/"+testname, "tests/test_cli_ui.py"], directory, label+"-focused")
-    suite = run([sys.executable, "-m", "pytest", "-o", "addopts=", "-q", "--doctest-modules", "-p", "selection",
+    suite = run([sys.executable, "-m", "pytest", "-o", "addopts=", "-q", "--doctest-modules", "--disable-warnings", "-p", "selection",
                  "httpie", "tests"], directory, label+"-suite")
     build = run([sys.executable, "-m", "build", "--wheel", "--no-isolation", "--outdir", str(out/(label+"-wheel"))], directory, label+"-build")
     results[label] = dict(install=install, focused=focused, suite=suite, build=build)
