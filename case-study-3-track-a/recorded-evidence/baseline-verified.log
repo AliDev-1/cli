@@ -1,0 +1,1586 @@
+﻿2026-11-28T09:03:10.1758657Z Current runner version: '2.338.2'
+2026-11-28T09:03:10.1776758Z ##[group]Runner Image Provisioner
+2026-11-28T09:03:10.1777445Z Hosted Compute Agent
+2026-11-28T09:03:10.1777861Z Version: 20261111.635
+2026-11-28T09:03:10.1778300Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-11-28T09:03:10.1778849Z Build Date: 2026-11-11T01:49:01Z
+2026-11-28T09:03:10.1779324Z Worker ID: {aa62ac09-1cdc-4a41-8efb-0b1641cd6dd9}
+2026-11-28T09:03:10.1779811Z Region: us-west-2
+2026-11-28T09:03:10.1780215Z Cloud: AWS
+2026-11-28T09:03:10.1780583Z ##[endgroup]
+2026-11-28T09:03:10.1781583Z ##[group]Operating System
+2026-11-28T09:03:10.1782046Z Ubuntu
+2026-11-28T09:03:10.1782385Z 24.04.5
+2026-11-28T09:03:10.1782757Z LTS
+2026-11-28T09:03:10.1783117Z ##[endgroup]
+2026-11-28T09:03:10.1783505Z ##[group]Runner Image
+2026-11-28T09:03:10.1783922Z Image: ubuntu-24.04
+2026-11-28T09:03:10.1784306Z Version: 20261122.23.1
+2026-11-28T09:03:10.1785197Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261122.23/images/ubuntu/Ubuntu2404-Readme.md
+2026-11-28T09:03:10.1786289Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261122.23
+2026-11-28T09:03:10.1787180Z ##[endgroup]
+2026-11-28T09:03:10.1787964Z ##[group]GITHUB_TOKEN Permissions
+2026-11-28T09:03:10.1789602Z Contents: read
+2026-11-28T09:03:10.1790008Z Metadata: read
+2026-11-28T09:03:10.1790588Z ##[endgroup]
+2026-11-28T09:03:10.1792030Z Secret source: Actions
+2026-11-28T09:03:10.1792696Z Cache mode: write
+2026-11-28T09:03:10.1793186Z Prepare workflow directory
+2026-11-28T09:03:10.2017772Z Prepare all required actions
+2026-11-28T09:03:10.2053356Z Getting action download info
+2026-11-28T09:03:10.5953040Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-28T09:03:11.8788915Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-11-28T09:03:12.0111100Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-11-28T09:03:12.2788271Z Complete job name: regression
+2026-11-28T09:03:12.3414654Z ##[group]Run actions/checkout@v4
+2026-11-28T09:03:12.3415139Z with:
+2026-11-28T09:03:12.3415458Z   fetch-depth: 0
+2026-11-28T09:03:12.3415742Z   repository: AliDev-1/cli
+2026-11-28T09:03:12.3418122Z   token: ***
+2026-11-28T09:03:12.3418450Z   ssh-strict: true
+2026-11-28T09:03:12.3418711Z   ssh-user: git
+2026-11-28T09:03:12.3419023Z   persist-credentials: true
+2026-11-28T09:03:12.3419309Z   clean: true
+2026-11-28T09:03:12.3419567Z   sparse-checkout-cone-mode: true
+2026-11-28T09:03:12.3419907Z   fetch-tags: false
+2026-11-28T09:03:12.3420173Z   show-progress: true
+2026-11-28T09:03:12.3420443Z   lfs: false
+2026-11-28T09:03:12.3420697Z   submodules: false
+2026-11-28T09:03:12.3420961Z   set-safe-directory: true
+2026-11-28T09:03:12.3421276Z   allow-unsafe-pr-checkout: false
+2026-11-28T09:03:12.3421715Z ##[endgroup]
+2026-11-28T09:03:14.4641989Z Syncing repository: AliDev-1/cli
+2026-11-28T09:03:14.4643268Z ##[group]Getting Git version info
+2026-11-28T09:03:14.4643781Z Working directory is '/home/runner/work/cli/cli'
+2026-11-28T09:03:14.4644357Z [command]/usr/bin/git version
+2026-11-28T09:03:14.6558141Z git version 2.56.1
+2026-11-28T09:03:14.6577964Z ##[endgroup]
+2026-11-28T09:03:14.6590136Z Temporarily overriding HOME='/home/runner/work/_temp/706e3688-505c-42e8-857a-82cfd98d52cf' before making global git config changes
+2026-11-28T09:03:14.6591291Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-28T09:03:14.6594201Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cli/cli
+2026-11-28T09:03:14.6655029Z Deleting the contents of '/home/runner/work/cli/cli'
+2026-11-28T09:03:14.6657794Z ##[group]Initializing the repository
+2026-11-28T09:03:14.6661635Z [command]/usr/bin/git init /home/runner/work/cli/cli
+2026-11-28T09:03:14.7144910Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-28T09:03:14.7145549Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-28T09:03:14.7146282Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-28T09:03:14.7147165Z hint: call:
+2026-11-28T09:03:14.7147435Z hint:
+2026-11-28T09:03:14.7147783Z hint: 	git config --global init.defaultBranch <name>
+2026-11-28T09:03:14.7148101Z hint:
+2026-11-28T09:03:14.7148448Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-28T09:03:14.7148973Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-28T09:03:14.7149365Z hint:
+2026-11-28T09:03:14.7149611Z hint: 	git branch -m <name>
+2026-11-28T09:03:14.7149870Z hint:
+2026-11-28T09:03:14.7150249Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-28T09:03:14.7164175Z Initialized empty Git repository in /home/runner/work/cli/cli/.git/
+2026-11-28T09:03:14.7171521Z [command]/usr/bin/git remote add origin https://github.com/AliDev-1/cli
+2026-11-28T09:03:14.7226024Z ##[endgroup]
+2026-11-28T09:03:14.7226803Z ##[group]Disabling automatic garbage collection
+2026-11-28T09:03:14.7228885Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-28T09:03:14.7251731Z ##[endgroup]
+2026-11-28T09:03:14.7252177Z ##[group]Setting up auth
+2026-11-28T09:03:14.7256596Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-28T09:03:14.7284600Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-28T09:03:15.0094591Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-28T09:03:15.0121690Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-28T09:03:15.0275611Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-28T09:03:15.0303132Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-28T09:03:15.0452053Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-28T09:03:15.0480423Z ##[endgroup]
+2026-11-28T09:03:15.0480988Z ##[group]Fetching the repository
+2026-11-28T09:03:15.0491697Z [command]/usr/bin/git -c protocol.version=2 fetch --prune --no-recurse-submodules origin +refs/heads/*:refs/remotes/origin/* +refs/tags/*:refs/tags/*
+2026-11-28T09:03:15.8665333Z From https://github.com/AliDev-1/cli
+2026-11-28T09:03:15.8665986Z  * [new branch]      case-study-3/track-a -> origin/case-study-3/track-a
+2026-11-28T09:03:15.8666522Z  * [new branch]      master               -> origin/master
+2026-11-28T09:03:15.8675094Z [command]/usr/bin/git branch --list --remote origin/case-study-3/track-a
+2026-11-28T09:03:15.8715874Z   origin/case-study-3/track-a
+2026-11-28T09:03:15.8722004Z [command]/usr/bin/git rev-parse refs/remotes/origin/case-study-3/track-a
+2026-11-28T09:03:15.8748246Z 68fbb970eeec968f00f7522fa3ab3040c0c9b6f2
+2026-11-28T09:03:15.8750872Z ##[endgroup]
+2026-11-28T09:03:15.8751368Z ##[group]Determining the checkout info
+2026-11-28T09:03:15.8752174Z ##[endgroup]
+2026-11-28T09:03:15.8756693Z [command]/usr/bin/git sparse-checkout disable
+2026-11-28T09:03:15.8813415Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-11-28T09:03:15.8835434Z ##[group]Checking out the ref
+2026-11-28T09:03:15.8839366Z [command]/usr/bin/git checkout --progress --force -B case-study-3/track-a refs/remotes/origin/case-study-3/track-a
+2026-11-28T09:03:15.9019440Z Switched to a new branch 'case-study-3/track-a'
+2026-11-28T09:03:15.9029690Z branch 'case-study-3/track-a' set up to track 'origin/case-study-3/track-a'.
+2026-11-28T09:03:15.9033139Z ##[endgroup]
+2026-11-28T09:03:15.9067163Z [command]/usr/bin/git log -1 --format=%H
+2026-11-28T09:03:15.9087287Z 68fbb970eeec968f00f7522fa3ab3040c0c9b6f2
+2026-11-28T09:03:15.9287672Z ##[group]Run actions/setup-python@v5
+2026-11-28T09:03:15.9287974Z with:
+2026-11-28T09:03:15.9288227Z   python-version: 3.9
+2026-11-28T09:03:15.9288504Z   check-latest: false
+2026-11-28T09:03:15.9290490Z   token: ***
+2026-11-28T09:03:15.9290714Z   update-environment: true
+2026-11-28T09:03:15.9290976Z   allow-prereleases: false
+2026-11-28T09:03:15.9291447Z   freethreaded: false
+2026-11-28T09:03:15.9291666Z ##[endgroup]
+2026-11-28T09:03:16.0304743Z ##[group]Installed versions
+2026-11-28T09:03:16.2553728Z Version 3.9 was not found in the local cache
+2026-11-28T09:03:16.2752580Z (node:2172) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-28T09:03:16.8806638Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-28T09:03:16.8840632Z Version 3.9 is available for downloading
+2026-11-28T09:03:16.8841487Z Download from "https://github.com/actions/python-versions/releases/download/3.9.25-19039189640/python-3.9.25-linux-24.04-x64.tar.gz"
+2026-11-28T09:03:17.4513103Z Extract downloaded archive
+2026-11-28T09:03:17.4640372Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/1e9852c2-65ec-41d1-9d6f-b81a51b85a7e -f /home/runner/work/_temp/9225c40f-b44c-435e-a7b8-ca5cf285b4d5
+2026-11-28T09:03:18.6791654Z Execute installation script
+2026-11-28T09:03:18.6872282Z Check if Python hostedtoolcache folder exist...
+2026-11-28T09:03:18.6872743Z Create Python 3.9.25 folder
+2026-11-28T09:03:18.6880932Z Copy Python binaries to hostedtoolcache folder
+2026-11-28T09:03:18.8749110Z Create additional symlinks (Required for the UsePythonVersion Azure Pipelines task and the setup-python GitHub Action)
+2026-11-28T09:03:18.8778689Z Upgrading pip...
+2026-11-28T09:03:20.7514606Z Looking in links: /tmp/tmp6w96ng3t
+2026-11-28T09:03:20.7515851Z Requirement already satisfied: setuptools in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (79.0.1)
+2026-11-28T09:03:20.7518712Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (23.0.1)
+2026-11-28T09:03:22.0753876Z Collecting pip
+2026-11-28T09:03:22.1189703Z Downloading pip-26.0.1-py3-none-any.whl (1.8 MB)
+2026-11-28T09:03:22.2022429Z ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.8/1.8 MB 22.0 MB/s eta 0:00:00
+2026-11-28T09:03:22.2400634Z Installing collected packages: pip
+2026-11-28T09:03:22.2401100Z   Attempting uninstall: pip
+2026-11-28T09:03:22.2403074Z Found existing installation: pip 23.0.1
+2026-11-28T09:03:22.3225235Z Uninstalling pip-23.0.1:
+2026-11-28T09:03:22.3265699Z Successfully uninstalled pip-23.0.1
+2026-11-28T09:03:22.8302568Z Successfully installed pip-26.0.1
+2026-11-28T09:03:22.8843244Z Create complete file
+2026-11-28T09:03:22.8878541Z Successfully set up CPython (3.9.25)
+2026-11-28T09:03:22.8879543Z ##[endgroup]
+2026-11-28T09:03:22.9039314Z ##[group]Run python -m pip install -r case-study-3-track-a/requirements.txt
+2026-11-28T09:03:22.9039850Z [36;1mpython -m pip install -r case-study-3-track-a/requirements.txt[0m
+2026-11-28T09:03:22.9040262Z [36;1mpython -m pip install -c case-study-3-track-a/requirements.txt '.[test]'[0m
+2026-11-28T09:03:23.0985115Z shell: /usr/bin/bash -e {0}
+2026-11-28T09:03:23.0985422Z env:
+2026-11-28T09:03:23.0985759Z   pythonLocation: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:03:23.0986189Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib/pkgconfig
+2026-11-28T09:03:23.0986799Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:03:23.0987165Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:03:23.0987504Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:03:23.0987873Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib
+2026-11-28T09:03:23.0988198Z ##[endgroup]
+2026-11-28T09:03:23.8733762Z Collecting pytest==8.4.2 (from -r case-study-3-track-a/requirements.txt (line 1))
+2026-11-28T09:03:23.9185759Z   Downloading pytest-8.4.2-py3-none-any.whl.metadata (7.7 kB)
+2026-11-28T09:03:23.9364311Z Collecting pytest-httpbin==2.1.0 (from -r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:03:23.9472795Z   Downloading pytest_httpbin-2.1.0-py3-none-any.whl.metadata (2.3 kB)
+2026-11-28T09:03:23.9755883Z Collecting pytest-mock==3.15.1 (from -r case-study-3-track-a/requirements.txt (line 3))
+2026-11-28T09:03:23.9854667Z   Downloading pytest_mock-3.15.1-py3-none-any.whl.metadata (3.9 kB)
+2026-11-28T09:03:24.0029958Z Collecting responses==0.25.8 (from -r case-study-3-track-a/requirements.txt (line 4))
+2026-11-28T09:03:24.0128305Z   Downloading responses-0.25.8-py3-none-any.whl.metadata (47 kB)
+2026-11-28T09:03:24.0421012Z Collecting Werkzeug==2.0.3 (from -r case-study-3-track-a/requirements.txt (line 5))
+2026-11-28T09:03:24.0531417Z   Downloading Werkzeug-2.0.3-py3-none-any.whl.metadata (4.5 kB)
+2026-11-28T09:03:24.0699339Z Collecting Flask==2.0.3 (from -r case-study-3-track-a/requirements.txt (line 6))
+2026-11-28T09:03:24.0802555Z   Downloading Flask-2.0.3-py3-none-any.whl.metadata (3.8 kB)
+2026-11-28T09:03:24.1940641Z Collecting charset-normalizer==3.3.2 (from -r case-study-3-track-a/requirements.txt (line 7))
+2026-11-28T09:03:24.2054031Z   Downloading charset_normalizer-3.3.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (33 kB)
+2026-11-28T09:03:24.2281715Z Collecting requests==2.32.5 (from -r case-study-3-track-a/requirements.txt (line 8))
+2026-11-28T09:03:24.2380235Z   Downloading requests-2.32.5-py3-none-any.whl.metadata (4.9 kB)
+2026-11-28T09:03:24.2566644Z Collecting Pygments==2.19.2 (from -r case-study-3-track-a/requirements.txt (line 9))
+2026-11-28T09:03:24.2665360Z   Downloading pygments-2.19.2-py3-none-any.whl.metadata (2.5 kB)
+2026-11-28T09:03:24.2937207Z Collecting rich==13.9.4 (from -r case-study-3-track-a/requirements.txt (line 10))
+2026-11-28T09:03:24.3037474Z   Downloading rich-13.9.4-py3-none-any.whl.metadata (18 kB)
+2026-11-28T09:03:24.3197230Z Collecting build==1.3.0 (from -r case-study-3-track-a/requirements.txt (line 11))
+2026-11-28T09:03:24.3298923Z   Downloading build-1.3.0-py3-none-any.whl.metadata (5.6 kB)
+2026-11-28T09:03:24.3967535Z Collecting setuptools==80.9.0 (from -r case-study-3-track-a/requirements.txt (line 12))
+2026-11-28T09:03:24.4072154Z   Downloading setuptools-80.9.0-py3-none-any.whl.metadata (6.6 kB)
+2026-11-28T09:03:24.4311912Z Collecting wheel==0.45.1 (from -r case-study-3-track-a/requirements.txt (line 13))
+2026-11-28T09:03:24.4409941Z   Downloading wheel-0.45.1-py3-none-any.whl.metadata (2.3 kB)
+2026-11-28T09:03:24.4564077Z Collecting exceptiongroup>=1 (from pytest==8.4.2->-r case-study-3-track-a/requirements.txt (line 1))
+2026-11-28T09:03:24.4659314Z   Downloading exceptiongroup-1.3.2-py3-none-any.whl.metadata (7.1 kB)
+2026-11-28T09:03:24.4797057Z Collecting iniconfig>=1 (from pytest==8.4.2->-r case-study-3-track-a/requirements.txt (line 1))
+2026-11-28T09:03:24.4897443Z   Downloading iniconfig-2.1.0-py3-none-any.whl.metadata (2.7 kB)
+2026-11-28T09:03:24.5067520Z Collecting packaging>=20 (from pytest==8.4.2->-r case-study-3-track-a/requirements.txt (line 1))
+2026-11-28T09:03:24.5165588Z   Downloading packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+2026-11-28T09:03:24.5313728Z Collecting pluggy<2,>=1.5 (from pytest==8.4.2->-r case-study-3-track-a/requirements.txt (line 1))
+2026-11-28T09:03:24.5420183Z   Downloading pluggy-1.6.0-py3-none-any.whl.metadata (4.8 kB)
+2026-11-28T09:03:24.5695732Z Collecting tomli>=1 (from pytest==8.4.2->-r case-study-3-track-a/requirements.txt (line 1))
+2026-11-28T09:03:24.5794254Z   Downloading tomli-2.5.0-py3-none-any.whl.metadata (10 kB)
+2026-11-28T09:03:24.5953011Z Collecting httpbin (from pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:03:24.6067723Z   Downloading httpbin-0.10.4-py2.py3-none-any.whl.metadata (6.8 kB)
+2026-11-28T09:03:24.6363897Z Collecting urllib3<3.0,>=1.25.10 (from responses==0.25.8->-r case-study-3-track-a/requirements.txt (line 4))
+2026-11-28T09:03:24.6467449Z   Downloading urllib3-2.6.3-py3-none-any.whl.metadata (6.9 kB)
+2026-11-28T09:03:24.6985222Z Collecting pyyaml (from responses==0.25.8->-r case-study-3-track-a/requirements.txt (line 4))
+2026-11-28T09:03:24.7084666Z   Downloading pyyaml-6.0.3-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.4 kB)
+2026-11-28T09:03:24.7267862Z Collecting idna<4,>=2.5 (from requests==2.32.5->-r case-study-3-track-a/requirements.txt (line 8))
+2026-11-28T09:03:24.7366535Z   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+2026-11-28T09:03:24.7615891Z Collecting certifi>=2017.4.17 (from requests==2.32.5->-r case-study-3-track-a/requirements.txt (line 8))
+2026-11-28T09:03:24.7712712Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+2026-11-28T09:03:24.7894202Z Collecting Jinja2>=3.0 (from Flask==2.0.3->-r case-study-3-track-a/requirements.txt (line 6))
+2026-11-28T09:03:24.7991457Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+2026-11-28T09:03:24.8135554Z Collecting itsdangerous>=2.0 (from Flask==2.0.3->-r case-study-3-track-a/requirements.txt (line 6))
+2026-11-28T09:03:24.8263877Z   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+2026-11-28T09:03:24.8454115Z Collecting click>=7.1.2 (from Flask==2.0.3->-r case-study-3-track-a/requirements.txt (line 6))
+2026-11-28T09:03:24.8556189Z   Downloading click-8.1.8-py3-none-any.whl.metadata (2.3 kB)
+2026-11-28T09:03:24.8729846Z Collecting markdown-it-py>=2.2.0 (from rich==13.9.4->-r case-study-3-track-a/requirements.txt (line 10))
+2026-11-28T09:03:24.8829128Z   Downloading markdown_it_py-3.0.0-py3-none-any.whl.metadata (6.9 kB)
+2026-11-28T09:03:24.9058223Z Collecting typing-extensions<5.0,>=4.0.0 (from rich==13.9.4->-r case-study-3-track-a/requirements.txt (line 10))
+2026-11-28T09:03:24.9158838Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-11-28T09:03:24.9314944Z Collecting pyproject_hooks (from build==1.3.0->-r case-study-3-track-a/requirements.txt (line 11))
+2026-11-28T09:03:24.9415261Z   Downloading pyproject_hooks-1.3.3-py3-none-any.whl.metadata (1.3 kB)
+2026-11-28T09:03:24.9664643Z Collecting importlib-metadata>=4.6 (from build==1.3.0->-r case-study-3-track-a/requirements.txt (line 11))
+2026-11-28T09:03:24.9763969Z   Downloading importlib_metadata-8.7.1-py3-none-any.whl.metadata (4.7 kB)
+2026-11-28T09:03:25.0027066Z Collecting zipp>=3.20 (from importlib-metadata>=4.6->build==1.3.0->-r case-study-3-track-a/requirements.txt (line 11))
+2026-11-28T09:03:25.0121925Z   Downloading zipp-3.23.1-py3-none-any.whl.metadata (3.6 kB)
+2026-11-28T09:03:25.0659876Z Collecting MarkupSafe>=2.0 (from Jinja2>=3.0->Flask==2.0.3->-r case-study-3-track-a/requirements.txt (line 6))
+2026-11-28T09:03:25.0760877Z   Downloading markupsafe-3.0.4-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+2026-11-28T09:03:25.0902167Z Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich==13.9.4->-r case-study-3-track-a/requirements.txt (line 10))
+2026-11-28T09:03:25.0998113Z   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+2026-11-28T09:03:25.1226782Z Collecting brotlicffi (from httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:03:25.1354235Z   Downloading brotlicffi-1.2.1.0-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (7.6 kB)
+2026-11-28T09:03:25.1517945Z Collecting decorator (from httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:03:25.1615736Z   Downloading decorator-5.3.2-py3-none-any.whl.metadata (4.1 kB)
+2026-11-28T09:03:25.1650611Z INFO: pip is looking at multiple versions of httpbin to determine which version is compatible with other requirements. This could take a while.
+2026-11-28T09:03:25.1653644Z Collecting httpbin (from pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:03:25.1758196Z   Downloading httpbin-0.10.3-py2.py3-none-any.whl.metadata (6.4 kB)
+2026-11-28T09:03:25.1924385Z Collecting flasgger (from httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:03:25.2052528Z   Downloading flasgger-0.9.7.1.tar.gz (4.0 MB)
+2026-11-28T09:03:25.2592795Z      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.0/4.0 MB 105.3 MB/s  0:00:00
+2026-11-28T09:03:25.4132036Z   Installing build dependencies: started
+2026-11-28T09:03:26.4482292Z   Installing build dependencies: finished with status 'done'
+2026-11-28T09:03:26.4489407Z   Getting requirements to build wheel: started
+2026-11-28T09:03:26.6896918Z   Getting requirements to build wheel: finished with status 'done'
+2026-11-28T09:03:26.6906547Z   Preparing metadata (pyproject.toml): started
+2026-11-28T09:03:26.8198241Z   Preparing metadata (pyproject.toml): finished with status 'done'
+2026-11-28T09:03:26.8231036Z Collecting httpbin (from pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:03:26.8353509Z   Downloading httpbin-0.10.2-py2.py3-none-any.whl.metadata (6.2 kB)
+2026-11-28T09:03:26.8509019Z   Downloading httpbin-0.10.1-py2.py3-none-any.whl.metadata (6.1 kB)
+2026-11-28T09:03:26.8691532Z Collecting six (from httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:03:26.8789402Z   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+2026-11-28T09:03:26.9950342Z Collecting greenlet<3.0 (from httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:03:27.0070912Z   Downloading greenlet-2.0.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+2026-11-28T09:03:27.1190015Z Collecting cffi>=1.0.0 (from brotlicffi->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:03:27.1291375Z   Downloading cffi-2.0.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.6 kB)
+2026-11-28T09:03:27.1441373Z Collecting pycparser (from cffi>=1.0.0->brotlicffi->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:03:27.1540625Z   Downloading pycparser-2.23-py3-none-any.whl.metadata (993 bytes)
+2026-11-28T09:03:27.1799213Z Collecting jsonschema>=3.0.1 (from flasgger->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:03:27.1899336Z   Downloading jsonschema-4.25.1-py3-none-any.whl.metadata (7.6 kB)
+2026-11-28T09:03:27.2100387Z Collecting mistune (from flasgger->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:03:27.2197383Z   Downloading mistune-3.3.4-py3-none-any.whl.metadata (1.9 kB)
+2026-11-28T09:03:27.2363373Z Collecting attrs>=22.2.0 (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:03:27.2466002Z   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+2026-11-28T09:03:27.2618639Z Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:03:27.2716924Z   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+2026-11-28T09:03:27.2929908Z Collecting referencing>=0.28.4 (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:03:27.3022724Z   Downloading referencing-0.36.2-py3-none-any.whl.metadata (2.8 kB)
+2026-11-28T09:03:27.5034478Z Collecting rpds-py>=0.7.1 (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin==2.1.0->-r case-study-3-track-a/requirements.txt (line 2))
+2026-11-28T09:03:27.5139622Z   Downloading rpds_py-0.27.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+2026-11-28T09:03:27.5388134Z Downloading pytest-8.4.2-py3-none-any.whl (365 kB)
+2026-11-28T09:03:27.5524366Z Downloading pytest_httpbin-2.1.0-py3-none-any.whl (8.3 kB)
+2026-11-28T09:03:27.5637105Z Downloading pytest_mock-3.15.1-py3-none-any.whl (10 kB)
+2026-11-28T09:03:27.5746073Z Downloading responses-0.25.8-py3-none-any.whl (34 kB)
+2026-11-28T09:03:27.5855004Z Downloading requests-2.32.5-py3-none-any.whl (64 kB)
+2026-11-28T09:03:27.5986667Z Downloading charset_normalizer-3.3.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (142 kB)
+2026-11-28T09:03:27.6101586Z Downloading Werkzeug-2.0.3-py3-none-any.whl (289 kB)
+2026-11-28T09:03:27.6240582Z Downloading Flask-2.0.3-py3-none-any.whl (95 kB)
+2026-11-28T09:03:27.6351327Z Downloading pygments-2.19.2-py3-none-any.whl (1.2 MB)
+2026-11-28T09:03:27.6411101Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 237.3 MB/s  0:00:00
+2026-11-28T09:03:27.6504702Z Downloading rich-13.9.4-py3-none-any.whl (242 kB)
+2026-11-28T09:03:27.6621691Z Downloading build-1.3.0-py3-none-any.whl (23 kB)
+2026-11-28T09:03:27.6731054Z Downloading setuptools-80.9.0-py3-none-any.whl (1.2 MB)
+2026-11-28T09:03:27.6787011Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 238.9 MB/s  0:00:00
+2026-11-28T09:03:27.6887481Z Downloading wheel-0.45.1-py3-none-any.whl (72 kB)
+2026-11-28T09:03:27.6998150Z Downloading idna-3.20-py3-none-any.whl (69 kB)
+2026-11-28T09:03:27.7107750Z Downloading pluggy-1.6.0-py3-none-any.whl (20 kB)
+2026-11-28T09:03:27.7215225Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-11-28T09:03:27.7326932Z Downloading urllib3-2.6.3-py3-none-any.whl (131 kB)
+2026-11-28T09:03:27.7438823Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+2026-11-28T09:03:27.7547499Z Downloading click-8.1.8-py3-none-any.whl (98 kB)
+2026-11-28T09:03:27.7655609Z Downloading exceptiongroup-1.3.2-py3-none-any.whl (16 kB)
+2026-11-28T09:03:27.7762617Z Downloading importlib_metadata-8.7.1-py3-none-any.whl (27 kB)
+2026-11-28T09:03:27.7872532Z Downloading iniconfig-2.1.0-py3-none-any.whl (6.0 kB)
+2026-11-28T09:03:27.7981657Z Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+2026-11-28T09:03:27.8089416Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+2026-11-28T09:03:27.8202922Z Downloading markdown_it_py-3.0.0-py3-none-any.whl (87 kB)
+2026-11-28T09:03:27.8311653Z Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+2026-11-28T09:03:27.8428738Z Downloading markupsafe-3.0.4-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (20 kB)
+2026-11-28T09:03:27.8540357Z Downloading packaging-26.3-py3-none-any.whl (129 kB)
+2026-11-28T09:03:27.8649778Z Downloading tomli-2.5.0-py3-none-any.whl (14 kB)
+2026-11-28T09:03:27.8763219Z Downloading zipp-3.23.1-py3-none-any.whl (10 kB)
+2026-11-28T09:03:27.8888734Z Downloading httpbin-0.10.1-py2.py3-none-any.whl (100 kB)
+2026-11-28T09:03:27.9016612Z Downloading greenlet-2.0.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (610 kB)
+2026-11-28T09:03:27.9054140Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 610.9/610.9 kB 174.9 MB/s  0:00:00
+2026-11-28T09:03:27.9155816Z Downloading brotlicffi-1.2.1.0-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.5 MB)
+2026-11-28T09:03:27.9228001Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 231.9 MB/s  0:00:00
+2026-11-28T09:03:27.9323448Z Downloading cffi-2.0.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (216 kB)
+2026-11-28T09:03:27.9434511Z Downloading decorator-5.3.2-py3-none-any.whl (11 kB)
+2026-11-28T09:03:27.9544074Z Downloading jsonschema-4.25.1-py3-none-any.whl (90 kB)
+2026-11-28T09:03:27.9655297Z Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+2026-11-28T09:03:27.9762370Z Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+2026-11-28T09:03:27.9869310Z Downloading pyyaml-6.0.3-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (750 kB)
+2026-11-28T09:03:27.9920898Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 750.8/750.8 kB 160.9 MB/s  0:00:00
+2026-11-28T09:03:28.0018258Z Downloading referencing-0.36.2-py3-none-any.whl (26 kB)
+2026-11-28T09:03:28.0124929Z Downloading rpds_py-0.27.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (384 kB)
+2026-11-28T09:03:28.0245560Z Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+2026-11-28T09:03:28.0356791Z Downloading mistune-3.3.4-py3-none-any.whl (66 kB)
+2026-11-28T09:03:28.0468637Z Downloading pycparser-2.23-py3-none-any.whl (118 kB)
+2026-11-28T09:03:28.0578599Z Downloading pyproject_hooks-1.3.3-py3-none-any.whl (10 kB)
+2026-11-28T09:03:28.1210877Z Building wheels for collected packages: flasgger
+2026-11-28T09:03:28.1215743Z   Building wheel for flasgger (pyproject.toml): started
+2026-11-28T09:03:28.7027223Z   Building wheel for flasgger (pyproject.toml): finished with status 'done'
+2026-11-28T09:03:28.7067179Z   Created wheel for flasgger: filename=flasgger-0.9.7.1-py2.py3-none-any.whl size=3865269 sha256=77217540c18609e70fc038416249b8ef48d76686991a14f0a68f29c294f3d910
+2026-11-28T09:03:28.7068239Z   Stored in directory: /home/runner/.cache/pip/wheels/69/31/2f/1b3309d9916f63b5cd6eefddda4f19d9f77899739025cc5ce4
+2026-11-28T09:03:28.7095172Z Successfully built flasgger
+2026-11-28T09:03:28.7663778Z Installing collected packages: zipp, wheel, Werkzeug, urllib3, typing-extensions, tomli, six, setuptools, rpds-py, pyyaml, pyproject_hooks, Pygments, pycparser, pluggy, packaging, mdurl, MarkupSafe, itsdangerous, iniconfig, idna, greenlet, decorator, click, charset-normalizer, certifi, attrs, requests, referencing, mistune, markdown-it-py, Jinja2, importlib-metadata, exceptiongroup, cffi, rich, responses, pytest, jsonschema-specifications, Flask, build, brotlicffi, pytest-mock, jsonschema, flasgger, httpbin, pytest-httpbin
+2026-11-28T09:03:28.9498930Z   Attempting uninstall: setuptools
+2026-11-28T09:03:28.9503844Z     Found existing installation: setuptools 79.0.1
+2026-11-28T09:03:28.9704489Z     Uninstalling setuptools-79.0.1:
+2026-11-28T09:03:28.9798586Z       Successfully uninstalled setuptools-79.0.1
+2026-11-28T09:03:30.7432629Z 
+2026-11-28T09:03:30.7474331Z Successfully installed Flask-2.0.3 Jinja2-3.1.6 MarkupSafe-3.0.4 Pygments-2.19.2 Werkzeug-2.0.3 attrs-26.1.0 brotlicffi-1.2.1.0 build-1.3.0 certifi-2026.11.20 cffi-2.0.0 charset-normalizer-3.3.2 click-8.1.8 decorator-5.3.2 exceptiongroup-1.3.2 flasgger-0.9.7.1 greenlet-2.0.2 httpbin-0.10.1 idna-3.20 importlib-metadata-8.7.1 iniconfig-2.1.0 itsdangerous-2.2.0 jsonschema-4.25.1 jsonschema-specifications-2025.9.1 markdown-it-py-3.0.0 mdurl-0.1.2 mistune-3.3.4 packaging-26.3 pluggy-1.6.0 pycparser-2.23 pyproject_hooks-1.3.3 pytest-8.4.2 pytest-httpbin-2.1.0 pytest-mock-3.15.1 pyyaml-6.0.3 referencing-0.36.2 requests-2.32.5 responses-0.25.8 rich-13.9.4 rpds-py-0.27.1 setuptools-80.9.0 six-1.17.0 tomli-2.5.0 typing-extensions-4.16.0 urllib3-2.6.3 wheel-0.45.1 zipp-3.23.1
+2026-11-28T09:03:31.6874550Z Processing ./.
+2026-11-28T09:03:31.6900611Z   Installing build dependencies: started
+2026-11-28T09:03:32.6554007Z   Installing build dependencies: finished with status 'done'
+2026-11-28T09:03:32.6561690Z   Getting requirements to build wheel: started
+2026-11-28T09:03:32.8810298Z   Getting requirements to build wheel: finished with status 'done'
+2026-11-28T09:03:32.8821343Z   Preparing metadata (pyproject.toml): started
+2026-11-28T09:03:33.0075638Z   Preparing metadata (pyproject.toml): finished with status 'done'
+2026-11-28T09:03:33.0123014Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (26.0.1)
+2026-11-28T09:03:33.0126537Z Requirement already satisfied: charset_normalizer>=2.0.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (3.3.2)
+2026-11-28T09:03:33.0703937Z Collecting defusedxml>=0.6.0 (from httpie==3.2.4)
+2026-11-28T09:03:33.1113384Z   Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+2026-11-28T09:03:33.1197833Z Requirement already satisfied: requests>=2.22.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from requests[socks]>=2.22.0->httpie==3.2.4) (2.32.5)
+2026-11-28T09:03:33.1202029Z Requirement already satisfied: Pygments>=2.5.2 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (2.19.2)
+2026-11-28T09:03:33.1350562Z Collecting requests-toolbelt>=0.9.1 (from httpie==3.2.4)
+2026-11-28T09:03:33.1440986Z   Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl.metadata (14 kB)
+2026-11-28T09:03:33.3877123Z Collecting multidict>=4.7.0 (from httpie==3.2.4)
+2026-11-28T09:03:33.3969006Z   Downloading multidict-6.7.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (5.3 kB)
+2026-11-28T09:03:33.3994886Z Requirement already satisfied: setuptools in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (80.9.0)
+2026-11-28T09:03:33.3998045Z Requirement already satisfied: rich>=9.10.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (13.9.4)
+2026-11-28T09:03:33.4009813Z Requirement already satisfied: pytest in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (8.4.2)
+2026-11-28T09:03:33.4014313Z Requirement already satisfied: pytest-httpbin>=0.0.6 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (2.1.0)
+2026-11-28T09:03:33.4018039Z Requirement already satisfied: responses in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (0.25.8)
+2026-11-28T09:03:33.4021244Z Requirement already satisfied: pytest-mock in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (3.15.1)
+2026-11-28T09:03:33.4024970Z Requirement already satisfied: werkzeug<2.1.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.4) (2.0.3)
+2026-11-28T09:03:33.4050701Z Requirement already satisfied: typing-extensions>=4.1.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from multidict>=4.7.0->httpie==3.2.4) (4.16.0)
+2026-11-28T09:03:33.4063805Z Requirement already satisfied: httpbin in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from pytest-httpbin>=0.0.6->httpie==3.2.4) (0.10.1)
+2026-11-28T09:03:33.4074135Z Requirement already satisfied: idna<4,>=2.5 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from requests>=2.22.0->requests[socks]>=2.22.0->httpie==3.2.4) (3.20)
+2026-11-28T09:03:33.4077581Z Requirement already satisfied: urllib3<3,>=1.21.1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from requests>=2.22.0->requests[socks]>=2.22.0->httpie==3.2.4) (2.6.3)
+2026-11-28T09:03:33.4080496Z Requirement already satisfied: certifi>=2017.4.17 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from requests>=2.22.0->requests[socks]>=2.22.0->httpie==3.2.4) (2026.11.20)
+2026-11-28T09:03:33.4258861Z Collecting PySocks!=1.5.7,>=1.5.6 (from requests[socks]>=2.22.0->httpie==3.2.4)
+2026-11-28T09:03:33.4351831Z   Downloading PySocks-1.7.1-py3-none-any.whl.metadata (13 kB)
+2026-11-28T09:03:33.4388341Z Requirement already satisfied: markdown-it-py>=2.2.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from rich>=9.10.0->httpie==3.2.4) (3.0.0)
+2026-11-28T09:03:33.4426299Z Requirement already satisfied: mdurl~=0.1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from markdown-it-py>=2.2.0->rich>=9.10.0->httpie==3.2.4) (0.1.2)
+2026-11-28T09:03:33.4445451Z Requirement already satisfied: Flask in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (2.0.3)
+2026-11-28T09:03:33.4446700Z Requirement already satisfied: brotlicffi in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (1.2.1.0)
+2026-11-28T09:03:33.4449248Z Requirement already satisfied: decorator in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (5.3.2)
+2026-11-28T09:03:33.4451650Z Requirement already satisfied: flasgger in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (0.9.7.1)
+2026-11-28T09:03:33.4455928Z Requirement already satisfied: six in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (1.17.0)
+2026-11-28T09:03:33.4460350Z Requirement already satisfied: greenlet<3.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (2.0.2)
+2026-11-28T09:03:33.4480106Z Requirement already satisfied: cffi>=1.0.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from brotlicffi->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (2.0.0)
+2026-11-28T09:03:33.4489046Z Requirement already satisfied: pycparser in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from cffi>=1.0.0->brotlicffi->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (2.23)
+2026-11-28T09:03:33.4510733Z Requirement already satisfied: PyYAML>=3.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (6.0.3)
+2026-11-28T09:03:33.4511788Z Requirement already satisfied: jsonschema>=3.0.1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (4.25.1)
+2026-11-28T09:03:33.4516969Z Requirement already satisfied: mistune in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (3.3.4)
+2026-11-28T09:03:33.4518250Z Requirement already satisfied: packaging in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (26.3)
+2026-11-28T09:03:33.4531306Z Requirement already satisfied: Jinja2>=3.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from Flask->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (3.1.6)
+2026-11-28T09:03:33.4533994Z Requirement already satisfied: itsdangerous>=2.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from Flask->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (2.2.0)
+2026-11-28T09:03:33.4537773Z Requirement already satisfied: click>=7.1.2 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from Flask->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (8.1.8)
+2026-11-28T09:03:33.4558358Z Requirement already satisfied: MarkupSafe>=2.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from Jinja2>=3.0->Flask->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (3.0.4)
+2026-11-28T09:03:33.4584205Z Requirement already satisfied: attrs>=22.2.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (26.1.0)
+2026-11-28T09:03:33.4587876Z Requirement already satisfied: jsonschema-specifications>=2023.03.6 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (2025.9.1)
+2026-11-28T09:03:33.4590803Z Requirement already satisfied: referencing>=0.28.4 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (0.36.2)
+2026-11-28T09:03:33.4593784Z Requirement already satisfied: rpds-py>=0.7.1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from jsonschema>=3.0.1->flasgger->httpbin->pytest-httpbin>=0.0.6->httpie==3.2.4) (0.27.1)
+2026-11-28T09:03:33.4678821Z Requirement already satisfied: exceptiongroup>=1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from pytest->httpie==3.2.4) (1.3.2)
+2026-11-28T09:03:33.4680854Z Requirement already satisfied: iniconfig>=1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from pytest->httpie==3.2.4) (2.1.0)
+2026-11-28T09:03:33.4685826Z Requirement already satisfied: pluggy<2,>=1.5 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from pytest->httpie==3.2.4) (1.6.0)
+2026-11-28T09:03:33.4689532Z Requirement already satisfied: tomli>=1 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from pytest->httpie==3.2.4) (2.5.0)
+2026-11-28T09:03:33.4912733Z Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+2026-11-28T09:03:33.5015994Z Downloading multidict-6.7.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (240 kB)
+2026-11-28T09:03:33.5254863Z Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl (54 kB)
+2026-11-28T09:03:33.5349974Z Downloading PySocks-1.7.1-py3-none-any.whl (16 kB)
+2026-11-28T09:03:33.5407450Z Building wheels for collected packages: httpie
+2026-11-28T09:03:33.5415355Z   Building wheel for httpie (pyproject.toml): started
+2026-11-28T09:03:33.7247086Z   Building wheel for httpie (pyproject.toml): finished with status 'done'
+2026-11-28T09:03:33.7253067Z   Created wheel for httpie: filename=httpie-3.2.4-py3-none-any.whl size=128017 sha256=592ed9118feaec5d145932460b10ec0dc0d5c00bf2b7181702f3cce1b69846e2
+2026-11-28T09:03:33.7254294Z   Stored in directory: /tmp/pip-ephem-wheel-cache-g4gzren7/wheels/ae/a1/a3/10ed921717f5dc3cce983061484d6d31e0c5df82710774b2cf
+2026-11-28T09:03:33.7274943Z Successfully built httpie
+2026-11-28T09:03:33.7393695Z Installing collected packages: PySocks, multidict, defusedxml, requests-toolbelt, httpie
+2026-11-28T09:03:33.8368130Z 
+2026-11-28T09:03:33.8408156Z Successfully installed PySocks-1.7.1 defusedxml-0.7.1 httpie-3.2.4 multidict-6.7.1 requests-toolbelt-1.0.0
+2026-11-28T09:03:33.9266916Z ##[group]Run python case-study-3-track-a/verify.py
+2026-11-28T09:03:33.9267277Z [36;1mpython case-study-3-track-a/verify.py[0m
+2026-11-28T09:03:33.9291561Z shell: /usr/bin/bash -e {0}
+2026-11-28T09:03:33.9291803Z env:
+2026-11-28T09:03:33.9292128Z   pythonLocation: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:03:33.9292519Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib/pkgconfig
+2026-11-28T09:03:33.9292917Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:03:33.9293358Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:03:33.9293719Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:03:33.9294095Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib
+2026-11-28T09:03:33.9294397Z ##[endgroup]
+2026-11-28T09:03:33.9553098Z Preparing worktree (detached HEAD 5b604c3)
+2026-11-28T09:03:33.9727621Z HEAD is now at 5b604c3 Fix `https` behaviour in fish (#1611)
+2026-11-28T09:04:34.2967130Z dependencies exit 0
+2026-11-28T09:04:34.2967753Z attrs==26.1.0
+2026-11-28T09:04:34.2968025Z brotlicffi==1.2.1.0
+2026-11-28T09:04:34.2968283Z build==1.3.0
+2026-11-28T09:04:34.2968693Z certifi==2026.11.20
+2026-11-28T09:04:34.2968940Z cffi==2.0.0
+2026-11-28T09:04:34.2969259Z charset-normalizer==3.3.2
+2026-11-28T09:04:34.2969514Z click==8.1.8
+2026-11-28T09:04:34.2969722Z decorator==5.3.2
+2026-11-28T09:04:34.2969964Z defusedxml==0.7.1
+2026-11-28T09:04:34.2970188Z exceptiongroup==1.3.2
+2026-11-28T09:04:34.2970428Z flasgger==0.9.7.1
+2026-11-28T09:04:34.2970657Z Flask==2.0.3
+2026-11-28T09:04:34.2970869Z greenlet==2.0.2
+2026-11-28T09:04:34.2971106Z httpbin==0.10.1
+2026-11-28T09:04:34.2971332Z httpie @ file:///home/runner/work/cli/cli
+2026-11-28T09:04:34.2971606Z idna==3.20
+2026-11-28T09:04:34.2971812Z importlib_metadata==8.7.1
+2026-11-28T09:04:34.2972024Z iniconfig==2.1.0
+2026-11-28T09:04:34.2972271Z itsdangerous==2.2.0
+2026-11-28T09:04:34.2972474Z Jinja2==3.1.6
+2026-11-28T09:04:34.2972674Z jsonschema==4.25.1
+2026-11-28T09:04:34.2972935Z jsonschema-specifications==2025.9.1
+2026-11-28T09:04:34.2973407Z markdown-it-py==3.0.0
+2026-11-28T09:04:34.2973665Z MarkupSafe==3.0.4
+2026-11-28T09:04:34.2973881Z mdurl==0.1.2
+2026-11-28T09:04:34.2974090Z mistune==3.3.4
+2026-11-28T09:04:34.2974287Z multidict==6.7.1
+2026-11-28T09:04:34.2974474Z packaging==26.3
+2026-11-28T09:04:34.2974710Z pluggy==1.6.0
+2026-11-28T09:04:34.2974910Z pycparser==2.23
+2026-11-28T09:04:34.2975110Z Pygments==2.19.2
+2026-11-28T09:04:34.2975348Z pyproject_hooks==1.3.3
+2026-11-28T09:04:34.2975552Z PySocks==1.7.1
+2026-11-28T09:04:34.2976011Z pytest==8.4.2
+2026-11-28T09:04:34.2976213Z pytest-httpbin==2.1.0
+2026-11-28T09:04:34.2976628Z pytest-mock==3.15.1
+2026-11-28T09:04:34.2976842Z PyYAML==6.0.3
+2026-11-28T09:04:34.2977054Z referencing==0.36.2
+2026-11-28T09:04:34.2977280Z requests==2.32.5
+2026-11-28T09:04:34.2977484Z requests-toolbelt==1.0.0
+2026-11-28T09:04:34.2977696Z responses==0.25.8
+2026-11-28T09:04:34.2977940Z rich==13.9.4
+2026-11-28T09:04:34.2978152Z rpds-py==0.27.1
+2026-11-28T09:04:34.2978355Z six==1.17.0
+2026-11-28T09:04:34.2978541Z tomli==2.5.0
+2026-11-28T09:04:34.2978728Z typing_extensions==4.16.0
+2026-11-28T09:04:34.2978964Z urllib3==2.6.3
+2026-11-28T09:04:34.2979158Z Werkzeug==2.0.3
+2026-11-28T09:04:34.2979366Z zipp==3.23.1
+2026-11-28T09:04:34.2979496Z 
+2026-11-28T09:04:34.2979582Z baseline-install exit 0
+2026-11-28T09:04:34.2979825Z Obtaining file:///tmp/cs3-test-baseline
+2026-11-28T09:04:34.2980162Z   Checking if build backend supports build_editable: started
+2026-11-28T09:04:34.2980576Z   Checking if build backend supports build_editable: finished with status 'done'
+2026-11-28T09:04:34.2980953Z   Preparing editable metadata (pyproject.toml): started
+2026-11-28T09:04:34.2981325Z   Preparing editable metadata (pyproject.toml): finished with status 'done'
+2026-11-28T09:04:34.2981677Z Building wheels for collected packages: httpie
+2026-11-28T09:04:34.2981999Z   Building editable for httpie (pyproject.toml): started
+2026-11-28T09:04:34.2982584Z   Building editable for httpie (pyproject.toml): finished with status 'done'
+2026-11-28T09:04:34.2983247Z   Created wheel for httpie: filename=httpie-3.2.4-0.editable-py3-none-any.whl size=7502 sha256=4bafb5aafac8ed97c241f1469630c3984b59b830511a900d0a8f5587c012e03a
+2026-11-28T09:04:34.2984010Z   Stored in directory: /tmp/pip-ephem-wheel-cache-po9f5jv7/wheels/1d/c8/91/7ce42bb7af15c83ee655e60cdaf2af621aa9b6e5d29f0df5ff
+2026-11-28T09:04:34.2984479Z Successfully built httpie
+2026-11-28T09:04:34.2984727Z Installing collected packages: httpie
+2026-11-28T09:04:34.2985001Z   Attempting uninstall: httpie
+2026-11-28T09:04:34.2985250Z     Found existing installation: httpie 3.2.4
+2026-11-28T09:04:34.2985686Z     Uninstalling httpie-3.2.4:
+2026-11-28T09:04:34.2985942Z       Successfully uninstalled httpie-3.2.4
+2026-11-28T09:04:34.2986233Z Successfully installed httpie-3.2.4
+2026-11-28T09:04:34.2986567Z 
+2026-11-28T09:04:34.2986732Z baseline-focused exit 0
+2026-11-28T09:04:34.2987068Z ..................                                                       [100%]
+2026-11-28T09:04:34.2987431Z 18 passed in 0.07s
+2026-11-28T09:04:34.2987584Z 
+2026-11-28T09:04:34.2987679Z baseline-suite exit 0
+2026-11-28T09:04:34.2987921Z more info.
+2026-11-28T09:04:34.2988100Z 
+2026-11-28T09:04:34.2988407Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[-pie]
+2026-11-28T09:04:34.2989412Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 37131)>
+2026-11-28T09:04:34.2990422Z     next(it)
+2026-11-28T09:04:34.2990748Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.2991333Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.2991763Z 
+2026-11-28T09:04:34.2992010Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[-pie-dark]
+2026-11-28T09:04:34.2992988Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 36695)>
+2026-11-28T09:04:34.2993861Z     next(it)
+2026-11-28T09:04:34.2994120Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.2994584Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.2994932Z 
+2026-11-28T09:04:34.2995112Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[-pie-light]
+2026-11-28T09:04:34.2996072Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 40459)>
+2026-11-28T09:04:34.2997039Z     next(it)
+2026-11-28T09:04:34.2997313Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.2997783Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.2998096Z 
+2026-11-28T09:04:34.2998265Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[-solarized]
+2026-11-28T09:04:34.2999025Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 41885)>
+2026-11-28T09:04:34.2999731Z     next(it)
+2026-11-28T09:04:34.2999987Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3000450Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3000812Z 
+2026-11-28T09:04:34.3000979Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ -auto]
+2026-11-28T09:04:34.3001810Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 43947)>
+2026-11-28T09:04:34.3002495Z     next(it)
+2026-11-28T09:04:34.3002754Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3003211Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3003501Z 
+2026-11-28T09:04:34.3003694Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ -pie]
+2026-11-28T09:04:34.3004453Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 44159)>
+2026-11-28T09:04:34.3005119Z     next(it)
+2026-11-28T09:04:34.3005378Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3005872Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3006158Z 
+2026-11-28T09:04:34.3006515Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ -pie-dark]
+2026-11-28T09:04:34.3007300Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 40747)>
+2026-11-28T09:04:34.3007970Z     next(it)
+2026-11-28T09:04:34.3008220Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3008671Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3008994Z 
+2026-11-28T09:04:34.3009188Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ -pie-light]
+2026-11-28T09:04:34.3009946Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 32847)>
+2026-11-28T09:04:34.3010599Z     next(it)
+2026-11-28T09:04:34.3010868Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3011289Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3011612Z 
+2026-11-28T09:04:34.3011804Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ -solarized]
+2026-11-28T09:04:34.3012612Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 46063)>
+2026-11-28T09:04:34.3013357Z     next(it)
+2026-11-28T09:04:34.3013646Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3014096Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3014442Z 
+2026-11-28T09:04:34.3014615Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ OK-auto]
+2026-11-28T09:04:34.3015413Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 35395)>
+2026-11-28T09:04:34.3016086Z     next(it)
+2026-11-28T09:04:34.3016553Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3016999Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3017326Z 
+2026-11-28T09:04:34.3017490Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ OK-pie]
+2026-11-28T09:04:34.3018276Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 33573)>
+2026-11-28T09:04:34.3018981Z     next(it)
+2026-11-28T09:04:34.3019238Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3019658Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3019948Z 
+2026-11-28T09:04:34.3020150Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ OK-pie-dark]
+2026-11-28T09:04:34.3020899Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 32971)>
+2026-11-28T09:04:34.3021567Z     next(it)
+2026-11-28T09:04:34.3021873Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3022306Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3022598Z 
+2026-11-28T09:04:34.3022805Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ OK-pie-light]
+2026-11-28T09:04:34.3023565Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 38507)>
+2026-11-28T09:04:34.3024220Z     next(it)
+2026-11-28T09:04:34.3024488Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3024922Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3025222Z 
+2026-11-28T09:04:34.3025432Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ OK-solarized]
+2026-11-28T09:04:34.3026179Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 38391)>
+2026-11-28T09:04:34.3026997Z     next(it)
+2026-11-28T09:04:34.3027267Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3027704Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3028012Z 
+2026-11-28T09:04:34.3028209Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ OK -auto]
+2026-11-28T09:04:34.3029016Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 38481)>
+2026-11-28T09:04:34.3029683Z     next(it)
+2026-11-28T09:04:34.3029947Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3030375Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3031036Z 
+2026-11-28T09:04:34.3031217Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ OK -pie]
+2026-11-28T09:04:34.3031998Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 38261)>
+2026-11-28T09:04:34.3032645Z     next(it)
+2026-11-28T09:04:34.3032915Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3033349Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3033652Z 
+2026-11-28T09:04:34.3033844Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ OK -pie-dark]
+2026-11-28T09:04:34.3034678Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 38621)>
+2026-11-28T09:04:34.3035359Z     next(it)
+2026-11-28T09:04:34.3035625Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3036061Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3036519Z 
+2026-11-28T09:04:34.3036716Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ OK -pie-light]
+2026-11-28T09:04:34.3037505Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 33561)>
+2026-11-28T09:04:34.3038159Z     next(it)
+2026-11-28T09:04:34.3038453Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3038888Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3039155Z 
+2026-11-28T09:04:34.3039381Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ OK -solarized]
+2026-11-28T09:04:34.3040185Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 39061)>
+2026-11-28T09:04:34.3041089Z     next(it)
+2026-11-28T09:04:34.3041461Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3042081Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3042463Z 
+2026-11-28T09:04:34.3042801Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ CUSTOM -auto]
+2026-11-28T09:04:34.3043958Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 37029)>
+2026-11-28T09:04:34.3044916Z     next(it)
+2026-11-28T09:04:34.3045310Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3045960Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3046835Z 
+2026-11-28T09:04:34.3047179Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ CUSTOM -pie]
+2026-11-28T09:04:34.3048301Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 36701)>
+2026-11-28T09:04:34.3048967Z     next(it)
+2026-11-28T09:04:34.3049255Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3049702Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3049988Z 
+2026-11-28T09:04:34.3050190Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ CUSTOM -pie-dark]
+2026-11-28T09:04:34.3051028Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 39005)>
+2026-11-28T09:04:34.3051669Z     next(it)
+2026-11-28T09:04:34.3051945Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3052381Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3052681Z 
+2026-11-28T09:04:34.3052901Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ CUSTOM -pie-light]
+2026-11-28T09:04:34.3053877Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 41841)>
+2026-11-28T09:04:34.3054563Z     next(it)
+2026-11-28T09:04:34.3054854Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3055308Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3055629Z 
+2026-11-28T09:04:34.3056142Z /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/cs3-test-baseline/tests/fixtures/test.txt'>
+2026-11-28T09:04:34.3056972Z   gc.collect()
+2026-11-28T09:04:34.3057267Z ResourceWarning: Enable tracemalloc to get the object allocation traceback
+2026-11-28T09:04:34.3058040Z /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/cs3-test-baseline/tests/fixtures/test.txt'>
+2026-11-28T09:04:34.3058646Z   gc.collect()
+2026-11-28T09:04:34.3058982Z ResourceWarning: Enable tracemalloc to get the object allocation traceback
+2026-11-28T09:04:34.3059699Z /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/cs3-test-baseline/tests/fixtures/test.txt'>
+2026-11-28T09:04:34.3060282Z   gc.collect()
+2026-11-28T09:04:34.3060579Z ResourceWarning: Enable tracemalloc to get the object allocation traceback
+2026-11-28T09:04:34.3061029Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ CUSTOM -solarized]
+2026-11-28T09:04:34.3061803Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=15, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 40897)>
+2026-11-28T09:04:34.3062481Z     next(it)
+2026-11-28T09:04:34.3062755Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3063223Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3063503Z 
+2026-11-28T09:04:34.3063652Z tests/test_regressions.py::test_output_devnull
+2026-11-28T09:04:34.3063940Z tests/test_regressions.py::test_output_devnull
+2026-11-28T09:04:34.3064232Z tests/test_regressions.py::test_output_devnull
+2026-11-28T09:04:34.3064806Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/configparser.py:1249: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/cs3-test-baseline/tests/fixtures/test.txt'>
+2026-11-28T09:04:34.3065517Z     getter = functools.partial(self.get, _impl=getattr(parser, key))
+2026-11-28T09:04:34.3065901Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3066478Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3066780Z 
+2026-11-28T09:04:34.3066934Z tests/test_sessions.py::TestSession::test_session_unicode
+2026-11-28T09:04:34.3067515Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/pathlib.py:666: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/cs3-test-baseline/tests/fixtures/test.txt'>
+2026-11-28T09:04:34.3068113Z     self._str = self._format_parsed_parts(self._drv, self._root,
+2026-11-28T09:04:34.3068483Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3068954Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3069240Z 
+2026-11-28T09:04:34.3069399Z tests/test_sessions.py::TestSession::test_download_in_session
+2026-11-28T09:04:34.3069897Z   /tmp/cs3-test-baseline/httpie/core.py:100: ResourceWarning: unclosed file <_io.FileIO name='get.json' mode='ab+' closefd=True>
+2026-11-28T09:04:34.3070492Z     exit_status = main_program(
+2026-11-28T09:04:34.3070872Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3071451Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3071906Z 
+2026-11-28T09:04:34.3072241Z tests/test_sessions.py::test_secure_cookies_on_localhost[localhost_http_server-expected_cookies0]
+2026-11-28T09:04:34.3073437Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=36, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 45991)>
+2026-11-28T09:04:34.3074427Z     next(it)
+2026-11-28T09:04:34.3074781Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3075414Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3075904Z 
+2026-11-28T09:04:34.3076051Z tests/test_ssl.py::test_ssl_version[tls1]
+2026-11-28T09:04:34.3076689Z tests/test_ssl.py::test_ssl_version[tls1.1]
+2026-11-28T09:04:34.3077142Z tests/test_ssl.py::test_ssl_version[tls1.2]
+2026-11-28T09:04:34.3077801Z   /tmp/cs3-test-baseline/httpie/ssl_.py:76: DeprecationWarning: 'ssl_version' option is deprecated and will be removed in urllib3 v2.6.0. Instead use 'ssl_minimum_version'
+2026-11-28T09:04:34.3078350Z     ssl_context = create_urllib3_context(
+2026-11-28T09:04:34.3078547Z 
+2026-11-28T09:04:34.3078671Z tests/test_ssl.py::TestServerCert::test_verify_no_OK
+2026-11-28T09:04:34.3078998Z tests/test_ssl.py::TestServerCert::test_verify_false_OK[false]
+2026-11-28T09:04:34.3079371Z tests/test_ssl.py::TestServerCert::test_verify_false_OK[fALse]
+2026-11-28T09:04:34.3080325Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/urllib3/connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host '127.0.0.1'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+2026-11-28T09:04:34.3081208Z     warnings.warn(
+2026-11-28T09:04:34.3081326Z 
+2026-11-28T09:04:34.3081472Z tests/test_stream.py::test_auto_streaming[extras0-3]
+2026-11-28T09:04:34.3082167Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=17, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 45089)>
+2026-11-28T09:04:34.3082847Z     next(it)
+2026-11-28T09:04:34.3083114Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3083705Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3084000Z 
+2026-11-28T09:04:34.3084143Z tests/test_stream.py::test_auto_streaming[extras1-3]
+2026-11-28T09:04:34.3084836Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=17, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 43127)>
+2026-11-28T09:04:34.3085501Z     next(it)
+2026-11-28T09:04:34.3085769Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3086200Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3086714Z 
+2026-11-28T09:04:34.3086866Z tests/test_stream.py::test_auto_streaming[extras2-1]
+2026-11-28T09:04:34.3087583Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=17, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 45905)>
+2026-11-28T09:04:34.3088238Z     next(it)
+2026-11-28T09:04:34.3088510Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3088949Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3089302Z 
+2026-11-28T09:04:34.3089435Z tests/test_stream.py::test_streaming_encoding_detection
+2026-11-28T09:04:34.3090172Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=17, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 32835)>
+2026-11-28T09:04:34.3090819Z     next(it)
+2026-11-28T09:04:34.3091092Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:04:34.3091538Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:04:34.3091849Z 
+2026-11-28T09:04:34.3092022Z -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+2026-11-28T09:04:34.3092440Z 1007 passed, 4 skipped, 35 deselected, 4 xfailed, 123 warnings in 57.82s
+2026-11-28T09:04:34.3092873Z sys:1: ResourceWarning: unclosed file <_io.BufferedRandom name='addopts='>
+2026-11-28T09:04:34.6812920Z 
+2026-11-28T09:04:34.6814056Z baseline-build exit 0
+2026-11-28T09:04:34.6814478Z g httpie/core.py -> build/lib/httpie
+2026-11-28T09:04:34.6814868Z creating build/lib/httpie/plugins
+2026-11-28T09:04:34.6815321Z copying httpie/plugins/__init__.py -> build/lib/httpie/plugins
+2026-11-28T09:04:34.6815833Z copying httpie/plugins/base.py -> build/lib/httpie/plugins
+2026-11-28T09:04:34.6816609Z copying httpie/plugins/manager.py -> build/lib/httpie/plugins
+2026-11-28T09:04:34.6817114Z copying httpie/plugins/registry.py -> build/lib/httpie/plugins
+2026-11-28T09:04:34.6817534Z copying httpie/plugins/builtin.py -> build/lib/httpie/plugins
+2026-11-28T09:04:34.6817848Z creating build/lib/httpie/cli
+2026-11-28T09:04:34.6818097Z copying httpie/cli/dicts.py -> build/lib/httpie/cli
+2026-11-28T09:04:34.6818450Z copying httpie/cli/__init__.py -> build/lib/httpie/cli
+2026-11-28T09:04:34.6818764Z copying httpie/cli/exceptions.py -> build/lib/httpie/cli
+2026-11-28T09:04:34.6819094Z copying httpie/cli/argtypes.py -> build/lib/httpie/cli
+2026-11-28T09:04:34.6819520Z copying httpie/cli/argparser.py -> build/lib/httpie/cli
+2026-11-28T09:04:34.6819842Z copying httpie/cli/utils.py -> build/lib/httpie/cli
+2026-11-28T09:04:34.6820200Z copying httpie/cli/definition.py -> build/lib/httpie/cli
+2026-11-28T09:04:34.6820518Z copying httpie/cli/requestitems.py -> build/lib/httpie/cli
+2026-11-28T09:04:34.6820837Z copying httpie/cli/constants.py -> build/lib/httpie/cli
+2026-11-28T09:04:34.6821153Z copying httpie/cli/options.py -> build/lib/httpie/cli
+2026-11-28T09:04:34.6821432Z creating build/lib/httpie/manager
+2026-11-28T09:04:34.6821938Z copying httpie/manager/__init__.py -> build/lib/httpie/manager
+2026-11-28T09:04:34.6822272Z copying httpie/manager/compat.py -> build/lib/httpie/manager
+2026-11-28T09:04:34.6822590Z copying httpie/manager/__main__.py -> build/lib/httpie/manager
+2026-11-28T09:04:34.6822948Z copying httpie/manager/cli.py -> build/lib/httpie/manager
+2026-11-28T09:04:34.6823284Z copying httpie/manager/core.py -> build/lib/httpie/manager
+2026-11-28T09:04:34.6823581Z creating build/lib/httpie/output
+2026-11-28T09:04:34.6823858Z copying httpie/output/__init__.py -> build/lib/httpie/output
+2026-11-28T09:04:34.6824261Z copying httpie/output/streams.py -> build/lib/httpie/output
+2026-11-28T09:04:34.6824597Z copying httpie/output/processing.py -> build/lib/httpie/output
+2026-11-28T09:04:34.6824935Z copying httpie/output/utils.py -> build/lib/httpie/output
+2026-11-28T09:04:34.6825271Z copying httpie/output/writer.py -> build/lib/httpie/output
+2026-11-28T09:04:34.6825608Z copying httpie/output/models.py -> build/lib/httpie/output
+2026-11-28T09:04:34.6825898Z creating build/lib/httpie/internal
+2026-11-28T09:04:34.6826190Z copying httpie/internal/__init__.py -> build/lib/httpie/internal
+2026-11-28T09:04:34.6826754Z copying httpie/internal/update_warnings.py -> build/lib/httpie/internal
+2026-11-28T09:04:34.6827136Z copying httpie/internal/daemons.py -> build/lib/httpie/internal
+2026-11-28T09:04:34.6827570Z copying httpie/internal/__build_channel__.py -> build/lib/httpie/internal
+2026-11-28T09:04:34.6827939Z copying httpie/internal/daemon_runner.py -> build/lib/httpie/internal
+2026-11-28T09:04:34.6828273Z creating build/lib/httpie/legacy
+2026-11-28T09:04:34.6828595Z copying httpie/legacy/__init__.py -> build/lib/httpie/legacy
+2026-11-28T09:04:34.6828970Z copying httpie/legacy/v3_2_0_session_header_format.py -> build/lib/httpie/legacy
+2026-11-28T09:04:34.6829375Z copying httpie/legacy/v3_1_0_session_cookie_format.py -> build/lib/httpie/legacy
+2026-11-28T09:04:34.6829813Z creating build/lib/httpie/cli/nested_json
+2026-11-28T09:04:34.6830183Z copying httpie/cli/nested_json/parse.py -> build/lib/httpie/cli/nested_json
+2026-11-28T09:04:34.6830582Z copying httpie/cli/nested_json/__init__.py -> build/lib/httpie/cli/nested_json
+2026-11-28T09:04:34.6830989Z copying httpie/cli/nested_json/tokens.py -> build/lib/httpie/cli/nested_json
+2026-11-28T09:04:34.6831416Z copying httpie/cli/nested_json/interpret.py -> build/lib/httpie/cli/nested_json
+2026-11-28T09:04:34.6831853Z copying httpie/cli/nested_json/errors.py -> build/lib/httpie/cli/nested_json
+2026-11-28T09:04:34.6832218Z creating build/lib/httpie/manager/tasks
+2026-11-28T09:04:34.6832548Z copying httpie/manager/tasks/export_args.py -> build/lib/httpie/manager/tasks
+2026-11-28T09:04:34.6832958Z copying httpie/manager/tasks/check_updates.py -> build/lib/httpie/manager/tasks
+2026-11-28T09:04:34.6833372Z copying httpie/manager/tasks/__init__.py -> build/lib/httpie/manager/tasks
+2026-11-28T09:04:34.6833761Z copying httpie/manager/tasks/plugins.py -> build/lib/httpie/manager/tasks
+2026-11-28T09:04:34.6834209Z copying httpie/manager/tasks/sessions.py -> build/lib/httpie/manager/tasks
+2026-11-28T09:04:34.6834540Z creating build/lib/httpie/output/ui
+2026-11-28T09:04:34.6834851Z copying httpie/output/ui/rich_progress.py -> build/lib/httpie/output/ui
+2026-11-28T09:04:34.6835223Z copying httpie/output/ui/__init__.py -> build/lib/httpie/output/ui
+2026-11-28T09:04:34.6835578Z copying httpie/output/ui/rich_palette.py -> build/lib/httpie/output/ui
+2026-11-28T09:04:34.6835968Z copying httpie/output/ui/man_pages.py -> build/lib/httpie/output/ui
+2026-11-28T09:04:34.6836461Z copying httpie/output/ui/rich_help.py -> build/lib/httpie/output/ui
+2026-11-28T09:04:34.6836830Z copying httpie/output/ui/rich_utils.py -> build/lib/httpie/output/ui
+2026-11-28T09:04:34.6837247Z copying httpie/output/ui/palette.py -> build/lib/httpie/output/ui
+2026-11-28T09:04:34.6837566Z creating build/lib/httpie/output/formatters
+2026-11-28T09:04:34.6837940Z copying httpie/output/formatters/__init__.py -> build/lib/httpie/output/formatters
+2026-11-28T09:04:34.6838421Z copying httpie/output/formatters/colors.py -> build/lib/httpie/output/formatters
+2026-11-28T09:04:34.6838846Z copying httpie/output/formatters/xml.py -> build/lib/httpie/output/formatters
+2026-11-28T09:04:34.6839278Z copying httpie/output/formatters/json.py -> build/lib/httpie/output/formatters
+2026-11-28T09:04:34.6839693Z copying httpie/output/formatters/headers.py -> build/lib/httpie/output/formatters
+2026-11-28T09:04:34.6840096Z creating build/lib/httpie/output/lexers
+2026-11-28T09:04:34.6840421Z copying httpie/output/lexers/metadata.py -> build/lib/httpie/output/lexers
+2026-11-28T09:04:34.6840811Z copying httpie/output/lexers/__init__.py -> build/lib/httpie/output/lexers
+2026-11-28T09:04:34.6841212Z copying httpie/output/lexers/common.py -> build/lib/httpie/output/lexers
+2026-11-28T09:04:34.6841586Z copying httpie/output/lexers/json.py -> build/lib/httpie/output/lexers
+2026-11-28T09:04:34.6842034Z copying httpie/output/lexers/http.py -> build/lib/httpie/output/lexers
+2026-11-28T09:04:34.6842377Z installing to build/bdist.linux-x86_64/wheel
+2026-11-28T09:04:34.6842635Z running install
+2026-11-28T09:04:34.6842876Z running install_lib
+2026-11-28T09:04:34.6843096Z creating build/bdist.linux-x86_64/wheel
+2026-11-28T09:04:34.6843389Z creating build/bdist.linux-x86_64/wheel/httpie
+2026-11-28T09:04:34.6843701Z creating build/bdist.linux-x86_64/wheel/httpie/plugins
+2026-11-28T09:04:34.6844143Z copying build/lib/httpie/plugins/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/plugins
+2026-11-28T09:04:34.6844647Z copying build/lib/httpie/plugins/base.py -> build/bdist.linux-x86_64/wheel/./httpie/plugins
+2026-11-28T09:04:34.6845133Z copying build/lib/httpie/plugins/manager.py -> build/bdist.linux-x86_64/wheel/./httpie/plugins
+2026-11-28T09:04:34.6845648Z copying build/lib/httpie/plugins/registry.py -> build/bdist.linux-x86_64/wheel/./httpie/plugins
+2026-11-28T09:04:34.6846137Z copying build/lib/httpie/plugins/builtin.py -> build/bdist.linux-x86_64/wheel/./httpie/plugins
+2026-11-28T09:04:34.6846742Z copying build/lib/httpie/encoding.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:04:34.6847163Z copying build/lib/httpie/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:04:34.6847580Z copying build/lib/httpie/config.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:04:34.6847976Z copying build/lib/httpie/client.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:04:34.6848406Z copying build/lib/httpie/status.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:04:34.6848759Z creating build/bdist.linux-x86_64/wheel/httpie/cli
+2026-11-28T09:04:34.6849164Z copying build/lib/httpie/cli/dicts.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:04:34.6849584Z creating build/bdist.linux-x86_64/wheel/httpie/cli/nested_json
+2026-11-28T09:04:34.6850024Z copying build/lib/httpie/cli/nested_json/parse.py -> build/bdist.linux-x86_64/wheel/./httpie/cli/nested_json
+2026-11-28T09:04:34.6850605Z copying build/lib/httpie/cli/nested_json/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/cli/nested_json
+2026-11-28T09:04:34.6851136Z copying build/lib/httpie/cli/nested_json/tokens.py -> build/bdist.linux-x86_64/wheel/./httpie/cli/nested_json
+2026-11-28T09:04:34.6851672Z copying build/lib/httpie/cli/nested_json/interpret.py -> build/bdist.linux-x86_64/wheel/./httpie/cli/nested_json
+2026-11-28T09:04:34.6852258Z copying build/lib/httpie/cli/nested_json/errors.py -> build/bdist.linux-x86_64/wheel/./httpie/cli/nested_json
+2026-11-28T09:04:34.6852728Z copying build/lib/httpie/cli/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:04:34.6853194Z copying build/lib/httpie/cli/exceptions.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:04:34.6853747Z copying build/lib/httpie/cli/argtypes.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:04:34.6854213Z copying build/lib/httpie/cli/argparser.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:04:34.6854687Z copying build/lib/httpie/cli/utils.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:04:34.6855204Z copying build/lib/httpie/cli/definition.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:04:34.6855717Z copying build/lib/httpie/cli/requestitems.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:04:34.6856225Z copying build/lib/httpie/cli/constants.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:04:34.6856835Z copying build/lib/httpie/cli/options.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:04:34.6857279Z copying build/lib/httpie/cookies.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:04:34.6857690Z copying build/lib/httpie/adapters.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:04:34.6858067Z creating build/bdist.linux-x86_64/wheel/httpie/manager
+2026-11-28T09:04:34.6858465Z copying build/lib/httpie/manager/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/manager
+2026-11-28T09:04:34.6858967Z copying build/lib/httpie/manager/compat.py -> build/bdist.linux-x86_64/wheel/./httpie/manager
+2026-11-28T09:04:34.6859404Z creating build/bdist.linux-x86_64/wheel/httpie/manager/tasks
+2026-11-28T09:04:34.6859851Z copying build/lib/httpie/manager/tasks/export_args.py -> build/bdist.linux-x86_64/wheel/./httpie/manager/tasks
+2026-11-28T09:04:34.6860420Z copying build/lib/httpie/manager/tasks/check_updates.py -> build/bdist.linux-x86_64/wheel/./httpie/manager/tasks
+2026-11-28T09:04:34.6861016Z copying build/lib/httpie/manager/tasks/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/manager/tasks
+2026-11-28T09:04:34.6861558Z copying build/lib/httpie/manager/tasks/plugins.py -> build/bdist.linux-x86_64/wheel/./httpie/manager/tasks
+2026-11-28T09:04:34.6862144Z copying build/lib/httpie/manager/tasks/sessions.py -> build/bdist.linux-x86_64/wheel/./httpie/manager/tasks
+2026-11-28T09:04:34.6862652Z copying build/lib/httpie/manager/__main__.py -> build/bdist.linux-x86_64/wheel/./httpie/manager
+2026-11-28T09:04:34.6863132Z copying build/lib/httpie/manager/cli.py -> build/bdist.linux-x86_64/wheel/./httpie/manager
+2026-11-28T09:04:34.6863599Z copying build/lib/httpie/manager/core.py -> build/bdist.linux-x86_64/wheel/./httpie/manager
+2026-11-28T09:04:34.6864050Z copying build/lib/httpie/compat.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:04:34.6864431Z creating build/bdist.linux-x86_64/wheel/httpie/output
+2026-11-28T09:04:34.6864752Z creating build/bdist.linux-x86_64/wheel/httpie/output/ui
+2026-11-28T09:04:34.6865214Z copying build/lib/httpie/output/ui/rich_progress.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:04:34.6865723Z copying build/lib/httpie/output/ui/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:04:34.6866245Z copying build/lib/httpie/output/ui/rich_palette.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:04:34.6866959Z copying build/lib/httpie/output/ui/man_pages.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:04:34.6867469Z copying build/lib/httpie/output/ui/rich_help.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:04:34.6867968Z copying build/lib/httpie/output/ui/rich_utils.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:04:34.6868496Z copying build/lib/httpie/output/ui/palette.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:04:34.6868986Z copying build/lib/httpie/output/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:04:34.6869489Z copying build/lib/httpie/output/streams.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:04:34.6869914Z creating build/bdist.linux-x86_64/wheel/httpie/output/formatters
+2026-11-28T09:04:34.6870388Z copying build/lib/httpie/output/formatters/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/output/formatters
+2026-11-28T09:04:34.6870970Z copying build/lib/httpie/output/formatters/colors.py -> build/bdist.linux-x86_64/wheel/./httpie/output/formatters
+2026-11-28T09:04:34.6871560Z copying build/lib/httpie/output/formatters/xml.py -> build/bdist.linux-x86_64/wheel/./httpie/output/formatters
+2026-11-28T09:04:34.6872200Z copying build/lib/httpie/output/formatters/json.py -> build/bdist.linux-x86_64/wheel/./httpie/output/formatters
+2026-11-28T09:04:34.6872772Z copying build/lib/httpie/output/formatters/headers.py -> build/bdist.linux-x86_64/wheel/./httpie/output/formatters
+2026-11-28T09:04:34.6873311Z copying build/lib/httpie/output/processing.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:04:34.6873814Z copying build/lib/httpie/output/utils.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:04:34.6874273Z copying build/lib/httpie/output/writer.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:04:34.6874748Z copying build/lib/httpie/output/models.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:04:34.6875172Z creating build/bdist.linux-x86_64/wheel/httpie/output/lexers
+2026-11-28T09:04:34.6875608Z copying build/lib/httpie/output/lexers/metadata.py -> build/bdist.linux-x86_64/wheel/./httpie/output/lexers
+2026-11-28T09:04:34.6876157Z copying build/lib/httpie/output/lexers/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/output/lexers
+2026-11-28T09:04:34.6876817Z copying build/lib/httpie/output/lexers/common.py -> build/bdist.linux-x86_64/wheel/./httpie/output/lexers
+2026-11-28T09:04:34.6877399Z copying build/lib/httpie/output/lexers/json.py -> build/bdist.linux-x86_64/wheel/./httpie/output/lexers
+2026-11-28T09:04:34.6877909Z copying build/lib/httpie/output/lexers/http.py -> build/bdist.linux-x86_64/wheel/./httpie/output/lexers
+2026-11-28T09:04:34.6878401Z copying build/lib/httpie/__main__.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:04:34.6878834Z copying build/lib/httpie/uploads.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:04:34.6879246Z copying build/lib/httpie/utils.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:04:34.6879620Z creating build/bdist.linux-x86_64/wheel/httpie/internal
+2026-11-28T09:04:34.6880020Z copying build/lib/httpie/internal/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/internal
+2026-11-28T09:04:34.6880517Z copying build/lib/httpie/internal/update_warnings.py -> build/bdist.linux-x86_64/wheel/./httpie/internal
+2026-11-28T09:04:34.6881058Z copying build/lib/httpie/internal/daemons.py -> build/bdist.linux-x86_64/wheel/./httpie/internal
+2026-11-28T09:04:34.6881596Z copying build/lib/httpie/internal/__build_channel__.py -> build/bdist.linux-x86_64/wheel/./httpie/internal
+2026-11-28T09:04:34.6882119Z copying build/lib/httpie/internal/daemon_runner.py -> build/bdist.linux-x86_64/wheel/./httpie/internal
+2026-11-28T09:04:34.6882588Z copying build/lib/httpie/sessions.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:04:34.6882988Z copying build/lib/httpie/downloads.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:04:34.6883444Z copying build/lib/httpie/models.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:04:34.6883843Z copying build/lib/httpie/context.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:04:34.6884244Z copying build/lib/httpie/ssl_.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:04:34.6884626Z creating build/bdist.linux-x86_64/wheel/httpie/legacy
+2026-11-28T09:04:34.6885002Z copying build/lib/httpie/legacy/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/legacy
+2026-11-28T09:04:34.6885551Z copying build/lib/httpie/legacy/v3_2_0_session_header_format.py -> build/bdist.linux-x86_64/wheel/./httpie/legacy
+2026-11-28T09:04:34.6886107Z copying build/lib/httpie/legacy/v3_1_0_session_cookie_format.py -> build/bdist.linux-x86_64/wheel/./httpie/legacy
+2026-11-28T09:04:34.6886703Z copying build/lib/httpie/core.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:04:34.6887029Z running install_data
+2026-11-28T09:04:34.6887306Z creating build/bdist.linux-x86_64/wheel/httpie-3.2.4.data/data
+2026-11-28T09:04:34.6887730Z creating build/bdist.linux-x86_64/wheel/httpie-3.2.4.data/data/share/man/man1
+2026-11-28T09:04:34.6888184Z copying extras/man/http.1 -> build/bdist.linux-x86_64/wheel/httpie-3.2.4.data/data/share/man/man1
+2026-11-28T09:04:34.6888710Z copying extras/man/https.1 -> build/bdist.linux-x86_64/wheel/httpie-3.2.4.data/data/share/man/man1
+2026-11-28T09:04:34.6889199Z copying extras/man/httpie.1 -> build/bdist.linux-x86_64/wheel/httpie-3.2.4.data/data/share/man/man1
+2026-11-28T09:04:34.6889597Z running install_egg_info
+2026-11-28T09:04:34.6889834Z running egg_info
+2026-11-28T09:04:34.6890085Z writing httpie.egg-info/PKG-INFO
+2026-11-28T09:04:34.6890411Z writing dependency_links to httpie.egg-info/dependency_links.txt
+2026-11-28T09:04:34.6890763Z writing entry points to httpie.egg-info/entry_points.txt
+2026-11-28T09:04:34.6891099Z writing requirements to httpie.egg-info/requires.txt
+2026-11-28T09:04:34.6891423Z writing top-level names to httpie.egg-info/top_level.txt
+2026-11-28T09:04:34.6891737Z reading manifest file 'httpie.egg-info/SOURCES.txt'
+2026-11-28T09:04:34.6892009Z reading manifest template 'MANIFEST.in'
+2026-11-28T09:04:34.6892285Z adding license file 'LICENSE'
+2026-11-28T09:04:34.6892551Z adding license file 'AUTHORS.md'
+2026-11-28T09:04:34.6892835Z writing manifest file 'httpie.egg-info/SOURCES.txt'
+2026-11-28T09:04:34.6893336Z Copying httpie.egg-info to build/bdist.linux-x86_64/wheel/./httpie-3.2.4-py3.9.egg-info
+2026-11-28T09:04:34.6893693Z running install_scripts
+2026-11-28T09:04:34.6894106Z creating build/bdist.linux-x86_64/wheel/httpie-3.2.4.dist-info/WHEEL
+2026-11-28T09:04:34.6894809Z creating '/home/runner/work/cli/cli/case-study-3-track-a/evidence-tests/baseline-wheel/.tmp-7t28e9qq/httpie-3.2.4-py3-none-any.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+2026-11-28T09:04:34.6895420Z adding 'httpie/__init__.py'
+2026-11-28T09:04:34.6895658Z adding 'httpie/__main__.py'
+2026-11-28T09:04:34.6895889Z adding 'httpie/adapters.py'
+2026-11-28T09:04:34.6896136Z adding 'httpie/client.py'
+2026-11-28T09:04:34.6896530Z adding 'httpie/compat.py'
+2026-11-28T09:04:34.6896762Z adding 'httpie/config.py'
+2026-11-28T09:04:34.6896996Z adding 'httpie/context.py'
+2026-11-28T09:04:34.6897223Z adding 'httpie/cookies.py'
+2026-11-28T09:04:34.6897449Z adding 'httpie/core.py'
+2026-11-28T09:04:34.6897690Z adding 'httpie/downloads.py'
+2026-11-28T09:04:34.6897911Z adding 'httpie/encoding.py'
+2026-11-28T09:04:34.6898152Z adding 'httpie/models.py'
+2026-11-28T09:04:34.6898366Z adding 'httpie/sessions.py'
+2026-11-28T09:04:34.6898615Z adding 'httpie/ssl_.py'
+2026-11-28T09:04:34.6898845Z adding 'httpie/status.py'
+2026-11-28T09:04:34.6899041Z adding 'httpie/uploads.py'
+2026-11-28T09:04:34.6899330Z adding 'httpie/utils.py'
+2026-11-28T09:04:34.6899557Z adding 'httpie/cli/__init__.py'
+2026-11-28T09:04:34.6899797Z adding 'httpie/cli/argparser.py'
+2026-11-28T09:04:34.6900053Z adding 'httpie/cli/argtypes.py'
+2026-11-28T09:04:34.6900280Z adding 'httpie/cli/constants.py'
+2026-11-28T09:04:34.6900524Z adding 'httpie/cli/definition.py'
+2026-11-28T09:04:34.6900759Z adding 'httpie/cli/dicts.py'
+2026-11-28T09:04:34.6901016Z adding 'httpie/cli/exceptions.py'
+2026-11-28T09:04:34.6901277Z adding 'httpie/cli/options.py'
+2026-11-28T09:04:34.6901520Z adding 'httpie/cli/requestitems.py'
+2026-11-28T09:04:34.6901771Z adding 'httpie/cli/utils.py'
+2026-11-28T09:04:34.6902009Z adding 'httpie/cli/nested_json/__init__.py'
+2026-11-28T09:04:34.6902268Z adding 'httpie/cli/nested_json/errors.py'
+2026-11-28T09:04:34.6902568Z adding 'httpie/cli/nested_json/interpret.py'
+2026-11-28T09:04:34.6902835Z adding 'httpie/cli/nested_json/parse.py'
+2026-11-28T09:04:34.6903123Z adding 'httpie/cli/nested_json/tokens.py'
+2026-11-28T09:04:34.6903385Z adding 'httpie/internal/__build_channel__.py'
+2026-11-28T09:04:34.6903643Z adding 'httpie/internal/__init__.py'
+2026-11-28T09:04:34.6903925Z adding 'httpie/internal/daemon_runner.py'
+2026-11-28T09:04:34.6904179Z adding 'httpie/internal/daemons.py'
+2026-11-28T09:04:34.6904430Z adding 'httpie/internal/update_warnings.py'
+2026-11-28T09:04:34.6904696Z adding 'httpie/legacy/__init__.py'
+2026-11-28T09:04:34.6904963Z adding 'httpie/legacy/v3_1_0_session_cookie_format.py'
+2026-11-28T09:04:34.6905360Z adding 'httpie/legacy/v3_2_0_session_header_format.py'
+2026-11-28T09:04:34.6905650Z adding 'httpie/manager/__init__.py'
+2026-11-28T09:04:34.6905890Z adding 'httpie/manager/__main__.py'
+2026-11-28T09:04:34.6906130Z adding 'httpie/manager/cli.py'
+2026-11-28T09:04:34.6906529Z adding 'httpie/manager/compat.py'
+2026-11-28T09:04:34.6906789Z adding 'httpie/manager/core.py'
+2026-11-28T09:04:34.6907032Z adding 'httpie/manager/tasks/__init__.py'
+2026-11-28T09:04:34.6907287Z adding 'httpie/manager/tasks/check_updates.py'
+2026-11-28T09:04:34.6907580Z adding 'httpie/manager/tasks/export_args.py'
+2026-11-28T09:04:34.6907858Z adding 'httpie/manager/tasks/plugins.py'
+2026-11-28T09:04:34.6908153Z adding 'httpie/manager/tasks/sessions.py'
+2026-11-28T09:04:34.6908415Z adding 'httpie/output/__init__.py'
+2026-11-28T09:04:34.6908653Z adding 'httpie/output/models.py'
+2026-11-28T09:04:34.6908909Z adding 'httpie/output/processing.py'
+2026-11-28T09:04:34.6909167Z adding 'httpie/output/streams.py'
+2026-11-28T09:04:34.6909403Z adding 'httpie/output/utils.py'
+2026-11-28T09:04:34.6909637Z adding 'httpie/output/writer.py'
+2026-11-28T09:04:34.6909882Z adding 'httpie/output/formatters/__init__.py'
+2026-11-28T09:04:34.6910156Z adding 'httpie/output/formatters/colors.py'
+2026-11-28T09:04:34.6910466Z adding 'httpie/output/formatters/headers.py'
+2026-11-28T09:04:34.6910728Z adding 'httpie/output/formatters/json.py'
+2026-11-28T09:04:34.6911044Z adding 'httpie/output/formatters/xml.py'
+2026-11-28T09:04:34.6911298Z adding 'httpie/output/lexers/__init__.py'
+2026-11-28T09:04:34.6911562Z adding 'httpie/output/lexers/common.py'
+2026-11-28T09:04:34.6911834Z adding 'httpie/output/lexers/http.py'
+2026-11-28T09:04:34.6912079Z adding 'httpie/output/lexers/json.py'
+2026-11-28T09:04:34.6912349Z adding 'httpie/output/lexers/metadata.py'
+2026-11-28T09:04:34.6912605Z adding 'httpie/output/ui/__init__.py'
+2026-11-28T09:04:34.6913007Z adding 'httpie/output/ui/man_pages.py'
+2026-11-28T09:04:34.6913263Z adding 'httpie/output/ui/palette.py'
+2026-11-28T09:04:34.6913511Z adding 'httpie/output/ui/rich_help.py'
+2026-11-28T09:04:34.6913762Z adding 'httpie/output/ui/rich_palette.py'
+2026-11-28T09:04:34.6914016Z adding 'httpie/output/ui/rich_progress.py'
+2026-11-28T09:04:34.6914278Z adding 'httpie/output/ui/rich_utils.py'
+2026-11-28T09:04:34.6914538Z adding 'httpie/plugins/__init__.py'
+2026-11-28T09:04:34.6914765Z adding 'httpie/plugins/base.py'
+2026-11-28T09:04:34.6915041Z adding 'httpie/plugins/builtin.py'
+2026-11-28T09:04:34.6915286Z adding 'httpie/plugins/manager.py'
+2026-11-28T09:04:34.6915547Z adding 'httpie/plugins/registry.py'
+2026-11-28T09:04:34.6915823Z adding 'httpie-3.2.4.data/data/share/man/man1/http.1'
+2026-11-28T09:04:34.6916127Z adding 'httpie-3.2.4.data/data/share/man/man1/httpie.1'
+2026-11-28T09:04:34.6916597Z adding 'httpie-3.2.4.data/data/share/man/man1/https.1'
+2026-11-28T09:04:34.6916894Z adding 'httpie-3.2.4.dist-info/licenses/AUTHORS.md'
+2026-11-28T09:04:34.6917194Z adding 'httpie-3.2.4.dist-info/licenses/LICENSE'
+2026-11-28T09:04:34.6917500Z adding 'httpie-3.2.4.dist-info/METADATA'
+2026-11-28T09:04:34.6917771Z adding 'httpie-3.2.4.dist-info/WHEEL'
+2026-11-28T09:04:34.6918056Z adding 'httpie-3.2.4.dist-info/entry_points.txt'
+2026-11-28T09:04:34.6918337Z adding 'httpie-3.2.4.dist-info/top_level.txt'
+2026-11-28T09:04:34.6918608Z adding 'httpie-3.2.4.dist-info/RECORD'
+2026-11-28T09:04:34.6918882Z removing build/bdist.linux-x86_64/wheel
+2026-11-28T09:04:34.6919146Z WARNING License classifiers are deprecated.
+2026-11-28T09:04:34.6919403Z !!
+2026-11-28T09:04:34.6919514Z 
+2026-11-28T09:04:34.6919629Z         ********************************************************************************
+2026-11-28T09:04:34.6920083Z         Please consider removing the following classifiers in favor of a SPDX license expression:
+2026-11-28T09:04:34.6920355Z 
+2026-11-28T09:04:34.6920508Z         License :: OSI Approved :: BSD License
+2026-11-28T09:04:34.6920659Z 
+2026-11-28T09:04:34.6920924Z         See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+2026-11-28T09:04:34.6921412Z         ********************************************************************************
+2026-11-28T09:04:34.6921607Z 
+2026-11-28T09:04:34.6921677Z !!
+2026-11-28T09:04:34.6921911Z Successfully built httpie-3.2.4-py3-none-any.whl
+2026-11-28T09:05:33.7639435Z 
+2026-11-28T09:05:33.7640155Z refactored-install exit 0
+2026-11-28T09:05:33.7640679Z Obtaining file:///home/runner/work/cli/cli
+2026-11-28T09:05:33.7641094Z   Checking if build backend supports build_editable: started
+2026-11-28T09:05:33.7641517Z   Checking if build backend supports build_editable: finished with status 'done'
+2026-11-28T09:05:33.7641930Z   Preparing editable metadata (pyproject.toml): started
+2026-11-28T09:05:33.7642333Z   Preparing editable metadata (pyproject.toml): finished with status 'done'
+2026-11-28T09:05:33.7642743Z Building wheels for collected packages: httpie
+2026-11-28T09:05:33.7643122Z   Building editable for httpie (pyproject.toml): started
+2026-11-28T09:05:33.7643520Z   Building editable for httpie (pyproject.toml): finished with status 'done'
+2026-11-28T09:05:33.7644169Z   Created wheel for httpie: filename=httpie-3.2.4-0.editable-py3-none-any.whl size=7501 sha256=d3f09fdb45e50b723c423526c2d6ccd3f73c4bfdca847a4e72cc0b0f65e4bb4b
+2026-11-28T09:05:33.7644979Z   Stored in directory: /tmp/pip-ephem-wheel-cache-w52cdyb3/wheels/ae/a1/a3/10ed921717f5dc3cce983061484d6d31e0c5df82710774b2cf
+2026-11-28T09:05:33.7645682Z Successfully built httpie
+2026-11-28T09:05:33.7645948Z Installing collected packages: httpie
+2026-11-28T09:05:33.7646229Z   Attempting uninstall: httpie
+2026-11-28T09:05:33.7646710Z     Found existing installation: httpie 3.2.4
+2026-11-28T09:05:33.7647035Z     Uninstalling httpie-3.2.4:
+2026-11-28T09:05:33.7647306Z       Successfully uninstalled httpie-3.2.4
+2026-11-28T09:05:33.7647583Z Successfully installed httpie-3.2.4
+2026-11-28T09:05:33.7647793Z 
+2026-11-28T09:05:33.7647887Z refactored-focused exit 0
+2026-11-28T09:05:33.7648196Z ..................                                                       [100%]
+2026-11-28T09:05:33.7648517Z 18 passed in 0.07s
+2026-11-28T09:05:33.7648630Z 
+2026-11-28T09:05:33.7648749Z refactored-suite exit 0
+2026-11-28T09:05:33.7649114Z s://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7649450Z 
+2026-11-28T09:05:33.7649655Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[-pie]
+2026-11-28T09:05:33.7650469Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 41349)>
+2026-11-28T09:05:33.7651236Z     next(it)
+2026-11-28T09:05:33.7651557Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7652096Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7652397Z 
+2026-11-28T09:05:33.7652605Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[-pie-dark]
+2026-11-28T09:05:33.7653466Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 45187)>
+2026-11-28T09:05:33.7654203Z     next(it)
+2026-11-28T09:05:33.7654490Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7654949Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7655294Z 
+2026-11-28T09:05:33.7655505Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[-pie-light]
+2026-11-28T09:05:33.7656436Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 37159)>
+2026-11-28T09:05:33.7657339Z     next(it)
+2026-11-28T09:05:33.7657615Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7658065Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7658397Z 
+2026-11-28T09:05:33.7658571Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[-solarized]
+2026-11-28T09:05:33.7659383Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 37531)>
+2026-11-28T09:05:33.7660052Z     next(it)
+2026-11-28T09:05:33.7660328Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7660764Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7661096Z 
+2026-11-28T09:05:33.7661266Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ -auto]
+2026-11-28T09:05:33.7662067Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 35495)>
+2026-11-28T09:05:33.7662776Z     next(it)
+2026-11-28T09:05:33.7663101Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7663543Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7663849Z 
+2026-11-28T09:05:33.7664053Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ -pie]
+2026-11-28T09:05:33.7664832Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 41029)>
+2026-11-28T09:05:33.7665518Z     next(it)
+2026-11-28T09:05:33.7665824Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7666265Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7666831Z 
+2026-11-28T09:05:33.7667051Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ -pie-dark]
+2026-11-28T09:05:33.7667837Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 40071)>
+2026-11-28T09:05:33.7668902Z     next(it)
+2026-11-28T09:05:33.7669197Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7669666Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7669962Z 
+2026-11-28T09:05:33.7670204Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ -pie-light]
+2026-11-28T09:05:33.7670999Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 42341)>
+2026-11-28T09:05:33.7671700Z     next(it)
+2026-11-28T09:05:33.7671980Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7672426Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7672743Z 
+2026-11-28T09:05:33.7672973Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ -solarized]
+2026-11-28T09:05:33.7673731Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 36419)>
+2026-11-28T09:05:33.7674455Z     next(it)
+2026-11-28T09:05:33.7674734Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7675232Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7675536Z 
+2026-11-28T09:05:33.7675733Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ OK-auto]
+2026-11-28T09:05:33.7676662Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 43445)>
+2026-11-28T09:05:33.7677348Z     next(it)
+2026-11-28T09:05:33.7677627Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7678071Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7678393Z 
+2026-11-28T09:05:33.7678572Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ OK-pie]
+2026-11-28T09:05:33.7679328Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 44995)>
+2026-11-28T09:05:33.7680043Z     next(it)
+2026-11-28T09:05:33.7680372Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7680845Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7681166Z 
+2026-11-28T09:05:33.7681358Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ OK-pie-dark]
+2026-11-28T09:05:33.7682120Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 35285)>
+2026-11-28T09:05:33.7682819Z     next(it)
+2026-11-28T09:05:33.7683140Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7683595Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7683860Z 
+2026-11-28T09:05:33.7684095Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ OK-pie-light]
+2026-11-28T09:05:33.7684858Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 36779)>
+2026-11-28T09:05:33.7685524Z     next(it)
+2026-11-28T09:05:33.7685818Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7686427Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7686712Z 
+2026-11-28T09:05:33.7686950Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ OK-solarized]
+2026-11-28T09:05:33.7687735Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 36837)>
+2026-11-28T09:05:33.7688395Z     next(it)
+2026-11-28T09:05:33.7688687Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7689150Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7689448Z 
+2026-11-28T09:05:33.7689669Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ OK -auto]
+2026-11-28T09:05:33.7690401Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 42651)>
+2026-11-28T09:05:33.7691051Z     next(it)
+2026-11-28T09:05:33.7691406Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7691868Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7692174Z 
+2026-11-28T09:05:33.7692357Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ OK -pie]
+2026-11-28T09:05:33.7693160Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 34469)>
+2026-11-28T09:05:33.7693923Z     next(it)
+2026-11-28T09:05:33.7694229Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7694708Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7695023Z 
+2026-11-28T09:05:33.7695224Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ OK -pie-dark]
+2026-11-28T09:05:33.7696058Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 45715)>
+2026-11-28T09:05:33.7696929Z     next(it)
+2026-11-28T09:05:33.7697300Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7697757Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7698056Z 
+2026-11-28T09:05:33.7698261Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ OK -pie-light]
+2026-11-28T09:05:33.7699036Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 46711)>
+2026-11-28T09:05:33.7699721Z     next(it)
+2026-11-28T09:05:33.7700041Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7700497Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7700784Z 
+2026-11-28T09:05:33.7700990Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ OK -solarized]
+2026-11-28T09:05:33.7701879Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 33005)>
+2026-11-28T09:05:33.7702576Z     next(it)
+2026-11-28T09:05:33.7702867Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7703338Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7703627Z 
+2026-11-28T09:05:33.7703836Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ CUSTOM -auto]
+2026-11-28T09:05:33.7704614Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 46269)>
+2026-11-28T09:05:33.7705285Z     next(it)
+2026-11-28T09:05:33.7705585Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7706042Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7706543Z 
+2026-11-28T09:05:33.7706778Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ CUSTOM -pie]
+2026-11-28T09:05:33.7707551Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 39881)>
+2026-11-28T09:05:33.7708200Z     next(it)
+2026-11-28T09:05:33.7708548Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7708989Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7709299Z 
+2026-11-28T09:05:33.7710698Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ CUSTOM -pie-dark]
+2026-11-28T09:05:33.7711716Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 39893)>
+2026-11-28T09:05:33.7712564Z     next(it)
+2026-11-28T09:05:33.7712925Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7713512Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7714167Z 
+2026-11-28T09:05:33.7714418Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ CUSTOM -pie-light]
+2026-11-28T09:05:33.7715541Z /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/cli/cli/tests/fixtures/test.txt'>
+2026-11-28T09:05:33.7716676Z   gc.collect()
+2026-11-28T09:05:33.7717088Z ResourceWarning: Enable tracemalloc to get the object allocation traceback
+2026-11-28T09:05:33.7718224Z /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/cli/cli/tests/fixtures/test.txt'>
+2026-11-28T09:05:33.7719079Z   gc.collect()
+2026-11-28T09:05:33.7719476Z ResourceWarning: Enable tracemalloc to get the object allocation traceback
+2026-11-28T09:05:33.7720590Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 43143)>
+2026-11-28T09:05:33.7721573Z     next(it)
+2026-11-28T09:05:33.7721944Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7722542Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7722999Z 
+2026-11-28T09:05:33.7723286Z tests/test_output.py::test_ensure_status_code_is_shown_on_all_themes[ CUSTOM -solarized]
+2026-11-28T09:05:33.7724362Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 35865)>
+2026-11-28T09:05:33.7725282Z     next(it)
+2026-11-28T09:05:33.7725623Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7726113Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7726666Z 
+2026-11-28T09:05:33.7726868Z tests/test_regressions.py::test_verbose_redirected_stdout_separator
+2026-11-28T09:05:33.7727269Z tests/test_regressions.py::test_verbose_redirected_stdout_separator
+2026-11-28T09:05:33.7727643Z tests/test_regressions.py::test_verbose_redirected_stdout_separator
+2026-11-28T09:05:33.7728139Z tests/test_uploads.py::TestMultipartFormDataFileUpload::test_multipart_custom_content_type_boundary_added
+2026-11-28T09:05:33.7728895Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/configparser.py:1249: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/cli/cli/tests/fixtures/test.txt'>
+2026-11-28T09:05:33.7729589Z     getter = functools.partial(self.get, _impl=getattr(parser, key))
+2026-11-28T09:05:33.7729963Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7730407Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7730730Z 
+2026-11-28T09:05:33.7730998Z tests/test_sessions.py::TestSession::test_download_in_session
+2026-11-28T09:05:33.7731509Z   /home/runner/work/cli/cli/httpie/core.py:100: ResourceWarning: unclosed file <_io.FileIO name='get.json' mode='ab+' closefd=True>
+2026-11-28T09:05:33.7732032Z     exit_status = main_program(
+2026-11-28T09:05:33.7732342Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7732790Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7733079Z 
+2026-11-28T09:05:33.7733430Z tests/test_sessions.py::test_secure_cookies_on_localhost[localhost_http_server-expected_cookies0]
+2026-11-28T09:05:33.7734254Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=29, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 42089)>
+2026-11-28T09:05:33.7734963Z     next(it)
+2026-11-28T09:05:33.7735237Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7735716Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7736008Z 
+2026-11-28T09:05:33.7736134Z tests/test_ssl.py::test_ssl_version[tls1]
+2026-11-28T09:05:33.7736581Z tests/test_ssl.py::test_ssl_version[tls1.1]
+2026-11-28T09:05:33.7736980Z tests/test_ssl.py::test_ssl_version[tls1.2]
+2026-11-28T09:05:33.7737533Z   /home/runner/work/cli/cli/httpie/ssl_.py:76: DeprecationWarning: 'ssl_version' option is deprecated and will be removed in urllib3 v2.6.0. Instead use 'ssl_minimum_version'
+2026-11-28T09:05:33.7738179Z     ssl_context = create_urllib3_context(
+2026-11-28T09:05:33.7738762Z 
+2026-11-28T09:05:33.7738912Z tests/test_ssl.py::TestServerCert::test_verify_no_OK
+2026-11-28T09:05:33.7739260Z tests/test_ssl.py::TestServerCert::test_verify_false_OK[false]
+2026-11-28T09:05:33.7739618Z tests/test_ssl.py::TestServerCert::test_verify_false_OK[fALse]
+2026-11-28T09:05:33.7740576Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/urllib3/connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host '127.0.0.1'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+2026-11-28T09:05:33.7741457Z     warnings.warn(
+2026-11-28T09:05:33.7741614Z 
+2026-11-28T09:05:33.7741731Z tests/test_stream.py::test_auto_streaming[extras0-3]
+2026-11-28T09:05:33.7742479Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 36265)>
+2026-11-28T09:05:33.7743139Z     next(it)
+2026-11-28T09:05:33.7743407Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7743842Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7744170Z 
+2026-11-28T09:05:33.7744285Z tests/test_stream.py::test_auto_streaming[extras1-3]
+2026-11-28T09:05:33.7744999Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 34305)>
+2026-11-28T09:05:33.7745703Z     next(it)
+2026-11-28T09:05:33.7745968Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7746544Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7746866Z 
+2026-11-28T09:05:33.7747022Z tests/test_stream.py::test_auto_streaming[extras2-1]
+2026-11-28T09:05:33.7747728Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 43681)>
+2026-11-28T09:05:33.7748445Z     next(it)
+2026-11-28T09:05:33.7748744Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7749175Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7749464Z 
+2026-11-28T09:05:33.7749621Z tests/test_stream.py::test_streaming_encoding_detection
+2026-11-28T09:05:33.7750340Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages/_pytest/fixtures.py:939: ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 34245)>
+2026-11-28T09:05:33.7750995Z     next(it)
+2026-11-28T09:05:33.7751262Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7751708Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7752009Z 
+2026-11-28T09:05:33.7752298Z tests/test_uploads.py::TestRequestBodyFromFilePath::test_request_body_from_file_by_path_no_field_name_allowed
+2026-11-28T09:05:33.7753056Z   /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/configparser.py:1323: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/cli/cli/tests/fixtures/test.txt'>
+2026-11-28T09:05:33.7753635Z     for getter in dir(self._parser):
+2026-11-28T09:05:33.7753993Z   Enable tracemalloc to get traceback where the object was allocated.
+2026-11-28T09:05:33.7754447Z   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+2026-11-28T09:05:33.7754750Z 
+2026-11-28T09:05:33.7754969Z -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+2026-11-28T09:05:33.7755370Z 1007 passed, 4 skipped, 35 deselected, 4 xfailed, 124 warnings in 57.35s
+2026-11-28T09:05:33.7755820Z sys:1: ResourceWarning: unclosed file <_io.BufferedRandom name='addopts='>
+2026-11-28T09:05:34.1615369Z 
+2026-11-28T09:05:34.1616097Z refactored-build exit 0
+2026-11-28T09:05:34.1616928Z pat.py -> build/lib/httpie
+2026-11-28T09:05:34.1617476Z copying httpie/__main__.py -> build/lib/httpie
+2026-11-28T09:05:34.1617918Z copying httpie/uploads.py -> build/lib/httpie
+2026-11-28T09:05:34.1618386Z copying httpie/utils.py -> build/lib/httpie
+2026-11-28T09:05:34.1618809Z copying httpie/sessions.py -> build/lib/httpie
+2026-11-28T09:05:34.1619261Z copying httpie/downloads.py -> build/lib/httpie
+2026-11-28T09:05:34.1619650Z copying httpie/models.py -> build/lib/httpie
+2026-11-28T09:05:34.1620011Z copying httpie/context.py -> build/lib/httpie
+2026-11-28T09:05:34.1620436Z copying httpie/ssl_.py -> build/lib/httpie
+2026-11-28T09:05:34.1620817Z copying httpie/core.py -> build/lib/httpie
+2026-11-28T09:05:34.1621271Z copying httpie/plugins/__init__.py -> build/lib/httpie/plugins
+2026-11-28T09:05:34.1621736Z copying httpie/plugins/base.py -> build/lib/httpie/plugins
+2026-11-28T09:05:34.1622183Z copying httpie/plugins/manager.py -> build/lib/httpie/plugins
+2026-11-28T09:05:34.1622690Z copying httpie/plugins/registry.py -> build/lib/httpie/plugins
+2026-11-28T09:05:34.1623244Z copying httpie/plugins/builtin.py -> build/lib/httpie/plugins
+2026-11-28T09:05:34.1623657Z copying httpie/cli/dicts.py -> build/lib/httpie/cli
+2026-11-28T09:05:34.1623974Z copying httpie/cli/__init__.py -> build/lib/httpie/cli
+2026-11-28T09:05:34.1624306Z copying httpie/cli/exceptions.py -> build/lib/httpie/cli
+2026-11-28T09:05:34.1624690Z copying httpie/cli/argtypes.py -> build/lib/httpie/cli
+2026-11-28T09:05:34.1625008Z copying httpie/cli/argparser.py -> build/lib/httpie/cli
+2026-11-28T09:05:34.1625337Z copying httpie/cli/utils.py -> build/lib/httpie/cli
+2026-11-28T09:05:34.1625656Z copying httpie/cli/definition.py -> build/lib/httpie/cli
+2026-11-28T09:05:34.1625992Z copying httpie/cli/requestitems.py -> build/lib/httpie/cli
+2026-11-28T09:05:34.1626548Z copying httpie/cli/constants.py -> build/lib/httpie/cli
+2026-11-28T09:05:34.1626886Z copying httpie/cli/options.py -> build/lib/httpie/cli
+2026-11-28T09:05:34.1627432Z copying httpie/manager/__init__.py -> build/lib/httpie/manager
+2026-11-28T09:05:34.1627807Z copying httpie/manager/compat.py -> build/lib/httpie/manager
+2026-11-28T09:05:34.1628159Z copying httpie/manager/__main__.py -> build/lib/httpie/manager
+2026-11-28T09:05:34.1628540Z copying httpie/manager/cli.py -> build/lib/httpie/manager
+2026-11-28T09:05:34.1628883Z copying httpie/manager/core.py -> build/lib/httpie/manager
+2026-11-28T09:05:34.1629229Z copying httpie/output/__init__.py -> build/lib/httpie/output
+2026-11-28T09:05:34.1629563Z copying httpie/output/streams.py -> build/lib/httpie/output
+2026-11-28T09:05:34.1629896Z copying httpie/output/processing.py -> build/lib/httpie/output
+2026-11-28T09:05:34.1630279Z copying httpie/output/utils.py -> build/lib/httpie/output
+2026-11-28T09:05:34.1630637Z copying httpie/output/writer.py -> build/lib/httpie/output
+2026-11-28T09:05:34.1630995Z copying httpie/output/models.py -> build/lib/httpie/output
+2026-11-28T09:05:34.1631338Z copying httpie/internal/__init__.py -> build/lib/httpie/internal
+2026-11-28T09:05:34.1631715Z copying httpie/internal/update_warnings.py -> build/lib/httpie/internal
+2026-11-28T09:05:34.1632133Z copying httpie/internal/daemons.py -> build/lib/httpie/internal
+2026-11-28T09:05:34.1632512Z copying httpie/internal/__build_channel__.py -> build/lib/httpie/internal
+2026-11-28T09:05:34.1633001Z copying httpie/internal/daemon_runner.py -> build/lib/httpie/internal
+2026-11-28T09:05:34.1633400Z copying httpie/legacy/__init__.py -> build/lib/httpie/legacy
+2026-11-28T09:05:34.1633787Z copying httpie/legacy/v3_2_0_session_header_format.py -> build/lib/httpie/legacy
+2026-11-28T09:05:34.1634228Z copying httpie/legacy/v3_1_0_session_cookie_format.py -> build/lib/httpie/legacy
+2026-11-28T09:05:34.1634653Z copying httpie/cli/nested_json/parse.py -> build/lib/httpie/cli/nested_json
+2026-11-28T09:05:34.1635074Z copying httpie/cli/nested_json/__init__.py -> build/lib/httpie/cli/nested_json
+2026-11-28T09:05:34.1635514Z copying httpie/cli/nested_json/tokens.py -> build/lib/httpie/cli/nested_json
+2026-11-28T09:05:34.1635994Z copying httpie/cli/nested_json/interpret.py -> build/lib/httpie/cli/nested_json
+2026-11-28T09:05:34.1636616Z copying httpie/cli/nested_json/errors.py -> build/lib/httpie/cli/nested_json
+2026-11-28T09:05:34.1637048Z copying httpie/manager/tasks/export_args.py -> build/lib/httpie/manager/tasks
+2026-11-28T09:05:34.1637482Z copying httpie/manager/tasks/check_updates.py -> build/lib/httpie/manager/tasks
+2026-11-28T09:05:34.1637908Z copying httpie/manager/tasks/__init__.py -> build/lib/httpie/manager/tasks
+2026-11-28T09:05:34.1638327Z copying httpie/manager/tasks/plugins.py -> build/lib/httpie/manager/tasks
+2026-11-28T09:05:34.1638739Z copying httpie/manager/tasks/sessions.py -> build/lib/httpie/manager/tasks
+2026-11-28T09:05:34.1639125Z copying httpie/output/ui/rich_progress.py -> build/lib/httpie/output/ui
+2026-11-28T09:05:34.1639511Z copying httpie/output/ui/__init__.py -> build/lib/httpie/output/ui
+2026-11-28T09:05:34.1639878Z copying httpie/output/ui/rich_palette.py -> build/lib/httpie/output/ui
+2026-11-28T09:05:34.1640273Z copying httpie/output/ui/man_pages.py -> build/lib/httpie/output/ui
+2026-11-28T09:05:34.1640656Z copying httpie/output/ui/rich_help.py -> build/lib/httpie/output/ui
+2026-11-28T09:05:34.1641013Z copying httpie/output/ui/rich_utils.py -> build/lib/httpie/output/ui
+2026-11-28T09:05:34.1641359Z copying httpie/output/ui/palette.py -> build/lib/httpie/output/ui
+2026-11-28T09:05:34.1641782Z copying httpie/output/formatters/__init__.py -> build/lib/httpie/output/formatters
+2026-11-28T09:05:34.1642237Z copying httpie/output/formatters/colors.py -> build/lib/httpie/output/formatters
+2026-11-28T09:05:34.1642685Z copying httpie/output/formatters/xml.py -> build/lib/httpie/output/formatters
+2026-11-28T09:05:34.1643104Z copying httpie/output/formatters/json.py -> build/lib/httpie/output/formatters
+2026-11-28T09:05:34.1643532Z copying httpie/output/formatters/headers.py -> build/lib/httpie/output/formatters
+2026-11-28T09:05:34.1643988Z copying httpie/output/lexers/metadata.py -> build/lib/httpie/output/lexers
+2026-11-28T09:05:34.1644456Z copying httpie/output/lexers/__init__.py -> build/lib/httpie/output/lexers
+2026-11-28T09:05:34.1644854Z copying httpie/output/lexers/common.py -> build/lib/httpie/output/lexers
+2026-11-28T09:05:34.1645246Z copying httpie/output/lexers/json.py -> build/lib/httpie/output/lexers
+2026-11-28T09:05:34.1645646Z copying httpie/output/lexers/http.py -> build/lib/httpie/output/lexers
+2026-11-28T09:05:34.1646027Z installing to build/bdist.linux-x86_64/wheel
+2026-11-28T09:05:34.1646289Z running install
+2026-11-28T09:05:34.1646717Z running install_lib
+2026-11-28T09:05:34.1646957Z creating build/bdist.linux-x86_64/wheel
+2026-11-28T09:05:34.1647237Z creating build/bdist.linux-x86_64/wheel/httpie
+2026-11-28T09:05:34.1647556Z creating build/bdist.linux-x86_64/wheel/httpie/plugins
+2026-11-28T09:05:34.1647974Z copying build/lib/httpie/plugins/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/plugins
+2026-11-28T09:05:34.1648502Z copying build/lib/httpie/plugins/base.py -> build/bdist.linux-x86_64/wheel/./httpie/plugins
+2026-11-28T09:05:34.1648997Z copying build/lib/httpie/plugins/manager.py -> build/bdist.linux-x86_64/wheel/./httpie/plugins
+2026-11-28T09:05:34.1649479Z copying build/lib/httpie/plugins/registry.py -> build/bdist.linux-x86_64/wheel/./httpie/plugins
+2026-11-28T09:05:34.1650046Z copying build/lib/httpie/plugins/builtin.py -> build/bdist.linux-x86_64/wheel/./httpie/plugins
+2026-11-28T09:05:34.1650488Z copying build/lib/httpie/encoding.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:05:34.1650880Z copying build/lib/httpie/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:05:34.1651302Z copying build/lib/httpie/config.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:05:34.1651723Z copying build/lib/httpie/client.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:05:34.1652152Z copying build/lib/httpie/status.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:05:34.1652512Z creating build/bdist.linux-x86_64/wheel/httpie/cli
+2026-11-28T09:05:34.1652868Z copying build/lib/httpie/cli/dicts.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:05:34.1653516Z creating build/bdist.linux-x86_64/wheel/httpie/cli/nested_json
+2026-11-28T09:05:34.1654129Z copying build/lib/httpie/cli/nested_json/parse.py -> build/bdist.linux-x86_64/wheel/./httpie/cli/nested_json
+2026-11-28T09:05:34.1654898Z copying build/lib/httpie/cli/nested_json/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/cli/nested_json
+2026-11-28T09:05:34.1655540Z copying build/lib/httpie/cli/nested_json/tokens.py -> build/bdist.linux-x86_64/wheel/./httpie/cli/nested_json
+2026-11-28T09:05:34.1656079Z copying build/lib/httpie/cli/nested_json/interpret.py -> build/bdist.linux-x86_64/wheel/./httpie/cli/nested_json
+2026-11-28T09:05:34.1656849Z copying build/lib/httpie/cli/nested_json/errors.py -> build/bdist.linux-x86_64/wheel/./httpie/cli/nested_json
+2026-11-28T09:05:34.1657347Z copying build/lib/httpie/cli/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:05:34.1657832Z copying build/lib/httpie/cli/exceptions.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:05:34.1658299Z copying build/lib/httpie/cli/argtypes.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:05:34.1658764Z copying build/lib/httpie/cli/argparser.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:05:34.1659233Z copying build/lib/httpie/cli/utils.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:05:34.1659683Z copying build/lib/httpie/cli/definition.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:05:34.1660176Z copying build/lib/httpie/cli/requestitems.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:05:34.1660663Z copying build/lib/httpie/cli/constants.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:05:34.1661115Z copying build/lib/httpie/cli/options.py -> build/bdist.linux-x86_64/wheel/./httpie/cli
+2026-11-28T09:05:34.1661635Z copying build/lib/httpie/cookies.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:05:34.1662097Z copying build/lib/httpie/adapters.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:05:34.1662477Z creating build/bdist.linux-x86_64/wheel/httpie/manager
+2026-11-28T09:05:34.1662893Z copying build/lib/httpie/manager/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/manager
+2026-11-28T09:05:34.1663384Z copying build/lib/httpie/manager/compat.py -> build/bdist.linux-x86_64/wheel/./httpie/manager
+2026-11-28T09:05:34.1663822Z creating build/bdist.linux-x86_64/wheel/httpie/manager/tasks
+2026-11-28T09:05:34.1664281Z copying build/lib/httpie/manager/tasks/export_args.py -> build/bdist.linux-x86_64/wheel/./httpie/manager/tasks
+2026-11-28T09:05:34.1664850Z copying build/lib/httpie/manager/tasks/check_updates.py -> build/bdist.linux-x86_64/wheel/./httpie/manager/tasks
+2026-11-28T09:05:34.1665452Z copying build/lib/httpie/manager/tasks/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/manager/tasks
+2026-11-28T09:05:34.1665992Z copying build/lib/httpie/manager/tasks/plugins.py -> build/bdist.linux-x86_64/wheel/./httpie/manager/tasks
+2026-11-28T09:05:34.1666733Z copying build/lib/httpie/manager/tasks/sessions.py -> build/bdist.linux-x86_64/wheel/./httpie/manager/tasks
+2026-11-28T09:05:34.1667268Z copying build/lib/httpie/manager/__main__.py -> build/bdist.linux-x86_64/wheel/./httpie/manager
+2026-11-28T09:05:34.1667779Z copying build/lib/httpie/manager/cli.py -> build/bdist.linux-x86_64/wheel/./httpie/manager
+2026-11-28T09:05:34.1668285Z copying build/lib/httpie/manager/core.py -> build/bdist.linux-x86_64/wheel/./httpie/manager
+2026-11-28T09:05:34.1668759Z copying build/lib/httpie/compat.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:05:34.1669136Z creating build/bdist.linux-x86_64/wheel/httpie/output
+2026-11-28T09:05:34.1669480Z creating build/bdist.linux-x86_64/wheel/httpie/output/ui
+2026-11-28T09:05:34.1669899Z copying build/lib/httpie/output/ui/rich_progress.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:05:34.1670446Z copying build/lib/httpie/output/ui/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:05:34.1670953Z copying build/lib/httpie/output/ui/rich_palette.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:05:34.1671477Z copying build/lib/httpie/output/ui/man_pages.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:05:34.1672025Z copying build/lib/httpie/output/ui/rich_help.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:05:34.1672536Z copying build/lib/httpie/output/ui/rich_utils.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:05:34.1673065Z copying build/lib/httpie/output/ui/palette.py -> build/bdist.linux-x86_64/wheel/./httpie/output/ui
+2026-11-28T09:05:34.1673552Z copying build/lib/httpie/output/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:05:34.1674033Z copying build/lib/httpie/output/streams.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:05:34.1674496Z creating build/bdist.linux-x86_64/wheel/httpie/output/formatters
+2026-11-28T09:05:34.1675018Z copying build/lib/httpie/output/formatters/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/output/formatters
+2026-11-28T09:05:34.1675619Z copying build/lib/httpie/output/formatters/colors.py -> build/bdist.linux-x86_64/wheel/./httpie/output/formatters
+2026-11-28T09:05:34.1676190Z copying build/lib/httpie/output/formatters/xml.py -> build/bdist.linux-x86_64/wheel/./httpie/output/formatters
+2026-11-28T09:05:34.1676900Z copying build/lib/httpie/output/formatters/json.py -> build/bdist.linux-x86_64/wheel/./httpie/output/formatters
+2026-11-28T09:05:34.1677542Z copying build/lib/httpie/output/formatters/headers.py -> build/bdist.linux-x86_64/wheel/./httpie/output/formatters
+2026-11-28T09:05:34.1678082Z copying build/lib/httpie/output/processing.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:05:34.1678614Z copying build/lib/httpie/output/utils.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:05:34.1679128Z copying build/lib/httpie/output/writer.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:05:34.1679612Z copying build/lib/httpie/output/models.py -> build/bdist.linux-x86_64/wheel/./httpie/output
+2026-11-28T09:05:34.1680037Z creating build/bdist.linux-x86_64/wheel/httpie/output/lexers
+2026-11-28T09:05:34.1680478Z copying build/lib/httpie/output/lexers/metadata.py -> build/bdist.linux-x86_64/wheel/./httpie/output/lexers
+2026-11-28T09:05:34.1681019Z copying build/lib/httpie/output/lexers/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/output/lexers
+2026-11-28T09:05:34.1681537Z copying build/lib/httpie/output/lexers/common.py -> build/bdist.linux-x86_64/wheel/./httpie/output/lexers
+2026-11-28T09:05:34.1682102Z copying build/lib/httpie/output/lexers/json.py -> build/bdist.linux-x86_64/wheel/./httpie/output/lexers
+2026-11-28T09:05:34.1682635Z copying build/lib/httpie/output/lexers/http.py -> build/bdist.linux-x86_64/wheel/./httpie/output/lexers
+2026-11-28T09:05:34.1683117Z copying build/lib/httpie/__main__.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:05:34.1683540Z copying build/lib/httpie/uploads.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:05:34.1683956Z copying build/lib/httpie/utils.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:05:34.1684381Z creating build/bdist.linux-x86_64/wheel/httpie/internal
+2026-11-28T09:05:34.1684811Z copying build/lib/httpie/internal/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/internal
+2026-11-28T09:05:34.1685348Z copying build/lib/httpie/internal/update_warnings.py -> build/bdist.linux-x86_64/wheel/./httpie/internal
+2026-11-28T09:05:34.1685867Z copying build/lib/httpie/internal/daemons.py -> build/bdist.linux-x86_64/wheel/./httpie/internal
+2026-11-28T09:05:34.1686506Z copying build/lib/httpie/internal/__build_channel__.py -> build/bdist.linux-x86_64/wheel/./httpie/internal
+2026-11-28T09:05:34.1687039Z copying build/lib/httpie/internal/daemon_runner.py -> build/bdist.linux-x86_64/wheel/./httpie/internal
+2026-11-28T09:05:34.1687549Z copying build/lib/httpie/sessions.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:05:34.1688014Z copying build/lib/httpie/downloads.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:05:34.1688463Z copying build/lib/httpie/models.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:05:34.1688881Z copying build/lib/httpie/context.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:05:34.1689266Z copying build/lib/httpie/ssl_.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:05:34.1689628Z creating build/bdist.linux-x86_64/wheel/httpie/legacy
+2026-11-28T09:05:34.1690010Z copying build/lib/httpie/legacy/__init__.py -> build/bdist.linux-x86_64/wheel/./httpie/legacy
+2026-11-28T09:05:34.1690591Z copying build/lib/httpie/legacy/v3_2_0_session_header_format.py -> build/bdist.linux-x86_64/wheel/./httpie/legacy
+2026-11-28T09:05:34.1691171Z copying build/lib/httpie/legacy/v3_1_0_session_cookie_format.py -> build/bdist.linux-x86_64/wheel/./httpie/legacy
+2026-11-28T09:05:34.1691659Z copying build/lib/httpie/core.py -> build/bdist.linux-x86_64/wheel/./httpie
+2026-11-28T09:05:34.1691992Z running install_data
+2026-11-28T09:05:34.1692267Z creating build/bdist.linux-x86_64/wheel/httpie-3.2.4.data/data
+2026-11-28T09:05:34.1692647Z creating build/bdist.linux-x86_64/wheel/httpie-3.2.4.data/data/share/man/man1
+2026-11-28T09:05:34.1693110Z copying extras/man/http.1 -> build/bdist.linux-x86_64/wheel/httpie-3.2.4.data/data/share/man/man1
+2026-11-28T09:05:34.1693713Z copying extras/man/https.1 -> build/bdist.linux-x86_64/wheel/httpie-3.2.4.data/data/share/man/man1
+2026-11-28T09:05:34.1694267Z copying extras/man/httpie.1 -> build/bdist.linux-x86_64/wheel/httpie-3.2.4.data/data/share/man/man1
+2026-11-28T09:05:34.1694672Z running install_egg_info
+2026-11-28T09:05:34.1694903Z running egg_info
+2026-11-28T09:05:34.1695166Z writing httpie.egg-info/PKG-INFO
+2026-11-28T09:05:34.1695531Z writing dependency_links to httpie.egg-info/dependency_links.txt
+2026-11-28T09:05:34.1695885Z writing entry points to httpie.egg-info/entry_points.txt
+2026-11-28T09:05:34.1696213Z writing requirements to httpie.egg-info/requires.txt
+2026-11-28T09:05:34.1696713Z writing top-level names to httpie.egg-info/top_level.txt
+2026-11-28T09:05:34.1697166Z reading manifest file 'httpie.egg-info/SOURCES.txt'
+2026-11-28T09:05:34.1697553Z reading manifest template 'MANIFEST.in'
+2026-11-28T09:05:34.1697902Z adding license file 'LICENSE'
+2026-11-28T09:05:34.1698200Z adding license file 'AUTHORS.md'
+2026-11-28T09:05:34.1698515Z writing manifest file 'httpie.egg-info/SOURCES.txt'
+2026-11-28T09:05:34.1699082Z Copying httpie.egg-info to build/bdist.linux-x86_64/wheel/./httpie-3.2.4-py3.9.egg-info
+2026-11-28T09:05:34.1699564Z running install_scripts
+2026-11-28T09:05:34.1700218Z creating build/bdist.linux-x86_64/wheel/httpie-3.2.4.dist-info/WHEEL
+2026-11-28T09:05:34.1701087Z creating '/home/runner/work/cli/cli/case-study-3-track-a/evidence-tests/refactored-wheel/.tmp-xao95rbn/httpie-3.2.4-py3-none-any.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+2026-11-28T09:05:34.1701937Z adding 'httpie/__init__.py'
+2026-11-28T09:05:34.1702262Z adding 'httpie/__main__.py'
+2026-11-28T09:05:34.1702571Z adding 'httpie/adapters.py'
+2026-11-28T09:05:34.1702887Z adding 'httpie/client.py'
+2026-11-28T09:05:34.1703158Z adding 'httpie/compat.py'
+2026-11-28T09:05:34.1703627Z adding 'httpie/config.py'
+2026-11-28T09:05:34.1703893Z adding 'httpie/context.py'
+2026-11-28T09:05:34.1704123Z adding 'httpie/cookies.py'
+2026-11-28T09:05:34.1704357Z adding 'httpie/core.py'
+2026-11-28T09:05:34.1704588Z adding 'httpie/downloads.py'
+2026-11-28T09:05:34.1704860Z adding 'httpie/encoding.py'
+2026-11-28T09:05:34.1705086Z adding 'httpie/models.py'
+2026-11-28T09:05:34.1705301Z adding 'httpie/sessions.py'
+2026-11-28T09:05:34.1705545Z adding 'httpie/ssl_.py'
+2026-11-28T09:05:34.1705764Z adding 'httpie/status.py'
+2026-11-28T09:05:34.1706037Z adding 'httpie/uploads.py'
+2026-11-28T09:05:34.1706267Z adding 'httpie/utils.py'
+2026-11-28T09:05:34.1706749Z adding 'httpie/cli/__init__.py'
+2026-11-28T09:05:34.1707019Z adding 'httpie/cli/argparser.py'
+2026-11-28T09:05:34.1707258Z adding 'httpie/cli/argtypes.py'
+2026-11-28T09:05:34.1707518Z adding 'httpie/cli/constants.py'
+2026-11-28T09:05:34.1707766Z adding 'httpie/cli/definition.py'
+2026-11-28T09:05:34.1708006Z adding 'httpie/cli/dicts.py'
+2026-11-28T09:05:34.1708252Z adding 'httpie/cli/exceptions.py'
+2026-11-28T09:05:34.1708492Z adding 'httpie/cli/options.py'
+2026-11-28T09:05:34.1708826Z adding 'httpie/cli/requestitems.py'
+2026-11-28T09:05:34.1709078Z adding 'httpie/cli/utils.py'
+2026-11-28T09:05:34.1709333Z adding 'httpie/cli/nested_json/__init__.py'
+2026-11-28T09:05:34.1709612Z adding 'httpie/cli/nested_json/errors.py'
+2026-11-28T09:05:34.1709886Z adding 'httpie/cli/nested_json/interpret.py'
+2026-11-28T09:05:34.1710157Z adding 'httpie/cli/nested_json/parse.py'
+2026-11-28T09:05:34.1710443Z adding 'httpie/cli/nested_json/tokens.py'
+2026-11-28T09:05:34.1710720Z adding 'httpie/internal/__build_channel__.py'
+2026-11-28T09:05:34.1711017Z adding 'httpie/internal/__init__.py'
+2026-11-28T09:05:34.1711273Z adding 'httpie/internal/daemon_runner.py'
+2026-11-28T09:05:34.1711534Z adding 'httpie/internal/daemons.py'
+2026-11-28T09:05:34.1711800Z adding 'httpie/internal/update_warnings.py'
+2026-11-28T09:05:34.1712065Z adding 'httpie/legacy/__init__.py'
+2026-11-28T09:05:34.1712338Z adding 'httpie/legacy/v3_1_0_session_cookie_format.py'
+2026-11-28T09:05:34.1712659Z adding 'httpie/legacy/v3_2_0_session_header_format.py'
+2026-11-28T09:05:34.1712955Z adding 'httpie/manager/__init__.py'
+2026-11-28T09:05:34.1713210Z adding 'httpie/manager/__main__.py'
+2026-11-28T09:05:34.1713474Z adding 'httpie/manager/cli.py'
+2026-11-28T09:05:34.1713714Z adding 'httpie/manager/compat.py'
+2026-11-28T09:05:34.1713955Z adding 'httpie/manager/core.py'
+2026-11-28T09:05:34.1714212Z adding 'httpie/manager/tasks/__init__.py'
+2026-11-28T09:05:34.1714487Z adding 'httpie/manager/tasks/check_updates.py'
+2026-11-28T09:05:34.1714833Z adding 'httpie/manager/tasks/export_args.py'
+2026-11-28T09:05:34.1715088Z adding 'httpie/manager/tasks/plugins.py'
+2026-11-28T09:05:34.1715368Z adding 'httpie/manager/tasks/sessions.py'
+2026-11-28T09:05:34.1715648Z adding 'httpie/output/__init__.py'
+2026-11-28T09:05:34.1715944Z adding 'httpie/output/models.py'
+2026-11-28T09:05:34.1716195Z adding 'httpie/output/processing.py'
+2026-11-28T09:05:34.1716639Z adding 'httpie/output/streams.py'
+2026-11-28T09:05:34.1716918Z adding 'httpie/output/utils.py'
+2026-11-28T09:05:34.1717167Z adding 'httpie/output/writer.py'
+2026-11-28T09:05:34.1717435Z adding 'httpie/output/formatters/__init__.py'
+2026-11-28T09:05:34.1717714Z adding 'httpie/output/formatters/colors.py'
+2026-11-28T09:05:34.1717987Z adding 'httpie/output/formatters/headers.py'
+2026-11-28T09:05:34.1718270Z adding 'httpie/output/formatters/json.py'
+2026-11-28T09:05:34.1718573Z adding 'httpie/output/formatters/xml.py'
+2026-11-28T09:05:34.1718837Z adding 'httpie/output/lexers/__init__.py'
+2026-11-28T09:05:34.1719157Z adding 'httpie/output/lexers/common.py'
+2026-11-28T09:05:34.1719414Z adding 'httpie/output/lexers/http.py'
+2026-11-28T09:05:34.1719679Z adding 'httpie/output/lexers/json.py'
+2026-11-28T09:05:34.1719946Z adding 'httpie/output/lexers/metadata.py'
+2026-11-28T09:05:34.1720191Z adding 'httpie/output/ui/__init__.py'
+2026-11-28T09:05:34.1720466Z adding 'httpie/output/ui/man_pages.py'
+2026-11-28T09:05:34.1720787Z adding 'httpie/output/ui/palette.py'
+2026-11-28T09:05:34.1721101Z adding 'httpie/output/ui/rich_help.py'
+2026-11-28T09:05:34.1721354Z adding 'httpie/output/ui/rich_palette.py'
+2026-11-28T09:05:34.1721601Z adding 'httpie/output/ui/rich_progress.py'
+2026-11-28T09:05:34.1721874Z adding 'httpie/output/ui/rich_utils.py'
+2026-11-28T09:05:34.1722123Z adding 'httpie/plugins/__init__.py'
+2026-11-28T09:05:34.1722373Z adding 'httpie/plugins/base.py'
+2026-11-28T09:05:34.1722641Z adding 'httpie/plugins/builtin.py'
+2026-11-28T09:05:34.1722888Z adding 'httpie/plugins/manager.py'
+2026-11-28T09:05:34.1723145Z adding 'httpie/plugins/registry.py'
+2026-11-28T09:05:34.1723451Z adding 'httpie-3.2.4.data/data/share/man/man1/http.1'
+2026-11-28T09:05:34.1723788Z adding 'httpie-3.2.4.data/data/share/man/man1/httpie.1'
+2026-11-28T09:05:34.1724108Z adding 'httpie-3.2.4.data/data/share/man/man1/https.1'
+2026-11-28T09:05:34.1724415Z adding 'httpie-3.2.4.dist-info/licenses/AUTHORS.md'
+2026-11-28T09:05:34.1724724Z adding 'httpie-3.2.4.dist-info/licenses/LICENSE'
+2026-11-28T09:05:34.1725005Z adding 'httpie-3.2.4.dist-info/METADATA'
+2026-11-28T09:05:34.1725264Z adding 'httpie-3.2.4.dist-info/WHEEL'
+2026-11-28T09:05:34.1725571Z adding 'httpie-3.2.4.dist-info/entry_points.txt'
+2026-11-28T09:05:34.1725890Z adding 'httpie-3.2.4.dist-info/top_level.txt'
+2026-11-28T09:05:34.1726170Z adding 'httpie-3.2.4.dist-info/RECORD'
+2026-11-28T09:05:34.1726605Z removing build/bdist.linux-x86_64/wheel
+2026-11-28T09:05:34.1726890Z WARNING License classifiers are deprecated.
+2026-11-28T09:05:34.1727164Z !!
+2026-11-28T09:05:34.1727283Z 
+2026-11-28T09:05:34.1727397Z         ********************************************************************************
+2026-11-28T09:05:34.1727806Z         Please consider removing the following classifiers in favor of a SPDX license expression:
+2026-11-28T09:05:34.1728117Z 
+2026-11-28T09:05:34.1728265Z         License :: OSI Approved :: BSD License
+2026-11-28T09:05:34.1728415Z 
+2026-11-28T09:05:34.1728694Z         See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+2026-11-28T09:05:34.1729147Z         ********************************************************************************
+2026-11-28T09:05:34.1729321Z 
+2026-11-28T09:05:34.1729418Z !!
+2026-11-28T09:05:34.1729638Z Successfully built httpie-3.2.4-py3-none-any.whl
+2026-11-28T09:05:34.1729862Z 
+2026-11-28T09:05:34.1730190Z FINAL COMPARISON {"baseline": {"install": 0, "focused": 0, "suite": 0, "build": 0}, "refactored": {"install": 0, "focused": 0, "suite": 0, "build": 0}, "changed_outcomes": []}
+2026-11-28T09:05:34.1781753Z ##[group]Run actions/upload-artifact@v4
+2026-11-28T09:05:34.1782004Z with:
+2026-11-28T09:05:34.1782237Z   name: track-a-tests
+2026-11-28T09:05:34.1782501Z   path: case-study-3-track-a/evidence-tests/
+2026-11-28T09:05:34.1782775Z   if-no-files-found: warn
+2026-11-28T09:05:34.1783017Z   compression-level: 6
+2026-11-28T09:05:34.1783228Z   overwrite: false
+2026-11-28T09:05:34.1783457Z   include-hidden-files: false
+2026-11-28T09:05:34.1783694Z env:
+2026-11-28T09:05:34.1783973Z   pythonLocation: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:05:34.1784350Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib/pkgconfig
+2026-11-28T09:05:34.1784715Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:05:34.1785051Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:05:34.1785389Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+2026-11-28T09:05:34.1785700Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib
+2026-11-28T09:05:34.1786081Z ##[endgroup]
+2026-11-28T09:05:34.3010052Z (node:2592) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-28T09:05:34.3010762Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-28T09:05:34.3085406Z With the provided path, there will be 25 files uploaded
+2026-11-28T09:05:34.3086585Z Artifact name is valid!
+2026-11-28T09:05:34.3087088Z Root directory input is valid!
+2026-11-28T09:05:34.7010575Z Beginning upload of artifact content to blob storage
+2026-11-28T09:05:34.8706757Z (node:2592) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-11-28T09:05:35.5614094Z Uploaded bytes 280121
+2026-11-28T09:05:35.6537042Z Finished uploading artifact content to blob storage!
+2026-11-28T09:05:35.6537724Z SHA256 digest of uploaded artifact zip is 59ada53d2360b42007597a186dc73fcd58457bf9e50f614e1e913ac9f7a564dd
+2026-11-28T09:05:35.6538603Z Finalizing artifact upload
+2026-11-28T09:05:36.0257258Z Artifact track-a-tests.zip successfully finalized. Artifact ID 15256622619
+2026-11-28T09:05:36.0258085Z Artifact track-a-tests has been successfully uploaded! Final size is 280121 bytes. Artifact ID is 15256622619
+2026-11-28T09:05:36.0262498Z Artifact download URL: https://github.com/AliDev-1/cli/actions/runs/46128628446/artifacts/15256622619
+2026-11-28T09:05:36.0514189Z Post job cleanup.
+2026-11-28T09:05:36.1413886Z (node:2605) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-28T09:05:36.1414427Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-28T09:05:36.1497917Z Post job cleanup.
+2026-11-28T09:05:36.2167433Z [command]/usr/bin/git version
+2026-11-28T09:05:36.2186205Z git version 2.56.1
+2026-11-28T09:05:36.2211430Z Temporarily overriding HOME='/home/runner/work/_temp/7c13f681-d675-4fff-9b2d-e8023f459677' before making global git config changes
+2026-11-28T09:05:36.2212339Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-28T09:05:36.2217125Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cli/cli
+2026-11-28T09:05:36.2247909Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-28T09:05:36.2268294Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-28T09:05:36.2497313Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-28T09:05:36.2500520Z http.https://github.com/.extraheader
+2026-11-28T09:05:36.2517994Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-28T09:05:36.2544848Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-28T09:05:36.2782492Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-28T09:05:36.2810464Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-28T09:05:36.3133766Z Cleaning up orphan processes
+2026-11-28T09:05:36.3390259Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

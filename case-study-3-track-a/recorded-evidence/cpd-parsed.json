@@ -1,0 +1,1826 @@
+[
+  {
+    "label": "RUN baseline-25-exact exit 4 seconds 0.9995 clusters 12 errors []",
+    "clones": [
+      {
+        "id": 1,
+        "tokens": 51,
+        "lines": 11,
+        "locations": [
+          {
+            "begintoken": "15901",
+            "column": "5",
+            "endcolumn": "43",
+            "endline": "96",
+            "endtoken": "15951",
+            "line": "86",
+            "path": "httpie/core.py"
+          },
+          {
+            "begintoken": "15973",
+            "column": "9",
+            "endcolumn": "47",
+            "endline": "114",
+            "endtoken": "16023",
+            "line": "104",
+            "path": "httpie/core.py"
+          }
+        ],
+        "fragment": "    except KeyboardInterrupt:\n        env.stderr.write('\\n')\n        if include_traceback:\n            raise\n        exit_status = ExitStatus.ERROR_CTRL_C\n    except SystemExit as e:\n        if e.code != ExitStatus.SUCCESS:\n            env.stderr.write('\\n')\n            if include_traceback:\n                raise\n            exit_status = ExitStatus.ERROR\n"
+      },
+      {
+        "id": 2,
+        "tokens": 44,
+        "lines": 5,
+        "locations": [
+          {
+            "begintoken": "345",
+            "column": "9",
+            "endcolumn": "63",
+            "endline": "63",
+            "endtoken": "388",
+            "line": "59",
+            "path": "httpie/cli/argparser.py"
+          },
+          {
+            "begintoken": "3031",
+            "column": "9",
+            "endcolumn": "63",
+            "endline": "584",
+            "endtoken": "3074",
+            "line": "580",
+            "path": "httpie/cli/argparser.py"
+          }
+        ],
+        "fragment": "        _, exception, _ = sys.exc_info()\n        if (\n            isinstance(exception, argparse.ArgumentError)\n            and len(exception.args) >= 1\n            and isinstance(exception.args[0], argparse.Action)\n"
+      },
+      {
+        "id": 3,
+        "tokens": 33,
+        "lines": 6,
+        "locations": [
+          {
+            "begintoken": "507",
+            "column": "37",
+            "endcolumn": "20",
+            "endline": "102",
+            "endtoken": "539",
+            "line": "97",
+            "path": "httpie/cli/argparser.py"
+          },
+          {
+            "begintoken": "853",
+            "column": "40",
+            "endcolumn": "20",
+            "endline": "164",
+            "endtoken": "885",
+            "line": "159",
+            "path": "httpie/cli/argparser.py"
+          }
+        ],
+        "fragment": "        self.args, no_options = self.parse_known_args(args, namespace)\n        if self.args.debug:\n            self.args.traceback = True\n        self.has_stdin_data = (\n            self.env.stdin\n            and not getattr(self.args, 'ignore_stdin', False)\n"
+      },
+      {
+        "id": 4,
+        "tokens": 33,
+        "lines": 5,
+        "locations": [
+          {
+            "begintoken": "28135",
+            "column": "67",
+            "endcolumn": "41",
+            "endline": "43",
+            "endtoken": "28167",
+            "line": "39",
+            "path": "httpie/output/lexers/metadata.py"
+          },
+          {
+            "begintoken": "28182",
+            "column": "40",
+            "endcolumn": "41",
+            "endline": "54",
+            "endtoken": "28214",
+            "line": "50",
+            "path": "httpie/output/lexers/metadata.py"
+          }
+        ],
+        "fragment": "                fr'({ELAPSED_TIME_LABEL})( *)(:)( *)(\\d+\\.\\d+)(s)', pygments.lexer.bygroups(\n                    pygments.token.Name.Decorator,  # Name\n                    pygments.token.Text,\n                    pygments.token.Operator,  # Colon\n                    pygments.token.Text,\n"
+      },
+      {
+        "id": 5,
+        "tokens": 31,
+        "lines": 4,
+        "locations": [
+          {
+            "begintoken": "16149",
+            "column": "1",
+            "endcolumn": "17",
+            "endline": "149",
+            "endtoken": "16179",
+            "line": "146",
+            "path": "httpie/core.py"
+          },
+          {
+            "begintoken": "20383",
+            "column": "1",
+            "endcolumn": "100",
+            "endline": "32",
+            "endtoken": "20413",
+            "line": "32",
+            "path": "httpie/manager/__main__.py"
+          }
+        ],
+        "fragment": "def main(\n    args: List[Union[str, bytes]] = sys.argv,\n    env: Environment = Environment()\n) -> ExitStatus:\n"
+      },
+      {
+        "id": 6,
+        "tokens": 30,
+        "lines": 8,
+        "locations": [
+          {
+            "begintoken": "472",
+            "column": "5",
+            "endcolumn": "14",
+            "endline": "97",
+            "endtoken": "501",
+            "line": "90",
+            "path": "httpie/cli/argparser.py"
+          },
+          {
+            "begintoken": "801",
+            "column": "5",
+            "endcolumn": "14",
+            "endline": "158",
+            "endtoken": "830",
+            "line": "151",
+            "path": "httpie/cli/argparser.py"
+          }
+        ],
+        "fragment": "    def parse_args(\n        self,\n        env: Environment,\n        args=None,\n        namespace=None\n    ) -> argparse.Namespace:\n        self.env = env\n        self.args, no_options = self.parse_known_args(args, namespace)\n"
+      },
+      {
+        "id": 7,
+        "tokens": 30,
+        "lines": 5,
+        "locations": [
+          {
+            "begintoken": "26741",
+            "column": "23",
+            "endcolumn": "44",
+            "endline": "8",
+            "endtoken": "26770",
+            "line": "4",
+            "path": "httpie/output/formatters/headers.py"
+          },
+          {
+            "begintoken": "26847",
+            "column": "20",
+            "endcolumn": "44",
+            "endline": "10",
+            "endtoken": "26876",
+            "line": "6",
+            "path": "httpie/output/formatters/json.py"
+          },
+          {
+            "begintoken": "27239",
+            "column": "19",
+            "endcolumn": "44",
+            "endline": "57",
+            "endtoken": "27268",
+            "line": "53",
+            "path": "httpie/output/formatters/xml.py"
+          }
+        ],
+        "fragment": "class HeadersFormatter(FormatterPlugin):\n\n    def __init__(self, **kwargs):\n        super().__init__(**kwargs)\n        self.enabled = self.format_options['headers']['sort']\n"
+      },
+      {
+        "id": 8,
+        "tokens": 30,
+        "lines": 4,
+        "locations": [
+          {
+            "begintoken": "32651",
+            "column": "20",
+            "endcolumn": "15",
+            "endline": "65",
+            "endtoken": "32680",
+            "line": "62",
+            "path": "httpie/output/ui/rich_progress.py"
+          },
+          {
+            "begintoken": "32822",
+            "column": "22",
+            "endcolumn": "15",
+            "endline": "100",
+            "endtoken": "32851",
+            "line": "97",
+            "path": "httpie/output/ui/rich_progress.py"
+          }
+        ],
+        "fragment": "class StatusDisplay(BaseDisplay):\n    def start(\n        self, *, total: Optional[float], at: float, description: str\n    ) -> None:\n"
+      },
+      {
+        "id": 9,
+        "tokens": 28,
+        "lines": 8,
+        "locations": [
+          {
+            "begintoken": "2240",
+            "column": "47",
+            "endcolumn": "27",
+            "endline": "438",
+            "endtoken": "2267",
+            "line": "431",
+            "path": "httpie/cli/argparser.py"
+          },
+          {
+            "begintoken": "2344",
+            "column": "27",
+            "endcolumn": "23",
+            "endline": "464",
+            "endtoken": "2371",
+            "line": "459",
+            "path": "httpie/cli/argparser.py"
+          }
+        ],
+        "fragment": "            except argparse.ArgumentTypeError as e:\n                if self.args.traceback:\n                    raise\n                self.error(e.args[0])\n\n            else:\n                # Set the URL correctly\n                self.args.url = self.args.method\n"
+      },
+      {
+        "id": 10,
+        "tokens": 26,
+        "lines": 3,
+        "locations": [
+          {
+            "begintoken": "32467",
+            "column": "5",
+            "endcolumn": "15",
+            "endline": "16",
+            "endtoken": "32492",
+            "line": "14",
+            "path": "httpie/output/ui/rich_progress.py"
+          },
+          {
+            "begintoken": "32655",
+            "column": "5",
+            "endcolumn": "15",
+            "endline": "65",
+            "endtoken": "32680",
+            "line": "63",
+            "path": "httpie/output/ui/rich_progress.py"
+          },
+          {
+            "begintoken": "32826",
+            "column": "5",
+            "endcolumn": "15",
+            "endline": "100",
+            "endtoken": "32851",
+            "line": "98",
+            "path": "httpie/output/ui/rich_progress.py"
+          }
+        ],
+        "fragment": "    def start(\n        self, *, total: Optional[float], at: float, description: str\n    ) -> None:\n"
+      },
+      {
+        "id": 11,
+        "tokens": 25,
+        "lines": 3,
+        "locations": [
+          {
+            "begintoken": "14052",
+            "column": "9",
+            "endcolumn": "73",
+            "endline": "99",
+            "endtoken": "14076",
+            "line": "97",
+            "path": "httpie/config.py"
+          },
+          {
+            "begintoken": "36162",
+            "column": "9",
+            "endcolumn": "73",
+            "endline": "185",
+            "endtoken": "36186",
+            "line": "183",
+            "path": "httpie/sessions.py"
+          }
+        ],
+        "fragment": "        return data\n\n    def post_process_data(self, data: Dict[str, Any]) -> Dict[str, Any]:\n"
+      },
+      {
+        "id": 12,
+        "tokens": 25,
+        "lines": 4,
+        "locations": [
+          {
+            "begintoken": "38001",
+            "column": "24",
+            "endcolumn": "22",
+            "endline": "152",
+            "endtoken": "38025",
+            "line": "149",
+            "path": "httpie/uploads.py"
+          },
+          {
+            "begintoken": "38166",
+            "column": "26",
+            "endcolumn": "22",
+            "endline": "198",
+            "endtoken": "38190",
+            "line": "195",
+            "path": "httpie/uploads.py"
+          }
+        ],
+        "fragment": "    callback: CallbackT,\n    chunked: bool = False,\n    content_length_header_value: Optional[int] = None,\n) -> Union[bytes, IO, ChunkedStream]:\n"
+      }
+    ]
+  },
+  {
+    "label": "RUN baseline-25-identifiers exit 4 seconds 0.6761 clusters 12 errors []",
+    "clones": [
+      {
+        "id": 1,
+        "tokens": 51,
+        "lines": 11,
+        "locations": [
+          {
+            "begintoken": "15901",
+            "column": "5",
+            "endcolumn": "43",
+            "endline": "96",
+            "endtoken": "15951",
+            "line": "86",
+            "path": "httpie/core.py"
+          },
+          {
+            "begintoken": "15973",
+            "column": "9",
+            "endcolumn": "47",
+            "endline": "114",
+            "endtoken": "16023",
+            "line": "104",
+            "path": "httpie/core.py"
+          }
+        ],
+        "fragment": "    except KeyboardInterrupt:\n        env.stderr.write('\\n')\n        if include_traceback:\n            raise\n        exit_status = ExitStatus.ERROR_CTRL_C\n    except SystemExit as e:\n        if e.code != ExitStatus.SUCCESS:\n            env.stderr.write('\\n')\n            if include_traceback:\n                raise\n            exit_status = ExitStatus.ERROR\n"
+      },
+      {
+        "id": 2,
+        "tokens": 44,
+        "lines": 5,
+        "locations": [
+          {
+            "begintoken": "345",
+            "column": "9",
+            "endcolumn": "63",
+            "endline": "63",
+            "endtoken": "388",
+            "line": "59",
+            "path": "httpie/cli/argparser.py"
+          },
+          {
+            "begintoken": "3031",
+            "column": "9",
+            "endcolumn": "63",
+            "endline": "584",
+            "endtoken": "3074",
+            "line": "580",
+            "path": "httpie/cli/argparser.py"
+          }
+        ],
+        "fragment": "        _, exception, _ = sys.exc_info()\n        if (\n            isinstance(exception, argparse.ArgumentError)\n            and len(exception.args) >= 1\n            and isinstance(exception.args[0], argparse.Action)\n"
+      },
+      {
+        "id": 3,
+        "tokens": 33,
+        "lines": 6,
+        "locations": [
+          {
+            "begintoken": "507",
+            "column": "37",
+            "endcolumn": "20",
+            "endline": "102",
+            "endtoken": "539",
+            "line": "97",
+            "path": "httpie/cli/argparser.py"
+          },
+          {
+            "begintoken": "853",
+            "column": "40",
+            "endcolumn": "20",
+            "endline": "164",
+            "endtoken": "885",
+            "line": "159",
+            "path": "httpie/cli/argparser.py"
+          }
+        ],
+        "fragment": "        self.args, no_options = self.parse_known_args(args, namespace)\n        if self.args.debug:\n            self.args.traceback = True\n        self.has_stdin_data = (\n            self.env.stdin\n            and not getattr(self.args, 'ignore_stdin', False)\n"
+      },
+      {
+        "id": 4,
+        "tokens": 33,
+        "lines": 5,
+        "locations": [
+          {
+            "begintoken": "28135",
+            "column": "67",
+            "endcolumn": "41",
+            "endline": "43",
+            "endtoken": "28167",
+            "line": "39",
+            "path": "httpie/output/lexers/metadata.py"
+          },
+          {
+            "begintoken": "28182",
+            "column": "40",
+            "endcolumn": "41",
+            "endline": "54",
+            "endtoken": "28214",
+            "line": "50",
+            "path": "httpie/output/lexers/metadata.py"
+          }
+        ],
+        "fragment": "                fr'({ELAPSED_TIME_LABEL})( *)(:)( *)(\\d+\\.\\d+)(s)', pygments.lexer.bygroups(\n                    pygments.token.Name.Decorator,  # Name\n                    pygments.token.Text,\n                    pygments.token.Operator,  # Colon\n                    pygments.token.Text,\n"
+      },
+      {
+        "id": 5,
+        "tokens": 31,
+        "lines": 4,
+        "locations": [
+          {
+            "begintoken": "16149",
+            "column": "1",
+            "endcolumn": "17",
+            "endline": "149",
+            "endtoken": "16179",
+            "line": "146",
+            "path": "httpie/core.py"
+          },
+          {
+            "begintoken": "20383",
+            "column": "1",
+            "endcolumn": "100",
+            "endline": "32",
+            "endtoken": "20413",
+            "line": "32",
+            "path": "httpie/manager/__main__.py"
+          }
+        ],
+        "fragment": "def main(\n    args: List[Union[str, bytes]] = sys.argv,\n    env: Environment = Environment()\n) -> ExitStatus:\n"
+      },
+      {
+        "id": 6,
+        "tokens": 30,
+        "lines": 8,
+        "locations": [
+          {
+            "begintoken": "472",
+            "column": "5",
+            "endcolumn": "14",
+            "endline": "97",
+            "endtoken": "501",
+            "line": "90",
+            "path": "httpie/cli/argparser.py"
+          },
+          {
+            "begintoken": "801",
+            "column": "5",
+            "endcolumn": "14",
+            "endline": "158",
+            "endtoken": "830",
+            "line": "151",
+            "path": "httpie/cli/argparser.py"
+          }
+        ],
+        "fragment": "    def parse_args(\n        self,\n        env: Environment,\n        args=None,\n        namespace=None\n    ) -> argparse.Namespace:\n        self.env = env\n        self.args, no_options = self.parse_known_args(args, namespace)\n"
+      },
+      {
+        "id": 7,
+        "tokens": 30,
+        "lines": 5,
+        "locations": [
+          {
+            "begintoken": "26741",
+            "column": "23",
+            "endcolumn": "44",
+            "endline": "8",
+            "endtoken": "26770",
+            "line": "4",
+            "path": "httpie/output/formatters/headers.py"
+          },
+          {
+            "begintoken": "26847",
+            "column": "20",
+            "endcolumn": "44",
+            "endline": "10",
+            "endtoken": "26876",
+            "line": "6",
+            "path": "httpie/output/formatters/json.py"
+          },
+          {
+            "begintoken": "27239",
+            "column": "19",
+            "endcolumn": "44",
+            "endline": "57",
+            "endtoken": "27268",
+            "line": "53",
+            "path": "httpie/output/formatters/xml.py"
+          }
+        ],
+        "fragment": "class HeadersFormatter(FormatterPlugin):\n\n    def __init__(self, **kwargs):\n        super().__init__(**kwargs)\n        self.enabled = self.format_options['headers']['sort']\n"
+      },
+      {
+        "id": 8,
+        "tokens": 30,
+        "lines": 4,
+        "locations": [
+          {
+            "begintoken": "32651",
+            "column": "20",
+            "endcolumn": "15",
+            "endline": "65",
+            "endtoken": "32680",
+            "line": "62",
+            "path": "httpie/output/ui/rich_progress.py"
+          },
+          {
+            "begintoken": "32822",
+            "column": "22",
+            "endcolumn": "15",
+            "endline": "100",
+            "endtoken": "32851",
+            "line": "97",
+            "path": "httpie/output/ui/rich_progress.py"
+          }
+        ],
+        "fragment": "class StatusDisplay(BaseDisplay):\n    def start(\n        self, *, total: Optional[float], at: float, description: str\n    ) -> None:\n"
+      },
+      {
+        "id": 9,
+        "tokens": 28,
+        "lines": 8,
+        "locations": [
+          {
+            "begintoken": "2240",
+            "column": "47",
+            "endcolumn": "27",
+            "endline": "438",
+            "endtoken": "2267",
+            "line": "431",
+            "path": "httpie/cli/argparser.py"
+          },
+          {
+            "begintoken": "2344",
+            "column": "27",
+            "endcolumn": "23",
+            "endline": "464",
+            "endtoken": "2371",
+            "line": "459",
+            "path": "httpie/cli/argparser.py"
+          }
+        ],
+        "fragment": "            except argparse.ArgumentTypeError as e:\n                if self.args.traceback:\n                    raise\n                self.error(e.args[0])\n\n            else:\n                # Set the URL correctly\n                self.args.url = self.args.method\n"
+      },
+      {
+        "id": 10,
+        "tokens": 26,
+        "lines": 3,
+        "locations": [
+          {
+            "begintoken": "32467",
+            "column": "5",
+            "endcolumn": "15",
+            "endline": "16",
+            "endtoken": "32492",
+            "line": "14",
+            "path": "httpie/output/ui/rich_progress.py"
+          },
+          {
+            "begintoken": "32655",
+            "column": "5",
+            "endcolumn": "15",
+            "endline": "65",
+            "endtoken": "32680",
+            "line": "63",
+            "path": "httpie/output/ui/rich_progress.py"
+          },
+          {
+            "begintoken": "32826",
+            "column": "5",
+            "endcolumn": "15",
+            "endline": "100",
+            "endtoken": "32851",
+            "line": "98",
+            "path": "httpie/output/ui/rich_progress.py"
+          }
+        ],
+        "fragment": "    def start(\n        self, *, total: Optional[float], at: float, description: str\n    ) -> None:\n"
+      },
+      {
+        "id": 11,
+        "tokens": 25,
+        "lines": 3,
+        "locations": [
+          {
+            "begintoken": "14052",
+            "column": "9",
+            "endcolumn": "73",
+            "endline": "99",
+            "endtoken": "14076",
+            "line": "97",
+            "path": "httpie/config.py"
+          },
+          {
+            "begintoken": "36162",
+            "column": "9",
+            "endcolumn": "73",
+            "endline": "185",
+            "endtoken": "36186",
+            "line": "183",
+            "path": "httpie/sessions.py"
+          }
+        ],
+        "fragment": "        return data\n\n    def post_process_data(self, data: Dict[str, Any]) -> Dict[str, Any]:\n"
+      },
+      {
+        "id": 12,
+        "tokens": 25,
+        "lines": 4,
+        "locations": [
+          {
+            "begintoken": "38001",
+            "column": "24",
+            "endcolumn": "22",
+            "endline": "152",
+            "endtoken": "38025",
+            "line": "149",
+            "path": "httpie/uploads.py"
+          },
+          {
+            "begintoken": "38166",
+            "column": "26",
+            "endcolumn": "22",
+            "endline": "198",
+            "endtoken": "38190",
+            "line": "195",
+            "path": "httpie/uploads.py"
+          }
+        ],
+        "fragment": "    callback: CallbackT,\n    chunked: bool = False,\n    content_length_header_value: Optional[int] = None,\n) -> Union[bytes, IO, ChunkedStream]:\n"
+      }
+    ]
+  },
+  {
+    "label": "RUN baseline-25-literals exit 4 seconds 0.6283 clusters 12 errors []",
+    "clones": [
+      {
+        "id": 1,
+        "tokens": 51,
+        "lines": 11,
+        "locations": [
+          {
+            "begintoken": "15901",
+            "column": "5",
+            "endcolumn": "43",
+            "endline": "96",
+            "endtoken": "15951",
+            "line": "86",
+            "path": "httpie/core.py"
+          },
+          {
+            "begintoken": "15973",
+            "column": "9",
+            "endcolumn": "47",
+            "endline": "114",
+            "endtoken": "16023",
+            "line": "104",
+            "path": "httpie/core.py"
+          }
+        ],
+        "fragment": "    except KeyboardInterrupt:\n        env.stderr.write('\\n')\n        if include_traceback:\n            raise\n        exit_status = ExitStatus.ERROR_CTRL_C\n    except SystemExit as e:\n        if e.code != ExitStatus.SUCCESS:\n            env.stderr.write('\\n')\n            if include_traceback:\n                raise\n            exit_status = ExitStatus.ERROR\n"
+      },
+      {
+        "id": 2,
+        "tokens": 44,
+        "lines": 5,
+        "locations": [
+          {
+            "begintoken": "345",
+            "column": "9",
+            "endcolumn": "63",
+            "endline": "63",
+            "endtoken": "388",
+            "line": "59",
+            "path": "httpie/cli/argparser.py"
+          },
+          {
+            "begintoken": "3031",
+            "column": "9",
+            "endcolumn": "63",
+            "endline": "584",
+            "endtoken": "3074",
+            "line": "580",
+            "path": "httpie/cli/argparser.py"
+          }
+        ],
+        "fragment": "        _, exception, _ = sys.exc_info()\n        if (\n            isinstance(exception, argparse.ArgumentError)\n            and len(exception.args) >= 1\n            and isinstance(exception.args[0], argparse.Action)\n"
+      },
+      {
+        "id": 3,
+        "tokens": 33,
+        "lines": 6,
+        "locations": [
+          {
+            "begintoken": "507",
+            "column": "37",
+            "endcolumn": "20",
+            "endline": "102",
+            "endtoken": "539",
+            "line": "97",
+            "path": "httpie/cli/argparser.py"
+          },
+          {
+            "begintoken": "853",
+            "column": "40",
+            "endcolumn": "20",
+            "endline": "164",
+            "endtoken": "885",
+            "line": "159",
+            "path": "httpie/cli/argparser.py"
+          }
+        ],
+        "fragment": "        self.args, no_options = self.parse_known_args(args, namespace)\n        if self.args.debug:\n            self.args.traceback = True\n        self.has_stdin_data = (\n            self.env.stdin\n            and not getattr(self.args, 'ignore_stdin', False)\n"
+      },
+      {
+        "id": 4,
+        "tokens": 33,
+        "lines": 5,
+        "locations": [
+          {
+            "begintoken": "28135",
+            "column": "67",
+            "endcolumn": "41",
+            "endline": "43",
+            "endtoken": "28167",
+            "line": "39",
+            "path": "httpie/output/lexers/metadata.py"
+          },
+          {
+            "begintoken": "28182",
+            "column": "40",
+            "endcolumn": "41",
+            "endline": "54",
+            "endtoken": "28214",
+            "line": "50",
+            "path": "httpie/output/lexers/metadata.py"
+          }
+        ],
+        "fragment": "                fr'({ELAPSED_TIME_LABEL})( *)(:)( *)(\\d+\\.\\d+)(s)', pygments.lexer.bygroups(\n                    pygments.token.Name.Decorator,  # Name\n                    pygments.token.Text,\n                    pygments.token.Operator,  # Colon\n                    pygments.token.Text,\n"
+      },
+      {
+        "id": 5,
+        "tokens": 31,
+        "lines": 4,
+        "locations": [
+          {
+            "begintoken": "16149",
+            "column": "1",
+            "endcolumn": "17",
+            "endline": "149",
+            "endtoken": "16179",
+            "line": "146",
+            "path": "httpie/core.py"
+          },
+          {
+            "begintoken": "20383",
+            "column": "1",
+            "endcolumn": "100",
+            "endline": "32",
+            "endtoken": "20413",
+            "line": "32",
+            "path": "httpie/manager/__main__.py"
+          }
+        ],
+        "fragment": "def main(\n    args: List[Union[str, bytes]] = sys.argv,\n    env: Environment = Environment()\n) -> ExitStatus:\n"
+      },
+      {
+        "id": 6,
+        "tokens": 30,
+        "lines": 8,
+        "locations": [
+          {
+            "begintoken": "472",
+            "column": "5",
+            "endcolumn": "14",
+            "endline": "97",
+            "endtoken": "501",
+            "line": "90",
+            "path": "httpie/cli/argparser.py"
+          },
+          {
+            "begintoken": "801",
+            "column": "5",
+            "endcolumn": "14",
+            "endline": "158",
+            "endtoken": "830",
+            "line": "151",
+            "path": "httpie/cli/argparser.py"
+          }
+        ],
+        "fragment": "    def parse_args(\n        self,\n        env: Environment,\n        args=None,\n        namespace=None\n    ) -> argparse.Namespace:\n        self.env = env\n        self.args, no_options = self.parse_known_args(args, namespace)\n"
+      },
+      {
+        "id": 7,
+        "tokens": 30,
+        "lines": 5,
+        "locations": [
+          {
+            "begintoken": "26741",
+            "column": "23",
+            "endcolumn": "44",
+            "endline": "8",
+            "endtoken": "26770",
+            "line": "4",
+            "path": "httpie/output/formatters/headers.py"
+          },
+          {
+            "begintoken": "26847",
+            "column": "20",
+            "endcolumn": "44",
+            "endline": "10",
+            "endtoken": "26876",
+            "line": "6",
+            "path": "httpie/output/formatters/json.py"
+          },
+          {
+            "begintoken": "27239",
+            "column": "19",
+            "endcolumn": "44",
+            "endline": "57",
+            "endtoken": "27268",
+            "line": "53",
+            "path": "httpie/output/formatters/xml.py"
+          }
+        ],
+        "fragment": "class HeadersFormatter(FormatterPlugin):\n\n    def __init__(self, **kwargs):\n        super().__init__(**kwargs)\n        self.enabled = self.format_options['headers']['sort']\n"
+      },
+      {
+        "id": 8,
+        "tokens": 30,
+        "lines": 4,
+        "locations": [
+          {
+            "begintoken": "32651",
+            "column": "20",
+            "endcolumn": "15",
+            "endline": "65",
+            "endtoken": "32680",
+            "line": "62",
+            "path": "httpie/output/ui/rich_progress.py"
+          },
+          {
+            "begintoken": "32822",
+            "column": "22",
+            "endcolumn": "15",
+            "endline": "100",
+            "endtoken": "32851",
+            "line": "97",
+            "path": "httpie/output/ui/rich_progress.py"
+          }
+        ],
+        "fragment": "class StatusDisplay(BaseDisplay):\n    def start(\n        self, *, total: Optional[float], at: float, description: str\n    ) -> None:\n"
+      },
+      {
+        "id": 9,
+        "tokens": 28,
+        "lines": 8,
+        "locations": [
+          {
+            "begintoken": "2240",
+            "column": "47",
+            "endcolumn": "27",
+            "endline": "438",
+            "endtoken": "2267",
+            "line": "431",
+            "path": "httpie/cli/argparser.py"
+          },
+          {
+            "begintoken": "2344",
+            "column": "27",
+            "endcolumn": "23",
+            "endline": "464",
+            "endtoken": "2371",
+            "line": "459",
+            "path": "httpie/cli/argparser.py"
+          }
+        ],
+        "fragment": "            except argparse.ArgumentTypeError as e:\n                if self.args.traceback:\n                    raise\n                self.error(e.args[0])\n\n            else:\n                # Set the URL correctly\n                self.args.url = self.args.method\n"
+      },
+      {
+        "id": 10,
+        "tokens": 26,
+        "lines": 3,
+        "locations": [
+          {
+            "begintoken": "32467",
+            "column": "5",
+            "endcolumn": "15",
+            "endline": "16",
+            "endtoken": "32492",
+            "line": "14",
+            "path": "httpie/output/ui/rich_progress.py"
+          },
+          {
+            "begintoken": "32655",
+            "column": "5",
+            "endcolumn": "15",
+            "endline": "65",
+            "endtoken": "32680",
+            "line": "63",
+            "path": "httpie/output/ui/rich_progress.py"
+          },
+          {
+            "begintoken": "32826",
+            "column": "5",
+            "endcolumn": "15",
+            "endline": "100",
+            "endtoken": "32851",
+            "line": "98",
+            "path": "httpie/output/ui/rich_progress.py"
+          }
+        ],
+        "fragment": "    def start(\n        self, *, total: Optional[float], at: float, description: str\n    ) -> None:\n"
+      },
+      {
+        "id": 11,
+        "tokens": 25,
+        "lines": 3,
+        "locations": [
+          {
+            "begintoken": "14052",
+            "column": "9",
+            "endcolumn": "73",
+            "endline": "99",
+            "endtoken": "14076",
+            "line": "97",
+            "path": "httpie/config.py"
+          },
+          {
+            "begintoken": "36162",
+            "column": "9",
+            "endcolumn": "73",
+            "endline": "185",
+            "endtoken": "36186",
+            "line": "183",
+            "path": "httpie/sessions.py"
+          }
+        ],
+        "fragment": "        return data\n\n    def post_process_data(self, data: Dict[str, Any]) -> Dict[str, Any]:\n"
+      },
+      {
+        "id": 12,
+        "tokens": 25,
+        "lines": 4,
+        "locations": [
+          {
+            "begintoken": "38001",
+            "column": "24",
+            "endcolumn": "22",
+            "endline": "152",
+            "endtoken": "38025",
+            "line": "149",
+            "path": "httpie/uploads.py"
+          },
+          {
+            "begintoken": "38166",
+            "column": "26",
+            "endcolumn": "22",
+            "endline": "198",
+            "endtoken": "38190",
+            "line": "195",
+            "path": "httpie/uploads.py"
+          }
+        ],
+        "fragment": "    callback: CallbackT,\n    chunked: bool = False,\n    content_length_header_value: Optional[int] = None,\n) -> Union[bytes, IO, ChunkedStream]:\n"
+      }
+    ]
+  },
+  {
+    "label": "RUN baseline-25-both exit 4 seconds 0.6533 clusters 12 errors []",
+    "clones": [
+      {
+        "id": 1,
+        "tokens": 51,
+        "lines": 11,
+        "locations": [
+          {
+            "begintoken": "15901",
+            "column": "5",
+            "endcolumn": "43",
+            "endline": "96",
+            "endtoken": "15951",
+            "line": "86",
+            "path": "httpie/core.py"
+          },
+          {
+            "begintoken": "15973",
+            "column": "9",
+            "endcolumn": "47",
+            "endline": "114",
+            "endtoken": "16023",
+            "line": "104",
+            "path": "httpie/core.py"
+          }
+        ],
+        "fragment": "    except KeyboardInterrupt:\n        env.stderr.write('\\n')\n        if include_traceback:\n            raise\n        exit_status = ExitStatus.ERROR_CTRL_C\n    except SystemExit as e:\n        if e.code != ExitStatus.SUCCESS:\n            env.stderr.write('\\n')\n            if include_traceback:\n                raise\n            exit_status = ExitStatus.ERROR\n"
+      },
+      {
+        "id": 2,
+        "tokens": 44,
+        "lines": 5,
+        "locations": [
+          {
+            "begintoken": "345",
+            "column": "9",
+            "endcolumn": "63",
+            "endline": "63",
+            "endtoken": "388",
+            "line": "59",
+            "path": "httpie/cli/argparser.py"
+          },
+          {
+            "begintoken": "3031",
+            "column": "9",
+            "endcolumn": "63",
+            "endline": "584",
+            "endtoken": "3074",
+            "line": "580",
+            "path": "httpie/cli/argparser.py"
+          }
+        ],
+        "fragment": "        _, exception, _ = sys.exc_info()\n        if (\n            isinstance(exception, argparse.ArgumentError)\n            and len(exception.args) >= 1\n            and isinstance(exception.args[0], argparse.Action)\n"
+      },
+      {
+        "id": 3,
+        "tokens": 33,
+        "lines": 6,
+        "locations": [
+          {
+            "begintoken": "507",
+            "column": "37",
+            "endcolumn": "20",
+            "endline": "102",
+            "endtoken": "539",
+            "line": "97",
+            "path": "httpie/cli/argparser.py"
+          },
+          {
+            "begintoken": "853",
+            "column": "40",
+            "endcolumn": "20",
+            "endline": "164",
+            "endtoken": "885",
+            "line": "159",
+            "path": "httpie/cli/argparser.py"
+          }
+        ],
+        "fragment": "        self.args, no_options = self.parse_known_args(args, namespace)\n        if self.args.debug:\n            self.args.traceback = True\n        self.has_stdin_data = (\n            self.env.stdin\n            and not getattr(self.args, 'ignore_stdin', False)\n"
+      },
+      {
+        "id": 4,
+        "tokens": 33,
+        "lines": 5,
+        "locations": [
+          {
+            "begintoken": "28135",
+            "column": "67",
+            "endcolumn": "41",
+            "endline": "43",
+            "endtoken": "28167",
+            "line": "39",
+            "path": "httpie/output/lexers/metadata.py"
+          },
+          {
+            "begintoken": "28182",
+            "column": "40",
+            "endcolumn": "41",
+            "endline": "54",
+            "endtoken": "28214",
+            "line": "50",
+            "path": "httpie/output/lexers/metadata.py"
+          }
+        ],
+        "fragment": "                fr'({ELAPSED_TIME_LABEL})( *)(:)( *)(\\d+\\.\\d+)(s)', pygments.lexer.bygroups(\n                    pygments.token.Name.Decorator,  # Name\n                    pygments.token.Text,\n                    pygments.token.Operator,  # Colon\n                    pygments.token.Text,\n"
+      },
+      {
+        "id": 5,
+        "tokens": 31,
+        "lines": 4,
+        "locations": [
+          {
+            "begintoken": "16149",
+            "column": "1",
+            "endcolumn": "17",
+            "endline": "149",
+            "endtoken": "16179",
+            "line": "146",
+            "path": "httpie/core.py"
+          },
+          {
+            "begintoken": "20383",
+            "column": "1",
+            "endcolumn": "100",
+            "endline": "32",
+            "endtoken": "20413",
+            "line": "32",
+            "path": "httpie/manager/__main__.py"
+          }
+        ],
+        "fragment": "def main(\n    args: List[Union[str, bytes]] = sys.argv,\n    env: Environment = Environment()\n) -> ExitStatus:\n"
+      },
+      {
+        "id": 6,
+        "tokens": 30,
+        "lines": 8,
+        "locations": [
+          {
+            "begintoken": "472",
+            "column": "5",
+            "endcolumn": "14",
+            "endline": "97",
+            "endtoken": "501",
+            "line": "90",
+            "path": "httpie/cli/argparser.py"
+          },
+          {
+            "begintoken": "801",
+            "column": "5",
+            "endcolumn": "14",
+            "endline": "158",
+            "endtoken": "830",
+            "line": "151",
+            "path": "httpie/cli/argparser.py"
+          }
+        ],
+        "fragment": "    def parse_args(\n        self,\n        env: Environment,\n        args=None,\n        namespace=None\n    ) -> argparse.Namespace:\n        self.env = env\n        self.args, no_options = self.parse_known_args(args, namespace)\n"
+      },
+      {
+        "id": 7,
+        "tokens": 30,
+        "lines": 5,
+        "locations": [
+          {
+            "begintoken": "26741",
+            "column": "23",
+            "endcolumn": "44",
+            "endline": "8",
+            "endtoken": "26770",
+            "line": "4",
+            "path": "httpie/output/formatters/headers.py"
+          },
+          {
+            "begintoken": "26847",
+            "column": "20",
+            "endcolumn": "44",
+            "endline": "10",
+            "endtoken": "26876",
+            "line": "6",
+            "path": "httpie/output/formatters/json.py"
+          },
+          {
+            "begintoken": "27239",
+            "column": "19",
+            "endcolumn": "44",
+            "endline": "57",
+            "endtoken": "27268",
+            "line": "53",
+            "path": "httpie/output/formatters/xml.py"
+          }
+        ],
+        "fragment": "class HeadersFormatter(FormatterPlugin):\n\n    def __init__(self, **kwargs):\n        super().__init__(**kwargs)\n        self.enabled = self.format_options['headers']['sort']\n"
+      },
+      {
+        "id": 8,
+        "tokens": 30,
+        "lines": 4,
+        "locations": [
+          {
+            "begintoken": "32651",
+            "column": "20",
+            "endcolumn": "15",
+            "endline": "65",
+            "endtoken": "32680",
+            "line": "62",
+            "path": "httpie/output/ui/rich_progress.py"
+          },
+          {
+            "begintoken": "32822",
+            "column": "22",
+            "endcolumn": "15",
+            "endline": "100",
+            "endtoken": "32851",
+            "line": "97",
+            "path": "httpie/output/ui/rich_progress.py"
+          }
+        ],
+        "fragment": "class StatusDisplay(BaseDisplay):\n    def start(\n        self, *, total: Optional[float], at: float, description: str\n    ) -> None:\n"
+      },
+      {
+        "id": 9,
+        "tokens": 28,
+        "lines": 8,
+        "locations": [
+          {
+            "begintoken": "2240",
+            "column": "47",
+            "endcolumn": "27",
+            "endline": "438",
+            "endtoken": "2267",
+            "line": "431",
+            "path": "httpie/cli/argparser.py"
+          },
+          {
+            "begintoken": "2344",
+            "column": "27",
+            "endcolumn": "23",
+            "endline": "464",
+            "endtoken": "2371",
+            "line": "459",
+            "path": "httpie/cli/argparser.py"
+          }
+        ],
+        "fragment": "            except argparse.ArgumentTypeError as e:\n                if self.args.traceback:\n                    raise\n                self.error(e.args[0])\n\n            else:\n                # Set the URL correctly\n                self.args.url = self.args.method\n"
+      },
+      {
+        "id": 10,
+        "tokens": 26,
+        "lines": 3,
+        "locations": [
+          {
+            "begintoken": "32467",
+            "column": "5",
+            "endcolumn": "15",
+            "endline": "16",
+            "endtoken": "32492",
+            "line": "14",
+            "path": "httpie/output/ui/rich_progress.py"
+          },
+          {
+            "begintoken": "32655",
+            "column": "5",
+            "endcolumn": "15",
+            "endline": "65",
+            "endtoken": "32680",
+            "line": "63",
+            "path": "httpie/output/ui/rich_progress.py"
+          },
+          {
+            "begintoken": "32826",
+            "column": "5",
+            "endcolumn": "15",
+            "endline": "100",
+            "endtoken": "32851",
+            "line": "98",
+            "path": "httpie/output/ui/rich_progress.py"
+          }
+        ],
+        "fragment": "    def start(\n        self, *, total: Optional[float], at: float, description: str\n    ) -> None:\n"
+      },
+      {
+        "id": 11,
+        "tokens": 25,
+        "lines": 3,
+        "locations": [
+          {
+            "begintoken": "14052",
+            "column": "9",
+            "endcolumn": "73",
+            "endline": "99",
+            "endtoken": "14076",
+            "line": "97",
+            "path": "httpie/config.py"
+          },
+          {
+            "begintoken": "36162",
+            "column": "9",
+            "endcolumn": "73",
+            "endline": "185",
+            "endtoken": "36186",
+            "line": "183",
+            "path": "httpie/sessions.py"
+          }
+        ],
+        "fragment": "        return data\n\n    def post_process_data(self, data: Dict[str, Any]) -> Dict[str, Any]:\n"
+      },
+      {
+        "id": 12,
+        "tokens": 25,
+        "lines": 4,
+        "locations": [
+          {
+            "begintoken": "38001",
+            "column": "24",
+            "endcolumn": "22",
+            "endline": "152",
+            "endtoken": "38025",
+            "line": "149",
+            "path": "httpie/uploads.py"
+          },
+          {
+            "begintoken": "38166",
+            "column": "26",
+            "endcolumn": "22",
+            "endline": "198",
+            "endtoken": "38190",
+            "line": "195",
+            "path": "httpie/uploads.py"
+          }
+        ],
+        "fragment": "    callback: CallbackT,\n    chunked: bool = False,\n    content_length_header_value: Optional[int] = None,\n) -> Union[bytes, IO, ChunkedStream]:\n"
+      }
+    ]
+  },
+  {
+    "label": "RUN baseline-50-exact exit 4 seconds 0.6492 clusters 1 errors []",
+    "clones": [
+      {
+        "id": 1,
+        "tokens": 51,
+        "lines": 11,
+        "locations": [
+          {
+            "begintoken": "15901",
+            "column": "5",
+            "endcolumn": "43",
+            "endline": "96",
+            "endtoken": "15951",
+            "line": "86",
+            "path": "httpie/core.py"
+          },
+          {
+            "begintoken": "15973",
+            "column": "9",
+            "endcolumn": "47",
+            "endline": "114",
+            "endtoken": "16023",
+            "line": "104",
+            "path": "httpie/core.py"
+          }
+        ],
+        "fragment": "    except KeyboardInterrupt:\n        env.stderr.write('\\n')\n        if include_traceback:\n            raise\n        exit_status = ExitStatus.ERROR_CTRL_C\n    except SystemExit as e:\n        if e.code != ExitStatus.SUCCESS:\n            env.stderr.write('\\n')\n            if include_traceback:\n                raise\n            exit_status = ExitStatus.ERROR\n"
+      }
+    ]
+  },
+  {
+    "label": "RUN baseline-50-identifiers exit 4 seconds 0.6559 clusters 1 errors []",
+    "clones": [
+      {
+        "id": 1,
+        "tokens": 51,
+        "lines": 11,
+        "locations": [
+          {
+            "begintoken": "15901",
+            "column": "5",
+            "endcolumn": "43",
+            "endline": "96",
+            "endtoken": "15951",
+            "line": "86",
+            "path": "httpie/core.py"
+          },
+          {
+            "begintoken": "15973",
+            "column": "9",
+            "endcolumn": "47",
+            "endline": "114",
+            "endtoken": "16023",
+            "line": "104",
+            "path": "httpie/core.py"
+          }
+        ],
+        "fragment": "    except KeyboardInterrupt:\n        env.stderr.write('\\n')\n        if include_traceback:\n            raise\n        exit_status = ExitStatus.ERROR_CTRL_C\n    except SystemExit as e:\n        if e.code != ExitStatus.SUCCESS:\n            env.stderr.write('\\n')\n            if include_traceback:\n                raise\n            exit_status = ExitStatus.ERROR\n"
+      }
+    ]
+  },
+  {
+    "label": "RUN baseline-50-literals exit 4 seconds 0.6393 clusters 1 errors []",
+    "clones": [
+      {
+        "id": 1,
+        "tokens": 51,
+        "lines": 11,
+        "locations": [
+          {
+            "begintoken": "15901",
+            "column": "5",
+            "endcolumn": "43",
+            "endline": "96",
+            "endtoken": "15951",
+            "line": "86",
+            "path": "httpie/core.py"
+          },
+          {
+            "begintoken": "15973",
+            "column": "9",
+            "endcolumn": "47",
+            "endline": "114",
+            "endtoken": "16023",
+            "line": "104",
+            "path": "httpie/core.py"
+          }
+        ],
+        "fragment": "    except KeyboardInterrupt:\n        env.stderr.write('\\n')\n        if include_traceback:\n            raise\n        exit_status = ExitStatus.ERROR_CTRL_C\n    except SystemExit as e:\n        if e.code != ExitStatus.SUCCESS:\n            env.stderr.write('\\n')\n            if include_traceback:\n                raise\n            exit_status = ExitStatus.ERROR\n"
+      }
+    ]
+  },
+  {
+    "label": "RUN baseline-50-both exit 4 seconds 0.6567 clusters 1 errors []",
+    "clones": [
+      {
+        "id": 1,
+        "tokens": 51,
+        "lines": 11,
+        "locations": [
+          {
+            "begintoken": "15901",
+            "column": "5",
+            "endcolumn": "43",
+            "endline": "96",
+            "endtoken": "15951",
+            "line": "86",
+            "path": "httpie/core.py"
+          },
+          {
+            "begintoken": "15973",
+            "column": "9",
+            "endcolumn": "47",
+            "endline": "114",
+            "endtoken": "16023",
+            "line": "104",
+            "path": "httpie/core.py"
+          }
+        ],
+        "fragment": "    except KeyboardInterrupt:\n        env.stderr.write('\\n')\n        if include_traceback:\n            raise\n        exit_status = ExitStatus.ERROR_CTRL_C\n    except SystemExit as e:\n        if e.code != ExitStatus.SUCCESS:\n            env.stderr.write('\\n')\n            if include_traceback:\n                raise\n            exit_status = ExitStatus.ERROR\n"
+      }
+    ]
+  },
+  {
+    "label": "RUN baseline-100-exact exit 0 seconds 0.642 clusters 0 errors []",
+    "clones": []
+  },
+  {
+    "label": "RUN baseline-100-identifiers exit 0 seconds 0.6498 clusters 0 errors []",
+    "clones": []
+  },
+  {
+    "label": "RUN baseline-100-literals exit 0 seconds 0.651 clusters 0 errors []",
+    "clones": []
+  },
+  {
+    "label": "RUN baseline-100-both exit 0 seconds 0.6501 clusters 0 errors []",
+    "clones": []
+  },
+  {
+    "label": "RUN current-25-exact exit 4 seconds 0.6361 clusters 11 errors []",
+    "clones": [
+      {
+        "id": 1,
+        "tokens": 51,
+        "lines": 11,
+        "locations": [
+          {
+            "begintoken": "15877",
+            "column": "5",
+            "endcolumn": "43",
+            "endline": "96",
+            "endtoken": "15927",
+            "line": "86",
+            "path": "httpie/core.py"
+          },
+          {
+            "begintoken": "15949",
+            "column": "9",
+            "endcolumn": "47",
+            "endline": "114",
+            "endtoken": "15999",
+            "line": "104",
+            "path": "httpie/core.py"
+          }
+        ],
+        "fragment": "    except KeyboardInterrupt:\n        env.stderr.write('\\n')\n        if include_traceback:\n            raise\n        exit_status = ExitStatus.ERROR_CTRL_C\n    except SystemExit as e:\n        if e.code != ExitStatus.SUCCESS:\n            env.stderr.write('\\n')\n            if include_traceback:\n                raise\n            exit_status = ExitStatus.ERROR\n"
+      },
+      {
+        "id": 2,
+        "tokens": 33,
+        "lines": 6,
+        "locations": [
+          {
+            "begintoken": "528",
+            "column": "37",
+            "endcolumn": "20",
+            "endline": "107",
+            "endtoken": "560",
+            "line": "102",
+            "path": "httpie/cli/argparser.py"
+          },
+          {
+            "begintoken": "874",
+            "column": "40",
+            "endcolumn": "20",
+            "endline": "169",
+            "endtoken": "906",
+            "line": "164",
+            "path": "httpie/cli/argparser.py"
+          }
+        ],
+        "fragment": "        self.args, no_options = self.parse_known_args(args, namespace)\n        if self.args.debug:\n            self.args.traceback = True\n        self.has_stdin_data = (\n            self.env.stdin\n            and not getattr(self.args, 'ignore_stdin', False)\n"
+      },
+      {
+        "id": 3,
+        "tokens": 33,
+        "lines": 5,
+        "locations": [
+          {
+            "begintoken": "28111",
+            "column": "67",
+            "endcolumn": "41",
+            "endline": "43",
+            "endtoken": "28143",
+            "line": "39",
+            "path": "httpie/output/lexers/metadata.py"
+          },
+          {
+            "begintoken": "28158",
+            "column": "40",
+            "endcolumn": "41",
+            "endline": "54",
+            "endtoken": "28190",
+            "line": "50",
+            "path": "httpie/output/lexers/metadata.py"
+          }
+        ],
+        "fragment": "                fr'({ELAPSED_TIME_LABEL})( *)(:)( *)(\\d+\\.\\d+)(s)', pygments.lexer.bygroups(\n                    pygments.token.Name.Decorator,  # Name\n                    pygments.token.Text,\n                    pygments.token.Operator,  # Colon\n                    pygments.token.Text,\n"
+      },
+      {
+        "id": 4,
+        "tokens": 31,
+        "lines": 4,
+        "locations": [
+          {
+            "begintoken": "16125",
+            "column": "1",
+            "endcolumn": "17",
+            "endline": "149",
+            "endtoken": "16155",
+            "line": "146",
+            "path": "httpie/core.py"
+          },
+          {
+            "begintoken": "20359",
+            "column": "1",
+            "endcolumn": "100",
+            "endline": "32",
+            "endtoken": "20389",
+            "line": "32",
+            "path": "httpie/manager/__main__.py"
+          }
+        ],
+        "fragment": "def main(\n    args: List[Union[str, bytes]] = sys.argv,\n    env: Environment = Environment()\n) -> ExitStatus:\n"
+      },
+      {
+        "id": 5,
+        "tokens": 30,
+        "lines": 8,
+        "locations": [
+          {
+            "begintoken": "493",
+            "column": "5",
+            "endcolumn": "14",
+            "endline": "102",
+            "endtoken": "522",
+            "line": "95",
+            "path": "httpie/cli/argparser.py"
+          },
+          {
+            "begintoken": "822",
+            "column": "5",
+            "endcolumn": "14",
+            "endline": "163",
+            "endtoken": "851",
+            "line": "156",
+            "path": "httpie/cli/argparser.py"
+          }
+        ],
+        "fragment": "    def parse_args(\n        self,\n        env: Environment,\n        args=None,\n        namespace=None\n    ) -> argparse.Namespace:\n        self.env = env\n        self.args, no_options = self.parse_known_args(args, namespace)\n"
+      },
+      {
+        "id": 6,
+        "tokens": 30,
+        "lines": 5,
+        "locations": [
+          {
+            "begintoken": "26717",
+            "column": "23",
+            "endcolumn": "44",
+            "endline": "8",
+            "endtoken": "26746",
+            "line": "4",
+            "path": "httpie/output/formatters/headers.py"
+          },
+          {
+            "begintoken": "26823",
+            "column": "20",
+            "endcolumn": "44",
+            "endline": "10",
+            "endtoken": "26852",
+            "line": "6",
+            "path": "httpie/output/formatters/json.py"
+          },
+          {
+            "begintoken": "27215",
+            "column": "19",
+            "endcolumn": "44",
+            "endline": "57",
+            "endtoken": "27244",
+            "line": "53",
+            "path": "httpie/output/formatters/xml.py"
+          }
+        ],
+        "fragment": "class HeadersFormatter(FormatterPlugin):\n\n    def __init__(self, **kwargs):\n        super().__init__(**kwargs)\n        self.enabled = self.format_options['headers']['sort']\n"
+      },
+      {
+        "id": 7,
+        "tokens": 30,
+        "lines": 4,
+        "locations": [
+          {
+            "begintoken": "32627",
+            "column": "20",
+            "endcolumn": "15",
+            "endline": "65",
+            "endtoken": "32656",
+            "line": "62",
+            "path": "httpie/output/ui/rich_progress.py"
+          },
+          {
+            "begintoken": "32798",
+            "column": "22",
+            "endcolumn": "15",
+            "endline": "100",
+            "endtoken": "32827",
+            "line": "97",
+            "path": "httpie/output/ui/rich_progress.py"
+          }
+        ],
+        "fragment": "class StatusDisplay(BaseDisplay):\n    def start(\n        self, *, total: Optional[float], at: float, description: str\n    ) -> None:\n"
+      },
+      {
+        "id": 8,
+        "tokens": 28,
+        "lines": 8,
+        "locations": [
+          {
+            "begintoken": "2261",
+            "column": "47",
+            "endcolumn": "27",
+            "endline": "443",
+            "endtoken": "2288",
+            "line": "436",
+            "path": "httpie/cli/argparser.py"
+          },
+          {
+            "begintoken": "2365",
+            "column": "27",
+            "endcolumn": "23",
+            "endline": "469",
+            "endtoken": "2392",
+            "line": "464",
+            "path": "httpie/cli/argparser.py"
+          }
+        ],
+        "fragment": "            except argparse.ArgumentTypeError as e:\n                if self.args.traceback:\n                    raise\n                self.error(e.args[0])\n\n            else:\n                # Set the URL correctly\n                self.args.url = self.args.method\n"
+      },
+      {
+        "id": 9,
+        "tokens": 26,
+        "lines": 3,
+        "locations": [
+          {
+            "begintoken": "32443",
+            "column": "5",
+            "endcolumn": "15",
+            "endline": "16",
+            "endtoken": "32468",
+            "line": "14",
+            "path": "httpie/output/ui/rich_progress.py"
+          },
+          {
+            "begintoken": "32631",
+            "column": "5",
+            "endcolumn": "15",
+            "endline": "65",
+            "endtoken": "32656",
+            "line": "63",
+            "path": "httpie/output/ui/rich_progress.py"
+          },
+          {
+            "begintoken": "32802",
+            "column": "5",
+            "endcolumn": "15",
+            "endline": "100",
+            "endtoken": "32827",
+            "line": "98",
+            "path": "httpie/output/ui/rich_progress.py"
+          }
+        ],
+        "fragment": "    def start(\n        self, *, total: Optional[float], at: float, description: str\n    ) -> None:\n"
+      },
+      {
+        "id": 10,
+        "tokens": 25,
+        "lines": 3,
+        "locations": [
+          {
+            "begintoken": "14028",
+            "column": "9",
+            "endcolumn": "73",
+            "endline": "99",
+            "endtoken": "14052",
+            "line": "97",
+            "path": "httpie/config.py"
+          },
+          {
+            "begintoken": "36138",
+            "column": "9",
+            "endcolumn": "73",
+            "endline": "185",
+            "endtoken": "36162",
+            "line": "183",
+            "path": "httpie/sessions.py"
+          }
+        ],
+        "fragment": "        return data\n\n    def post_process_data(self, data: Dict[str, Any]) -> Dict[str, Any]:\n"
+      },
+      {
+        "id": 11,
+        "tokens": 25,
+        "lines": 4,
+        "locations": [
+          {
+            "begintoken": "37977",
+            "column": "24",
+            "endcolumn": "22",
+            "endline": "152",
+            "endtoken": "38001",
+            "line": "149",
+            "path": "httpie/uploads.py"
+          },
+          {
+            "begintoken": "38142",
+            "column": "26",
+            "endcolumn": "22",
+            "endline": "198",
+            "endtoken": "38166",
+            "line": "195",
+            "path": "httpie/uploads.py"
+          }
+        ],
+        "fragment": "    callback: CallbackT,\n    chunked: bool = False,\n    content_length_header_value: Optional[int] = None,\n) -> Union[bytes, IO, ChunkedStream]:\n"
+      }
+    ]
+  },
+  {
+    "label": "RUN current-50-exact exit 4 seconds 0.6471 clusters 1 errors []",
+    "clones": [
+      {
+        "id": 1,
+        "tokens": 51,
+        "lines": 11,
+        "locations": [
+          {
+            "begintoken": "15877",
+            "column": "5",
+            "endcolumn": "43",
+            "endline": "96",
+            "endtoken": "15927",
+            "line": "86",
+            "path": "httpie/core.py"
+          },
+          {
+            "begintoken": "15949",
+            "column": "9",
+            "endcolumn": "47",
+            "endline": "114",
+            "endtoken": "15999",
+            "line": "104",
+            "path": "httpie/core.py"
+          }
+        ],
+        "fragment": "    except KeyboardInterrupt:\n        env.stderr.write('\\n')\n        if include_traceback:\n            raise\n        exit_status = ExitStatus.ERROR_CTRL_C\n    except SystemExit as e:\n        if e.code != ExitStatus.SUCCESS:\n            env.stderr.write('\\n')\n            if include_traceback:\n                raise\n            exit_status = ExitStatus.ERROR\n"
+      }
+    ]
+  },
+  {
+    "label": "RUN current-100-exact exit 0 seconds 0.6348 clusters 0 errors []",
+    "clones": []
+  }
+]
