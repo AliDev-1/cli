@@ -34,3 +34,8 @@ Both versions: 18 focused passes; 1,007 scoped suite passes, 4 skips, 4 expected
 AI assistance was used to orchestrate CPD, review source, prepare tests and edit the report. CPD supplied Track A discovery, but this was not a blind independent human experiment. No human approval or merge is claimed.
 
 The old upstream CI matrix and coverage workflow have separate environment failures; the study comparison must not be presented as proof that every inherited check passed.
+
+
+## Full-suite follow-up
+
+[Unfiltered comparison](https://github.com/AliDev-1/cli/actions/runs/46129707838/job/140931963083) at `ad44071f361942e42ebabf95df36652afaaf4e94`: both versions recorded 1029 passed, 12 failed, 5 skipped and 4 xfailed, with zero deselections. The same twelve plugin-installation tests failed in both; no per-test outcome changed. Both focused runs passed 18 tests and both wheels built. `full-unfiltered-job.log` preserves the failure. This does not meet an all-tests-green claim; the failures remain unresolved.

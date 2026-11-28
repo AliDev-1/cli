@@ -1,0 +1,39 @@
+name: Track A plugin diagnostics
+on:
+  push:
+    branches: [case-study-3/track-a-evidence]
+    paths: ['.github/workflows/track-a-diagnostic.yml']
+permissions:
+  contents: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ad44071f361942e42ebabf95df36652afaaf4e94
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.9'
+      - run: |
+          python -m pip install -r case-study-3-track-a/requirements.txt
+          python -m pip install -c case-study-3-track-a/requirements.txt '.[test]'
+          python -m pip install --no-deps --no-build-isolation -e .
+      - name: Reproduce plugin installation with diagnostics
+        run: |
+          python - <<'PY'
+          import site, sys, tempfile
+          from pathlib import Path
+          from unittest.mock import patch
+          from tests.utils import MockEnvironment, httpie
+          from tests.utils.plugins_cli import Interface
+          with tempfile.TemporaryDirectory() as directory:
+              interface = Interface(Path(directory), MockEnvironment())
+              plugin = interface.make_dummy_plugin()
+              with patch('sys.path', list(set(sys.path).difference(site.getsitepackages()))):
+                  response = httpie('--debug', 'plugins', 'install', str(plugin.path), env=interface.environment)
+              print('EXIT', response.exit_status)
+              print('STDOUT', response)
+              print('STDERR', response.stderr)
+          PY
